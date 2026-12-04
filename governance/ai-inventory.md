@@ -25,6 +25,8 @@ Add or change a row when:
 - someone finds a tool in use that nobody approved (record it as `found`, without blame: see the interview guide's question 13);
 - a system gains a connection to another system, its provider changes its terms, or the model behind it changes.
 
+**Finding what is already in use.** Tools nobody approved rarely announce themselves, so look in a few places before each review. Good places are the interviews (question 13), the connected apps and integrations listed in each approved tool's admin settings, software purchases and expense claims, and requests to IT for access. Record each find as `found` and offer an approved way to do the same work. People move to an approved tool when it is easier, while a ban with no alternative sends the use further out of sight.
+
 ## Columns
 
 | Column | What goes in it |

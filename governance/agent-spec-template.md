@@ -15,6 +15,10 @@ One page that a business owner and a delivery team fill in together before anyon
 
 **Agent:** name · **Business owner:** role · **Built by:** team · **Version and date** · **Status:** draft, pilot or live
 
+**Kind:** `agent` or `automation`, as the [AI and agent inventory](ai-inventory.md#columns) defines them. Say which, because the answer sets how much of this page applies. An automation runs one fixed task, such as a scheduled step that reads data, asks a model to sort or summarize it and posts the result. Its decisions and failure paths are few, and short answers are enough. An agent chooses its own steps and tools, so every section needs a full answer.
+
+**The version in force:** keep one copy of this page, next to the agent, and mark it as the current version. Each new version records what changed, why, and who approved it. It takes effect when the people who run the agent are working from it, which can be later than the day it was written.
+
 ### 1. Goal
 - **The job:** one sentence on the task, for whom, and how often it comes up.
 - **Done well means:** the outcome a user would notice, with a number where one exists.
@@ -74,9 +78,9 @@ Name metrics from the [AI Observability Toolkit's metric list](https://github.co
 
 ## Example: a vendor-request triage agent
 
-*A lab on synthetic data, run on one computer and described in its [public write-up](https://luispsalas.github.io/portfolio/workflow-automation/). It is a workflow with one AI step, so it is a modest agent; it shows the template filled in, not a production system.*
+*A lab on synthetic data, run on one computer and described in its [public write-up](https://luispsalas.github.io/portfolio/workflow-automation/). It is a workflow with one AI step, so by the inventory's kinds it is an automation; it shows the template filled in, not a production system.*
 
-**Agent:** vendor-request triage · **Business owner:** a finance operations lead (illustrative) · **Built by:** one builder, AI-assisted · **Status:** lab
+**Agent:** vendor-request triage · **Business owner:** a finance operations lead (illustrative) · **Built by:** one builder, AI-assisted · **Status:** lab · **Kind:** automation
 
 1. **Goal.** Sort free-text purchase and reimbursement requests into a category, an urgency and a one-line summary, in about a second each. **Not for:** approving anything.
 2. **Inputs and data.** Requests arrive through a form. Emails, phone numbers and ID-like numbers are removed by fixed rules that run locally, before any text reaches the model. If the text seems to mention a person, the request goes to a human and the model receives nothing. The model never sees the amount. Every run writes one log line with redacted text only.
