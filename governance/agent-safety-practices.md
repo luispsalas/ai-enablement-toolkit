@@ -85,7 +85,7 @@ The main new threat is instructions hidden in content the agent reads: an email,
 | Give each agent its own identity and credentials, scoped to its task and set to expire, never a person's account | Enable |
 | Keep secrets out of what the model can read. Inject them at the point of use | Enable |
 | Run the agent in an isolated environment with network access limited to an approved list, so a compromised step cannot reach further | Enable |
-| Check every tool, plugin and connector before adding it, as you would any software supplier | Enable |
+| Check every tool, plugin and connector before adding it, as you would any software supplier ([connector review](connector-review.md)) | Enable |
 | Test the agent against attempts to misuse it before launch and after each significant change | Build, Use |
 
 ## Explainability and traceability

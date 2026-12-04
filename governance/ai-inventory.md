@@ -41,7 +41,7 @@ Add or change a row when:
 | `status` | One of the four values below |
 | `data_classes` | The classes it touches, from the [acceptable-use one-pager](acceptable-use.md#what-data-may-go-in): `public`, `internal`, `confidential`, `personal`, `restricted`, separated by spaces |
 | `oversight_level` | `full review`, `selective review`, `human on the loop` or `human-initiated`, from [oversight levels](oversight-levels.md). Required for an agent or automation in pilot or approved. Empty for a tool a person uses directly, who then checks its output |
-| `connections` | Other systems it can read from or write to, with which (`CRM (writes draft offers)`) |
+| `connections` | Other systems it can read from or write to, with which (`CRM (writes draft offers)`). Each one passes the [connector review](connector-review.md) first |
 | `spec_ref` | Its agent specification. Required for an agent in pilot or approved |
 | `obligations_ref` | Its entry in the obligation register, if there is one |
 | `approved_on` | Date it was approved, `YYYY-MM-DD`. Required when the status is `approved` |

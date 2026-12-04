@@ -5,7 +5,7 @@
 **Reusable material for bringing AI tools into a team: finding out why people stop using them, building the literacy to use them well, and reporting what changed.**
 
 > [!NOTE]
-> **Work in progress.** 23 of 28 items are available today. The other 5 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
+> **Work in progress.** 24 of 29 items are available today. The other 5 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
 
 ## At a glance
 
@@ -54,6 +54,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 | [**AI and agent inventory**](governance/ai-inventory.md) | One row per AI system or agent: owner, data it touches, oversight level and status, in a CSV the check script validates. Holds the approved-tool list, and records tools found in use without approval | **available** |
 | [**AI oversight levels**](governance/oversight-levels.md) | How much human review an AI task needs, from full review to human-initiated, how to choose a level for each task, and how to tell whether the review is real | **available** |
 | [**AI operating model one-pager**](governance/operating-model.md) | Who decides what: roles and decision rights for AI tools, the cycle from idea to pilot to rollout, and what each review checks | **available** |
+| [**Connector review**](governance/connector-review.md) | Eight questions to answer before an AI tool is connected to another system, such as a CRM or a shared drive: what it can do there, whose access it uses, when that access ends and what is recorded, with a worked example | **available** |
 | [**Governing AI agents: safety practices**](governance/agent-safety-practices.md) | Practices for any AI agent or automation that acts on its own, from design to use: defined outcomes, risk, security, traceability, timeliness, human control, privacy, cost, incidents and skills, with a pre-run checklist and sources | **available** |
 | [**AI agent specification template**](governance/agent-spec-template.md) | One page a delivery team can build from: goal and owner, data it must never see, tools and permissions, what it may do alone, with approval or never, failure paths with an emergency stop, and success metrics, with an example | **available** |
 
@@ -117,7 +118,7 @@ PRINCIPLES.md   the working principles behind the toolkit
 adoption-kit/   interview guide, diagnosis sheet, feedback template, usage tracker, usage-log guide,
                 REPORTING.md, leadership brief template, and the two CSV templates
 literacy/       the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card and the keep, practice or hand over map; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
-governance/     the AI operating model one-pager, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use one-pager and the AI and agent inventory (with its CSV template)
+governance/     the AI operating model one-pager, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use one-pager, the AI and agent inventory (with its CSV template) and the connector review
 assessment/     the business AI needs assessment, the use-case intake and prioritization canvas and the value baseline and check
 rollout/        the walkthrough script and card, and the office hours and release briefing templates
 tools/          check_lists.py (32 rules), build_reports.py (the report generator) and their tests
