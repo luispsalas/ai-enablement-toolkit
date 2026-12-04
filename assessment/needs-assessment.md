@@ -47,7 +47,7 @@ For organizations that can name their goals. Each section has a few questions an
 - Which systems would an AI tool need to read from or write to, and do they allow it?
 - Is there any data that must never go into an AI tool?
 
-*For:* the canvas's feasibility scores and its stop check on data.
+*For:* the canvas's feasibility scores and its stop check on data. When the answers name several systems, the [systems review](systems-review.md) looks at each one in more depth.
 
 ### 4. People and skills
 - Who already uses AI tools at work, for what, and with which tools (including ones the organization has not approved)?

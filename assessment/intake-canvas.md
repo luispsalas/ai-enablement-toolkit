@@ -40,7 +40,7 @@ Score each line 1 (low), 2 or 3 (high), and write the evidence beside it. A scor
 | **Value** | How much time or error does it remove, across everyone who does the task? | |
 | | Does it improve something a customer or a decision depends on? | |
 | **Feasibility** | Is the data there, complete and consistent enough? | |
-| | Can the AI reach the systems it needs (an API, read or write access)? | |
+| | Can the AI reach the systems it needs (an API, read or write access)? The [systems review](systems-review.md) answers this once for every system | |
 | | Is there a written definition of a correct output, and a few labeled examples? | |
 | **Risk facts** | Can a wrong output be undone? How many people or records would one reach? Would anyone notice? What data is involved? | recorded for the oversight levels page, not scored |
 

@@ -5,7 +5,7 @@
 **Reusable material for bringing AI tools into a team: finding out why people stop using them, building the literacy to use them well, and reporting what changed.**
 
 > [!NOTE]
-> **Work in progress.** 24 of 29 items are available today. The other 5 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
+> **Work in progress.** 25 of 30 items are available today. The other 5 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
 
 ## At a glance
 
@@ -64,6 +64,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 |---|---|---|
 | [**Business AI needs assessment**](assessment/needs-assessment.md) | Where AI could help across the organization: a questionnaire on goals, work, data, skills and risk, or a wireframe of a hypothetical use case when goals are unclear, ending in ideas for the intake canvas and a baseline to measure value against | **available** |
 | [**Use-case intake and prioritization canvas**](assessment/intake-canvas.md) | For each idea: can it be done, and should it be (value, feasibility, risk), with stop criteria to disqualify early | **available** |
+| [**Systems review**](assessment/systems-review.md) | The systems an AI tool might reach, one row each: owner, data, whether AI can reach it, and whether access, records and AI settings are in place, ending in a verdict from ready to keep AI out, with an example | **available** |
 | [**Value baseline and check**](assessment/value-check.md) | One record per use case from idea to decision: measures and thresholds fixed before the pilot, a labeled baseline, where the effort went, and who confirmed the gain | **available** |
 
 ### Rollout templates
@@ -119,7 +120,7 @@ adoption-kit/   interview guide, diagnosis sheet, feedback template, usage track
                 REPORTING.md, leadership brief template, and the two CSV templates
 literacy/       the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card and the keep, practice or hand over map; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
 governance/     the AI operating model one-pager, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use one-pager, the AI and agent inventory (with its CSV template) and the connector review
-assessment/     the business AI needs assessment, the use-case intake and prioritization canvas and the value baseline and check
+assessment/     the business AI needs assessment, the use-case intake and prioritization canvas, the systems review and the value baseline and check
 rollout/        the walkthrough script and card, and the office hours and release briefing templates
 tools/          check_lists.py (32 rules), build_reports.py (the report generator) and their tests
 examples/       trial-n1/: the first trial (n = 1, real, anonymized); synthetic-rollout/: made-up data, two reports apart, and an AI inventory
