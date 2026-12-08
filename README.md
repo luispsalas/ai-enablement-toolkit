@@ -56,7 +56,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 | [**AI operating model one-pager**](governance/operating-model.md) | Who decides what: roles and decision rights for AI tools, the cycle from idea to pilot to rollout, and what each review checks | **available** |
 | [**Connector review**](governance/connector-review.md) | Eight questions to answer before an AI tool is connected to another system, such as a CRM or a shared drive: what it can do there, whose access it uses, when that access ends and what is recorded, with a worked example | **available** |
 | [**Governing AI agents: safety practices**](governance/agent-safety-practices.md) | Practices for any AI agent or automation that acts on its own, from design to use: defined outcomes, risk, security, traceability, timeliness, human control, privacy, cost, incidents and skills, with a pre-run checklist and sources | **available** |
-| [**AI agent specification template**](governance/agent-spec-template.md) | One page a delivery team can build from: goal and owner, data it must never see, tools and permissions, what it may do alone, with approval or never, failure paths with an emergency stop, and success metrics, with an example | **available** |
+| [**AI agent specification template**](governance/agent-spec-template.md) | One page a delivery team can build from: goal and owner, data it must never see, tools and permissions, what it may do alone, with approval or never, failure paths with an emergency stop and a way to roll back, success metrics with a locked acceptance bar, and how changes are handled after go-live, with an example | **available** |
 
 ### Assessment
 

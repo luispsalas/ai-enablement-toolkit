@@ -24,6 +24,7 @@ One page that a business owner and a delivery team fill in together before anyon
 - **Done well means:** the outcome a user would notice, with a number where one exists.
 - **Not for:** the nearby tasks it must not take on.
 - **Confirming the goal:** when it acts on someone's request, how it checks its reading of the request with that person before acting.
+- **The work, today and with the agent:** describe both step by step, at the same level of detail, so the people who do the work can lay them side by side and confirm that nothing they do today was dropped. Mark which steps the agent takes, which stay with people, and what happens to a case it cannot handle.
 
 ### 2. Inputs and data
 - **What it receives,** and from where.
@@ -62,19 +63,32 @@ Every path ends somewhere a person will see. A failure that is only logged, wher
 
 **Emergency stop:** who can halt the agent, how fast the stop takes effect, what happens to work in progress, and when the stop was last tried. A stop that has never been tried is not known to work ([Know how to stop, and who decides](../PRINCIPLES.md#know-how-to-stop-and-who-decides)).
 
+**Rolling back:** the trigger for going back to the previous way of working, written specifically enough that whoever is on call can act on it without a meeting, and what happens to cases already in progress. Stopping halts the agent. Rolling back also returns the work to people.
+
 ### 6. Success metrics
 | Metric | Target | How it is measured | Sample and source |
 |---|---|---|---|
 
 Name metrics from the [AI Observability Toolkit's metric list](https://github.com/luispsalas/ai-observability-toolkit/blob/main/data/metrics.csv) where one fits, so that definitions and healthy ranges are shared rather than invented again. State the sample size beside every result.
 
+**The acceptance bar.** Agree the targets in writing with the people who will sign off, before the build starts. Adjust them once the first trials on real data show what is achievable, then lock them before testing on live cases, because a bar that keeps moving is a common reason a go-live slips. Name the **critical errors** too. They are the short list of mistakes the agent must never make, or that must always be caught before they take effect, and each gets its own target. A rare harmless slip and a rare costly one need different targets.
+
 ### 7. Before go-live
 - Each failure path in section 5 was triggered on purpose and reached its destination.
 - Each limit in section 3 was tested by trying to exceed it, and each *never* in section 4 by trying to make the agent do it.
-- The emergency stop was triggered once and took effect as described.
+- The emergency stop was triggered once and took effect as described, and the rollback steps were walked through with whoever will be on call.
+- The agent ran on live cases alongside the current way of working, without its output being used, and both were graded the same way. The results meet the bar locked in section 6.
 - One *with approval* decision was left unanswered past its deadline, and the work was held as described.
 - The business owner has read sections 1, 4 and 6 and agrees with them.
 - **Sign-off:** business owner, data owner, and the approver named in the operating model, each with a date.
+
+### 8. After go-live
+- **Changes are releases.** A change to the prompts, tools or the model behind the agent goes through the team's normal release process. It is tested against the cases used in section 6 before release, and released to a few users or cases first.
+- **The procedure and the agent change together.** When the written procedure the agent follows changes, its instructions change at the same time, so it never works from old and new guidance side by side.
+- **Every error found becomes a test case,** so the next change is checked against it.
+- **The owner** named in the operating model keeps this page, the test cases and the rollback steps current, so people other than the builders can run and change the agent.
+
+*The work description, the acceptance bar, the live-case trial, rolling back and section 8 draw on the agent-build process that Anthropic's deployment engineers describe in [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) (December 2026), a vendor's account of its own practice.*
 
 ## Example: a vendor-request triage agent
 
@@ -107,4 +121,4 @@ Name metrics from the [AI Observability Toolkit's metric list](https://github.co
 | M13 Prompt Injection Detection Rate | the one injection attempt was flagged | 1 test |
 | M36 Error Rate, M37 Human Override Rate, M42 Audit Trail Coverage | not measured yet; every path does write a log line | none |
 
-7. **Before go-live.** Every failure path above was triggered on purpose and logged as intended. Still open before any real use: an independent check for names the rules miss, an alert for unexpected crashes, approval by named people rather than a shared password, what happens to a request over $5,000 that nobody approves, and an emergency stop path. The write-up describes neither of the last two.
+7. **Before go-live.** Every failure path above was triggered on purpose and logged as intended. Still open before any real use: an independent check for names the rules miss, an alert for unexpected crashes, approval by named people rather than a shared password, what happens to a request over $5,000 that nobody approves, and an emergency stop path. The write-up describes neither of the last two. A real rollout would also need a locked acceptance bar, a trial on live requests beside the current process, and a way to roll back to manual triage.
