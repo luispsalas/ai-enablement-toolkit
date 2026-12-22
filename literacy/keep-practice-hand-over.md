@@ -12,6 +12,7 @@ A team exercise for deciding, skill by skill, what people keep doing themselves,
 - **It does not rest on long-term evidence.** That relying on AI can erode the skill needed to check it is well argued, but the wiki notes there is no long-term study of AI-specific deskilling yet. Treat the map as a precaution you can revise, not as a measured result.
 - **It does not assess people.** It maps the skills the work depends on, not how good anyone is at them. It is not a performance review or a hiring tool.
 - **It does not set how much review a task gets.** The [oversight levels](../governance/oversight-levels.md) page does that. This map decides whether people can still do the review.
+- **It does not decide a single task for one person.** The [daily practice guide](daily-practice.md) has a short test for that.
 - **It does not decide staffing.** That decision belongs to the sponsor, with HR consulted ([operating model](../governance/operating-model.md)). The section *Before you cut* lists what to establish first.
 
 ## The three columns

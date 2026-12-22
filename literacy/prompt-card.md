@@ -45,6 +45,7 @@ The full routine, and what to do when you cannot check something yourself, is in
 
 ## Going further
 
+- **Making it a habit,** with a limit on rounds and a record of what worked, is the [daily practice guide](daily-practice.md).
 - **Building prompts into a system** that runs without a person reading each answer is a different job: the prompt has to be tested on fixed cases and measured. The [Prompt Portfolio](https://github.com/luispsalas/prompt-portfolio) shows how.
 - **Terms** such as context, grounding and hallucination are in the [glossary](glossary.md).
 

@@ -5,7 +5,7 @@
 **Reusable material for bringing AI tools into a team: finding out why people stop using them, building the literacy to use them well, and reporting what changed.**
 
 > [!NOTE]
-> **Work in progress.** 25 of 30 items are available today. The other 5 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
+> **Work in progress.** 26 of 31 items are available today. The other 5 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
 
 ## At a glance
 
@@ -43,6 +43,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 | [**Why governance helps**](literacy/why-governance-helps.md) | A plain-language case for AI governance, for people new to it: what it means, why it lets teams move faster and more safely, and what it is not | **available** |
 | [**Keep, practice or hand over**](literacy/keep-practice-hand-over.md) | A team exercise sorting the skills the work depends on into keep, practice or hand to AI, revisited at each model release, with what to establish before AI takes over a role | **available** |
 | [**Prompt quick-reference card**](literacy/prompt-card.md) | One page for any AI chat tool, for non-technical users: how to ask, and what to check before relying on the answer | **available** |
+| [**Daily practice guide**](literacy/daily-practice.md) | One person's routine with AI: five questions before handing over a task, when in the day to check, and a short record of what worked and what went wrong | **available** |
 | Training pre/post check | Did the session change what people do, not only what they know? Feeds the usage tracker | planned |
 
 ### Governance one-pagers
@@ -118,7 +119,7 @@ Python 3, standard library only. The documents are plain Markdown and CSV, so th
 PRINCIPLES.md   the working principles behind the toolkit
 adoption-kit/   interview guide, diagnosis sheet, feedback template, usage tracker, usage-log guide,
                 REPORTING.md, leadership brief template, and the two CSV templates
-literacy/       the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card and the keep, practice or hand over map; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
+literacy/       the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card, the daily practice guide and the keep, practice or hand over map; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
 governance/     the AI operating model one-pager and its role limits, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use page, the AI and agent inventory (with its CSV template) and the connector review
 assessment/     the business AI needs assessment, the use-case intake and prioritization canvas, the systems review and the value baseline and check
 rollout/        the walkthrough script and card, and the office hours and release briefing templates

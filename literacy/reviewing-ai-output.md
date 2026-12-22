@@ -35,7 +35,7 @@ Checking everything is slow, and people who try usually end up skimming. Check w
 2. **Check against the source, never against the output.** Asking the same AI whether it was right is not a check. Open the source, run the code, recompute the number.
 3. **Use the table above as a checklist** for the load-bearing claims, especially the patterns that look most like correct work. Then ask **what is missing**: a condition, an exception, a case or an option the source has and the output left out. An omission leaves nothing on the page to catch.
 4. **Say what you verified and what you did not.** When you pass the work on, mark which claims you checked and which you are taking on trust.
-5. **Record what you found.** A repeated error is useful evidence: it may be a tool problem for the developers, or a training need for the people using it. The [adoption review kit](../adoption-kit/) has a way to tell the two apart.
+5. **Record what you found**, in your own [daily record](daily-practice.md#what-to-keep-a-record-of) if you have no other place. A repeated error is useful evidence: it may be a tool problem for the developers, or a training need for the people using it. The [adoption review kit](../adoption-kit/) has a way to tell the two apart.
 
 How much of each output needs this routine depends on what is at stake. The [AI oversight levels](../governance/oversight-levels.md) page sets that scale. Anything involving money, access or a person's record starts at full review, so it gets the full routine every time.
 
