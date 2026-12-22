@@ -26,6 +26,28 @@ Each decision has one owner. Others are consulted, but the owner decides and the
 
 Fix owners follow the [diagnosis sheet](../adoption-kit/diagnosis-sheet.md): a **tool** problem goes to the dev team, a **workflow** problem to the process owner, a **training** problem to enablement, and a **habit** problem to the manager. In a small team one person may hold several roles. Name the role anyway, so each decision is still sorted by kind.
 
+### What each role cannot do
+
+Each role also has limits, so that nobody both makes a decision and checks it.
+
+| Role | Cannot |
+|---|---|
+| **Sponsor** | Approve a tool before the data owner has cleared its data, or overturn that decision without logging the reason |
+| **Process owner** | Approve a tool for wider use, clear data for it, or change a pilot's baseline or stop rules once it has started |
+| **Data owner** | Clear data for a use they asked for themselves, or decide whether a pilot goes ahead |
+| **Enablement** | Decide whether a pilot stops or continues, or change another owner's inventory row without asking them |
+| **Dev team** | Approve what it built, sign off its own test results, or restart an agent after an emergency stop |
+| **Manager** | Use adoption figures or interview answers to judge one person's work |
+| **Whoever stops an agent** | Start it again, unless they are also the process owner |
+
+**When one person holds several roles,** some combinations are safe and others remove the check.
+
+- **Fine together:** process owner and manager, or enablement with either of them.
+- **Together with care:** sponsor and data owner. Their data decisions then answer to the leadership team, because nobody can review their own.
+- **Keep apart:** building a tool and approving it, asking to use data and clearing it, and fixing an agent and confirming that the fix works.
+
+If the team is too small to keep those apart, ask someone outside it to do the check, and log who did.
+
 ## 2. The cycle
 
 | Stage | Starts when | What happens | Ends when |
@@ -67,11 +89,13 @@ Every decision taken goes into a short log with its date and owner, so a settled
 | Dev team | the tool vendor's support, through the team lead |
 | Manager | team lead |
 
+Two people hold most of the roles here, so the limits matter. The head of operations is both sponsor and data owner, and their data decisions go to the leadership team. The vendor builds and the team lead accepts, so those two stay apart.
+
 - **Idea:** draft replies to routine customer emails with an AI assistant.
 - **Pilot:** two people for four weeks. Stop rules: more than half the drafts need rewriting, or a draft includes customer data from another case.
 - **Review at week four:** 2 of 2 use it for most routine emails (self-report). One stall, classed **training**: neither knew the assistant could use the team's reply templates. Feedback page to enablement, follow-up in two weeks.
 - **Decision logged:** roll out to all five, with a 15-minute walkthrough on templates first. Owner: team lead.
-- **Later, an agent:** the team asks to let an agent close routine cases on its own. That is a new idea, so it goes through the intake canvas again. Accepted for a pilot, it gets a named owner, the team lead, who answers to the head of operations, plus an agent specification and a stop that was tried before the first case closed. Anyone on the team can use the stop, and only the team lead can start the agent again.
+- **Later, an agent:** the team asks to let an agent close routine cases on its own. That is a new idea, so it goes through the intake canvas again. Accepted for a pilot, it gets a named owner, the team lead, who answers to the head of operations, plus an agent specification and a stop that was tried before the first case closed. Anyone on the team can use the stop, and only the team lead can start the agent again, after a team member who did not work on the fix has confirmed that it holds.
 
 ## Where this sits among the other one-pagers
 
