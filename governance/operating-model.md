@@ -18,6 +18,9 @@ Each decision has one owner. Others are consulted, but the owner decides and the
 | What data may go into which tool | **data owner** | dev team, sponsor | sponsor |
 | Approve a new tool for wider use | **sponsor** | data owner, dev team, process owner | the leadership team |
 | Stop, extend or roll out a pilot | **process owner** | the people in the pilot, enablement | sponsor |
+| Pause, limit or retire a live agent | **process owner** | dev team, data owner | sponsor |
+| Restart an agent after an emergency stop | **process owner** | whoever stopped it, dev team | sponsor |
+| Keep or pause an agent when its provider changes the model or the terms | **process owner** | dev team, data owner | sponsor |
 | Change or remove a role because AI takes over its work | **sponsor** | HR, process owner | the leadership team |
 | Fix what the diagnosis finds | the **fix owner** for its class (below) | whoever raised it | process owner |
 
@@ -36,7 +39,7 @@ Fix owners follow the [diagnosis sheet](../adoption-kit/diagnosis-sheet.md): a *
 
 **A short route for low-risk ideas.** An idea that uses an approved tool, touches only public or internal data, and has a person check every output before it is used needs no further review. The process owner accepts it, logs it with its date and one stop rule, and it can start the same week. Anything else, or any doubt, takes the full route. A review that takes longer than the work it guards pushes people toward tools nobody can see, which is why the [acceptable-use one-pager](acceptable-use.md#when-to-ask-first) asks owners to say how quickly they answer.
 
-**Emergency stop and escalation.** Any tool or agent that acts on its own has a stop that named people can trigger, tried before it goes live (see its [specification](agent-spec-template.md)). When stopping is not your call, escalate instead of carrying the risk alone: write down what you saw and what you recommend, send it to the process owner, or to the sponsor if the process owner cannot be reached, and log their decision with its date. Work waiting on that decision stays on hold, and never goes ahead because nobody answered.
+**Emergency stop and escalation.** Any tool or agent that acts on its own has a stop that named people can trigger, tried before it goes live (see its [specification](agent-spec-template.md)). Those people can stop it without asking first. Starting it again is a separate decision, and it belongs to the process owner, once the cause is understood and the fix has been tested. When stopping is not your call, escalate instead of carrying the risk alone: write down what you saw and what you recommend, send it to the process owner, or to the sponsor if the process owner cannot be reached, and log their decision with its date. Work waiting on that decision stays on hold, and never goes ahead because nobody answered.
 
 ## 3. What each review checks
 
@@ -68,7 +71,7 @@ Every decision taken goes into a short log with its date and owner, so a settled
 - **Pilot:** two people for four weeks. Stop rules: more than half the drafts need rewriting, or a draft includes customer data from another case.
 - **Review at week four:** 2 of 2 use it for most routine emails (self-report). One stall, classed **training**: neither knew the assistant could use the team's reply templates. Feedback page to enablement, follow-up in two weeks.
 - **Decision logged:** roll out to all five, with a 15-minute walkthrough on templates first. Owner: team lead.
-- **Later, an agent:** the team asks to let an agent close routine cases on its own. That is a new idea, so it goes through the intake canvas again. Accepted for a pilot, it gets a named owner, the team lead, who answers to the head of operations, plus an agent specification and a stop that was tried before the first case closed.
+- **Later, an agent:** the team asks to let an agent close routine cases on its own. That is a new idea, so it goes through the intake canvas again. Accepted for a pilot, it gets a named owner, the team lead, who answers to the head of operations, plus an agent specification and a stop that was tried before the first case closed. Anyone on the team can use the stop, and only the team lead can start the agent again.
 
 ## Where this sits among the other one-pagers
 

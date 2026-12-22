@@ -61,7 +61,7 @@ Grant the least that the job needs, and list anything the platform does by defau
 
 Every path ends somewhere a person will see. A failure that is only logged, where nobody looks, has no path. Detect a step that fails without an error from its results where they land, such as the records it wrote, because the agent's own report will say it succeeded.
 
-**Emergency stop:** who can halt the agent, how fast the stop takes effect, what happens to work in progress, and when the stop was last tried. A stop that has never been tried is not known to work ([Know how to stop, and who decides](../PRINCIPLES.md#know-how-to-stop-and-who-decides)).
+**Emergency stop:** who can halt the agent, how fast the stop takes effect, what happens to work in progress, and when the stop was last tried. A stop that has never been tried is not known to work ([Know how to stop, and who decides](../PRINCIPLES.md#know-how-to-stop-and-who-decides)). Name who may start the agent again as well, and what they need to see first. The [operating model](operating-model.md#1-roles-and-decision-rights) gives that decision to the process owner.
 
 **Rolling back:** the trigger for going back to the previous way of working, written specifically enough that whoever is on call can act on it without a meeting, and what happens to cases already in progress. Stopping halts the agent. Rolling back also returns the work to people.
 
@@ -78,17 +78,20 @@ Name metrics from the [AI Observability Toolkit's metric list](https://github.co
 - Each limit in section 3 was tested by trying to exceed it, and each *never* in section 4 by trying to make the agent do it.
 - The emergency stop was triggered once and took effect as described, and the rollback steps were walked through with whoever will be on call.
 - The agent ran on live cases alongside the current way of working, without its output being used, and both were graded the same way. The results meet the bar locked in section 6.
+- Each person named to approve, stop or restart the agent has the information, the access and the time to do it, and has agreed to. A name on this page is not enough if that person cannot act when the moment comes.
+- Each handoff between people was walked through once with both sides present, such as from the builders to the business owner, and from the owner to whoever is on call.
 - One *with approval* decision was left unanswered past its deadline, and the work was held as described.
 - The business owner has read sections 1, 4 and 6 and agrees with them.
 - **Sign-off:** business owner, data owner, and the approver named in the operating model, each with a date.
 
 ### 8. After go-live
 - **Changes are releases.** A change to the prompts, tools or the model behind the agent goes through the team's normal release process. It is tested against the cases used in section 6 before release, and released to a few users or cases first.
+- **Provider changes are watched for.** A provider can update its model or terms with no visible error, so name who follows its notices. When something changes, that person re-runs the test cases and tells the process owner, who decides whether the agent keeps running in the meantime.
 - **The procedure and the agent change together.** When the written procedure the agent follows changes, its instructions change at the same time, so it never works from old and new guidance side by side.
 - **Every error found becomes a test case,** so the next change is checked against it.
 - **The owner** named in the operating model keeps this page, the test cases and the rollback steps current, so people other than the builders can run and change the agent.
 
-*The work description, the acceptance bar, the live-case trial, rolling back and section 8 draw on the agent-build process that Anthropic's deployment engineers describe in [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) (December 2026), a vendor's account of its own practice.*
+*The work description, the acceptance bar, the live-case trial, rolling back and section 8 draw on the agent-build process that Anthropic's deployment engineers describe in [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) (December 2026), a vendor's account of its own practice. The checks on named people and handoffs, and the watch on provider changes, draw on Dataiku's [Who is actually accountable?](https://www.dataiku.com/blog/building-authority-chain-agentic-ai) (November 2026), the view of a vendor that sells governance software.*
 
 ## Example: a vendor-request triage agent
 
@@ -121,4 +124,4 @@ Name metrics from the [AI Observability Toolkit's metric list](https://github.co
 | M13 Prompt Injection Detection Rate | the one injection attempt was flagged | 1 test |
 | M36 Error Rate, M37 Human Override Rate, M42 Audit Trail Coverage | not measured yet; every path does write a log line | none |
 
-7. **Before go-live.** Every failure path above was triggered on purpose and logged as intended. Still open before any real use: an independent check for names the rules miss, an alert for unexpected crashes, approval by named people rather than a shared password, what happens to a request over $5,000 that nobody approves, and an emergency stop path. The write-up describes neither of the last two. A real rollout would also need a locked acceptance bar, a trial on live requests beside the current process, and a way to roll back to manual triage.
+7. **Before go-live.** Every failure path above was triggered on purpose and logged as intended. Still open before any real use: an independent check for names the rules miss, an alert for unexpected crashes, approval by named people rather than a shared password, what happens to a request over $5,000 that nobody approves, and an emergency stop path. The write-up describes neither of the last two. A real rollout would also need a locked acceptance bar, a trial on live requests beside the current process, a way to roll back to manual triage, and named people who can stop the workflow and start it again.
