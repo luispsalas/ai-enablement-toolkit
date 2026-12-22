@@ -23,7 +23,8 @@ Add or change a row when:
 
 - a tool or agent is approved, starts a pilot, or is retired;
 - someone finds a tool in use that nobody approved (record it as `found`, without blame: see the interview guide's question 13);
-- a system gains a connection to another system, its provider changes its terms, or the model behind it changes.
+- a system gains a connection to another system, its provider changes its terms, or the model behind it changes;
+- a system's owner leaves or changes role. Name the new owner before the old one goes.
 
 **Finding what is already in use.** Tools nobody approved rarely announce themselves, so look in a few places before each review. Good places are the interviews (question 13), the connected apps and integrations listed in each approved tool's admin settings, software purchases and expense claims, and requests to IT for access. Record each find as `found` and offer an approved way to do the same work. People move to an approved tool when it is easier, while a ban with no alternative sends the use further out of sight.
 
@@ -39,7 +40,7 @@ Add or change a row when:
 | `owner` | The named person accountable for it, never a team. Empty only for a `found` tool |
 | `team` | The teams that use it, at role level |
 | `status` | One of the four values below |
-| `data_classes` | The classes it touches, from the [acceptable-use one-pager](acceptable-use.md#what-data-may-go-in): `public`, `internal`, `confidential`, `personal`, `restricted`, separated by spaces |
+| `data_classes` | The classes it touches, from the [acceptable-use page](acceptable-use.md#what-data-may-go-in): `public`, `internal`, `confidential`, `personal`, `restricted`, separated by spaces |
 | `oversight_level` | `full review`, `selective review`, `human on the loop` or `human-initiated`, from [oversight levels](oversight-levels.md). Required for an agent or automation in pilot or approved. Empty for a tool a person uses directly, who then checks its output |
 | `connections` | Other systems it can read from or write to, with which (`CRM (writes draft offers)`). Each one passes the [connector review](connector-review.md) first |
 | `spec_ref` | Its agent specification. Required for an agent in pilot or approved |
@@ -55,7 +56,7 @@ Add or change a row when:
 |---|---|
 | `found` | In use, but nobody approved it. The row records what is known; the next step is to approve it, offer an approved alternative, or stop it |
 | `pilot` | In a time-boxed trial with stop rules, as in the operating model's cycle |
-| `approved` | Approved for use. **The rows with this status are the approved-tool list** the acceptable-use one-pager refers to |
+| `approved` | Approved for use. **The rows with this status are the approved-tool list** the acceptable-use page refers to |
 | `retired` | No longer in use. Keep the row, with the reason in `retirement_criteria`, so the history stays readable |
 
 ## The rules
@@ -94,6 +95,6 @@ Write the retirement criteria before a system goes into use, when the decision i
 | A04 | retention offer drafts | agent | account management lead | pilot | internal, personal | full review |
 | A05 | free chat assistant | chat tool | none yet | found | personal | none |
 
-**What the example shows:** the approved-tool list is rows A01 to A03, so the acceptable-use one-pager needs no list of its own. A05 came from interviews: some agents reword replies with a free chat assistant on personal accounts. Recording it as `found` makes the problem visible without naming anyone, and its review date puts a decision on the next review's agenda. A04 is an agent in pilot, so it points to its specification and has retirement criteria taken from its stop rules. In a real file, each owner is a named person; the example uses roles.
+**What the example shows:** the approved-tool list is rows A01 to A03, so the acceptable-use page needs no list of its own. A05 came from interviews: some agents reword replies with a free chat assistant on personal accounts. Recording it as `found` makes the problem visible without naming anyone, and its review date puts a decision on the next review's agenda. A04 is an agent in pilot, so it points to its specification and has retirement criteria taken from its stop rules. In a real file, each owner is a named person; the example uses roles.
 
 *Related wiki concepts:* [Shadow AI](https://luispsalas.github.io/applied-ai-concepts/concepts/shadow-ai.html) · [Accountability](https://luispsalas.github.io/applied-ai-concepts/concepts/accountability-ai-systems.html) · [Ownership](https://luispsalas.github.io/applied-ai-concepts/concepts/ownership-ai-systems.html) · [Governance & Observability Notes](https://luispsalas.github.io/applied-ai-concepts/notes/governance-and-observability.html)

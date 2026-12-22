@@ -33,7 +33,7 @@ The same table helps adoption. AI that is already built into a system people use
 |---|---|
 | **System** | The name people use for it |
 | **Holds or does** | The work it supports and the data in it, in one line |
-| **Data classes** | From the [acceptable-use one-pager](../governance/acceptable-use.md#what-data-may-go-in): public, internal, confidential, personal, restricted |
+| **Data classes** | From the [acceptable-use page](../governance/acceptable-use.md#what-data-may-go-in): public, internal, confidential, personal, restricted |
 | **Owner** | The named person who decides about access and settings |
 | **AI already inside** | Any assistant or AI feature the vendor has built in, and whether it is on |
 | **How AI can reach it** | *built-in only*, *connector or API*, *export only* or *none* |

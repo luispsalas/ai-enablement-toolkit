@@ -7,7 +7,7 @@ One page to keep beside any AI chat tool: how to ask, and what to do before you 
 ## Before you type
 
 - **The model knows only what you tell it.** Unless the tool has memory or saved instructions turned on, every conversation starts from nothing.
-- **Put in only the data this tool is allowed.** The [acceptable-use one-pager](../governance/acceptable-use.md) says which data may go into which kind of tool. If the task works without real names or figures, leave them out.
+- **Put in only the data this tool is allowed.** The [acceptable-use page](../governance/acceptable-use.md) says which data may go into which kind of tool. If the task works without real names or figures, leave them out.
 
 ## How to ask
 

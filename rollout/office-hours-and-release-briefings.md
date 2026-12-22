@@ -30,7 +30,7 @@ Two templates for the time after an AI tool is in use. **Office hours** are a st
 
 1. **Start with what changed** since the last session: the latest release briefing, and answers to anything left on the side list.
 2. **Take questions, and try each one live.** If it works when you do it, show the person the steps. If it fails for you too, the tool has a fault: write down the steps and the result. This is the kit's [broken or confusing](../adoption-kit/README.md#broken-or-confusing) test, applied in the room.
-3. **Move to the side list** any question that needs the data owner (what data may go in, under the [acceptable-use one-pager](../governance/acceptable-use.md)), the process owner (how the tool fits the work), or more time than the session has.
+3. **Move to the side list** any question that needs the data owner (what data may go in, under the [acceptable-use page](../governance/acceptable-use.md)), the process owner (how the tool fits the work), or more time than the session has.
 4. **Close with one question:** what will you try first? It ends the session on a next step instead of a summary.
 
 ### The log
@@ -96,7 +96,7 @@ Owner: <name> · Logged on <date>
 |---|---|---|---|
 | Support | Why did a refund request go to billing? | how-to | Answered: the session showed how to move a ticket, and that every correction is recorded |
 | Support | Can it send tickets to the new returns queue? | fit with the work | Side list, then a feedback page to the process owner: the queue is not among the categories yet |
-| Support | Can I paste a customer's email into my own chatbot to reword a reply? | data or policy | Answered from the acceptable-use one-pager: no, use the approved assistant |
+| Support | Can I paste a customer's email into my own chatbot to reword a reply? | data or policy | Answered from the acceptable-use page: no, use the approved assistant |
 
 **The briefing two weeks later:**
 

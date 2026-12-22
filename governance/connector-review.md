@@ -25,7 +25,7 @@ Answer every question before the connector is switched on. A blank answer means 
 | Question | A good answer | Who answers |
 |---|---|---|
 | **1. What does it reach, and what can it do there?** | The system and each action it can take: read, create, change, send, delete. Only the actions the task needs are switched on | whoever requests it, checked by the owner of the target system |
-| **2. What data comes back into the AI tool?** | The data classes from the [acceptable-use one-pager](acceptable-use.md#what-data-may-go-in). Confidential and personal data need the data owner's clearance for this use | data owner |
+| **2. What data comes back into the AI tool?** | The data classes from the [acceptable-use page](acceptable-use.md#what-data-may-go-in). Confidential and personal data need the data owner's clearance for this use | data owner |
 | **3. Whose access does it use?** | An account of its own, or the person's own access narrowed to the task. Never an administrator account or a shared login | owner of the target system |
 | **4. When does the access end?** | An expiry or review date, and how to revoke it in one step | owner of the target system |
 | **5. Who wrote it, and where does it run?** | The supplier or project behind it, how it is updated, and whether it runs on someone's computer or on the supplier's servers. Check it as you would any software supplier ([agent safety practices](agent-safety-practices.md#security)) | whoever requests it |

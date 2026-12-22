@@ -45,9 +45,9 @@ AI mistakes rarely look like mistakes: the output is fluent and confident whethe
 
 ## Literacy is about behavior
 
-*"AI literacy changes what people do, not just what they know."* ([AI Literacy](https://luispsalas.github.io/applied-ai-concepts/concepts/ai-literacy.html)). Different roles need different depths, and the test of a training program is whether people work differently afterwards, not whether they completed it.
+*"AI literacy changes what people do, not just what they know."* ([AI Literacy](https://luispsalas.github.io/applied-ai-concepts/concepts/ai-literacy.html)). Different roles need different depths, and the test of a training program is whether people work differently afterwards, not whether they completed it. For the people who approve or oversee AI work, literacy is also a control. They need to know how the system fails before they start, or their approval checks nothing.
 
-*In the toolkit:* the [literacy deck](literacy/deck/) and the planned training pre/post check, which measures what changed in practice.
+*In the toolkit:* the [literacy deck](literacy/deck/) and the planned training pre/post check, which measures what changed in practice and will record who is prepared for which role.
 
 ## Measure value, do not assume it
 
@@ -69,7 +69,7 @@ Measure a small number of things well rather than many things loosely, and keep 
 
 Writing down what is allowed does not make it happen. *"A policy is not a control"* ([Acceptable Use Policy](https://luispsalas.github.io/applied-ai-concepts/concepts/acceptable-use-policy.html)): it needs a point where it is enforced, and a permitted way to do the work, or people will find an unofficial one.
 
-*In the toolkit:* the [acceptable-use one-pager](governance/acceptable-use.md) pairs each rule with a permitted route.
+*In the toolkit:* the [acceptable-use page](governance/acceptable-use.md) pairs each rule with a permitted route.
 
 ## Know how to stop, and who decides
 
@@ -85,7 +85,7 @@ Stopping is rarely in one person's hands, so plan for it in three ways.
 
 Documentation is how an organization knows what is true about its AI systems: what each one does, what it was allowed to do, what changed and who decided. When it is current, people can rely on it, AI tools can work from it, and an auditor can check it. When it is stale, it misleads all three at once, and a procedure nobody updated is worse than none, because someone will follow it. *"Accountability without transparency is a formality"* ([Accountability](https://luispsalas.github.io/applied-ai-concepts/concepts/accountability-ai-systems.html)).
 
-Keep one place for each fact, with an owner, and update it when the thing it describes changes, not on a schedule. Record decisions with their date and reason, so they can be explained later. The same applies to the context an AI tool reads: instructions and documents nobody maintains become wrong answers delivered with confidence.
+Keep one place for each fact, with an owner. When something new comes in, merge it into what is already there and settle any conflict, because a record that only grows stops being read. Update it when the thing it describes changes, and set a review date to catch the changes nobody noticed. Record decisions with their date and reason, so they can be explained later. The same applies to the context an AI tool reads: instructions and documents nobody maintains become wrong answers delivered with confidence.
 
 *In the toolkit:* the operating model's decision log, the agent specification (kept next to the agent's code and change log), the dated feedback pages, and the planned shared context kit. The wiki's [Audit Trail](https://luispsalas.github.io/applied-ai-concepts/concepts/audit-trail-ai.html) entry covers the system side, and its [Governance & Observability Notes](https://luispsalas.github.io/applied-ai-concepts/notes/governance-and-observability.html) the risks of context nobody maintains.
 

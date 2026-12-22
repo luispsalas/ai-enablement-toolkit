@@ -17,7 +17,7 @@ A short guided session, about 20 minutes, in which people do one real task with 
 ## Before the session
 
 - **Pick one task** that people do often, in their own words. If the walkthrough fixes a stall, take the task from its diagnosis row.
-- **Prepare an example** that looks like real work and is safe to use: no data the [acceptable-use one-pager](../governance/acceptable-use.md) keeps out of this tool. Made-up or anonymized material is usually enough.
+- **Prepare an example** that looks like real work and is safe to use: no data the [acceptable-use page](../governance/acceptable-use.md) keeps out of this tool. Made-up or anonymized material is usually enough.
 - **Do the task yourself first**, in the same tool, with the same access people will have. If it fails for you, fix it or postpone, because a walkthrough of a broken step teaches people that the tool does not work.
 - **Keep the group small.** One to five people is easiest. With more, plan about twice the time, or split the group, because everyone needs a turn at the keyboard.
 - **Send two or three terms ahead** if the task brings new vocabulary, with links to the [glossary](../literacy/glossary.md), so the session is spent on the task and not on definitions.

@@ -1,4 +1,4 @@
-# Acceptable use of AI tools: one page
+# Acceptable use of AI tools
 
 *Part of the [AI Enablement Toolkit](../README.md).*
 
@@ -51,6 +51,7 @@ If your organization already classifies its data, use its classes and keep the c
 | Drafts, ideas, summaries for your own work | Yes. You answer for what you do with it. |
 | Facts, figures, quotations and sources | Check each one against its source before relying on it ([reviewing AI output](../literacy/reviewing-ai-output.md)). |
 | Anything sent outside the organization | A person reads and approves it first. |
+| Work other people will rely on, inside or outside | Say that AI helped, what it did and who checked it. Your name stays on the work. |
 | Decisions about a person: hiring, pay, performance, eligibility | Ask first. A person makes the decision, at [full review](oversight-levels.md#the-four-levels), and some laws set further duties. |
 | Legal, medical or financial advice to anyone | Ask first. |
 

@@ -119,7 +119,7 @@ PRINCIPLES.md   the working principles behind the toolkit
 adoption-kit/   interview guide, diagnosis sheet, feedback template, usage tracker, usage-log guide,
                 REPORTING.md, leadership brief template, and the two CSV templates
 literacy/       the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card and the keep, practice or hand over map; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
-governance/     the AI operating model one-pager and its role limits, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use one-pager, the AI and agent inventory (with its CSV template) and the connector review
+governance/     the AI operating model one-pager and its role limits, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use page, the AI and agent inventory (with its CSV template) and the connector review
 assessment/     the business AI needs assessment, the use-case intake and prioritization canvas, the systems review and the value baseline and check
 rollout/        the walkthrough script and card, and the office hours and release briefing templates
 tools/          check_lists.py (32 rules), build_reports.py (the report generator) and their tests
@@ -129,7 +129,7 @@ assets/         the banner
 
 ## How it was built
 
-Written in plain Markdown and CSV, with a short Python check script. The adoption kit was **AI-assisted**: an AI coding agent drafted the guide, sheet, templates and script from a brief I wrote, and I reviewed and edited them. Its trial interview was also run by an AI agent, in a chat, following the guide as written; I answered as the interviewee.
+Written in plain Markdown and CSV, with short Python scripts that check the lists and build the reports. The toolkit is **AI-assisted**: an AI coding agent drafted most of its pages, templates and scripts from my briefs and decisions, and I reviewed them and approved each release. The adoption kit's trial interview was also run by an AI agent, in a chat, following the guide as written; I answered as the interviewee.
 
 ## Related concepts
 
