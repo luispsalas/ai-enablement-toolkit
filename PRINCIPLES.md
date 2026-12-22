@@ -87,7 +87,7 @@ Documentation is how an organization knows what is true about its AI systems: wh
 
 Keep one place for each fact, with an owner. When something new comes in, merge it into what is already there and settle any conflict, because a record that only grows stops being read. Update it when the thing it describes changes, and set a review date to catch the changes nobody noticed. Record decisions with their date and reason, so they can be explained later. The same applies to the context an AI tool reads: instructions and documents nobody maintains become wrong answers delivered with confidence.
 
-*In the toolkit:* the operating model's decision log, the agent specification (kept next to the agent's code and change log), the dated feedback pages, and the planned shared context kit. The wiki's [Audit Trail](https://luispsalas.github.io/applied-ai-concepts/concepts/audit-trail-ai.html) entry covers the system side, and its [Governance & Observability Notes](https://luispsalas.github.io/applied-ai-concepts/notes/governance-and-observability.html) the risks of context nobody maintains.
+*In the toolkit:* the operating model's decision log, the agent specification (kept next to the agent's code and change log), the dated feedback pages, and the [shared context kit](governance/shared-context.md). The wiki's [Audit Trail](https://luispsalas.github.io/applied-ai-concepts/concepts/audit-trail-ai.html) entry covers the system side, and its [Governance & Observability Notes](https://luispsalas.github.io/applied-ai-concepts/notes/governance-and-observability.html) the risks of context nobody maintains.
 
 ## Communicate early and clearly
 
