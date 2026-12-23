@@ -12,7 +12,7 @@ The rows go in [`ai-inventory.csv`](ai-inventory.csv). Copy it, fill it in, and 
 ## What it does not do
 
 - **It does not find systems by itself.** Rows come from people: approvals, pilots, procurement, admin consoles, and the interviews in the [adoption review kit](../adoption-kit/), which ask what people actually use.
-- **It does not replace the detailed records.** An agent keeps its [specification](agent-spec-template.md), and the legal and regulatory duties that apply to each system belong in an obligation register kept by legal or compliance. The inventory points to them.
+- **It does not replace the detailed records.** An agent keeps its [specification](agent-spec-template.md), and the legal and regulatory duties that apply to each system belong in an obligation register kept by legal or compliance with the system's owner. The AI Observability Toolkit [describes that register](https://github.com/luispsalas/ai-observability-toolkit/blob/main/data/evidence-records.csv) (row E05) and has a [metric](https://github.com/luispsalas/ai-observability-toolkit/blob/main/data/metrics.csv) for whether it is kept current (row M55). The inventory only points to the specification and the register.
 - **It does not judge compliance.** The rules check that each record is complete and consistent. None of them rejects a row because it describes a problem: a found tool that holds personal data is exactly what the inventory must be able to show.
 
 ## Who keeps it
@@ -44,7 +44,7 @@ Add or change a row when:
 | `oversight_level` | `full review`, `selective review`, `human on the loop` or `human-initiated`, from [oversight levels](oversight-levels.md). Required for an agent or automation in pilot or approved. Empty for a tool a person uses directly, who then checks its output |
 | `connections` | Other systems it can read from or write to, with which (`CRM (writes draft offers)`). Each one passes the [connector review](connector-review.md) first |
 | `spec_ref` | Its agent specification. Required for an agent in pilot or approved |
-| `obligations_ref` | Its entry in the obligation register, if there is one |
+| `obligations_ref` | Where to find its entry in the obligation register, which lists the duties that apply, their source and when they were last reviewed. Using the same `system_id` in both files makes this easy. Write `none` when someone has checked and no duty applies. Empty means nobody has checked yet |
 | `approved_on` | Date it was approved, `YYYY-MM-DD`. Required when the status is `approved` |
 | `review_date` | When to look at the row again, `YYYY-MM-DD`. Required unless the system is retired |
 | `retirement_criteria` | What would make you stop using it. Required for pilot and approved, written while nobody has a stake in keeping it |
