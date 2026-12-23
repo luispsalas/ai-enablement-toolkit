@@ -89,7 +89,7 @@ Name metrics from the [AI Observability Toolkit's metric list](https://github.co
 - The agent ran on live cases alongside the current way of working, without its output being used. Both were graded the same way, and the results meet the locked bar.
 
 **Agreed**
-- Everyone named to approve or to act in section 5 has the information, the access and the time to do it, and has said yes.
+- Everyone named to approve or to act in section 5 has the information, the access and the time to do it, and has said yes ([responsibility record](responsibility-record.md)).
 - Each handoff was walked through once with both sides present, such as from the builders to the business owner, and from the owner to whoever is on call.
 - The business owner has read sections 1, 4 and 6 and agrees with them.
 - **Sign-off:** business owner, data owner, and the approver named in the operating model, each with a date.

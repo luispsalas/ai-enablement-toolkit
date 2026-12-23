@@ -29,4 +29,4 @@ Some combinations are safe and others remove the check.
 
 If the team is too small to keep those apart, ask someone outside it to do the check, and log who did.
 
-The [example team](../examples/operating-model-example.md) shows these limits where two people hold most of the roles. For a deeper check, use the wiki's [accountability checklist](https://luispsalas.github.io/applied-ai-concepts/notes/governance-and-observability.html#accountability-checklist).
+The [example team](../examples/operating-model-example.md) shows these limits where two people hold most of the roles. To check who answers for one AI system, fill in its [responsibility record](responsibility-record.md). For a deeper check, use the wiki's [accountability checklist](https://luispsalas.github.io/applied-ai-concepts/notes/governance-and-observability.html#accountability-checklist).

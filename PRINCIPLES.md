@@ -35,7 +35,7 @@ When an AI system only drafts, a person reviews the draft. When it acts (sends, 
 
 *"Automation does not transfer responsibility. It concentrates it."* ([Human Responsibility in AI Use](https://luispsalas.github.io/applied-ai-concepts/concepts/human-responsibility-in-ai-use.html)). Every decision an AI system influences needs one named owner who can explain it, not a team or a committee, and that owner needs access to the evidence to do so.
 
-*In the toolkit:* the [operating model](governance/operating-model.md) gives each decision one owner and logs every decision taken with its owner and date.
+*In the toolkit:* the [operating model](governance/operating-model.md) gives each decision one owner and logs every decision taken with its owner and date, and the [responsibility record](governance/responsibility-record.md) traces each AI system to the people who answer for it.
 
 ## Protect judgment
 

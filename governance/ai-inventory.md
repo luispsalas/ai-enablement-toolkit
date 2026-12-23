@@ -37,7 +37,7 @@ Add or change a row when:
 | `purpose` | What it does, in one plain sentence |
 | `kind` | `chat tool`, `built-in assistant` (inside another product), `agent` (acts on its own) or `automation` (runs a fixed task without a person starting it) |
 | `provider` | Who supplies it, or `unknown` for a found tool |
-| `owner` | The named person accountable for it, never a team. Empty only for a `found` tool |
+| `owner` | The named person accountable for it, never a team. Empty only for a `found` tool. The others involved go in its [responsibility record](responsibility-record.md) |
 | `team` | The teams that use it, at role level |
 | `status` | One of the four values below |
 | `data_classes` | The classes it touches, from the [acceptable-use page](acceptable-use.md#what-data-may-go-in): `public`, `internal`, `confidential`, `personal`, `restricted`, separated by spaces |
