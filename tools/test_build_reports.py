@@ -10,6 +10,8 @@
    cannot pass on text that was there anyway).
 3. The trial: on examples/trial-n1 the generated brief carries the same figures
    and row IDs as the hand-written leadership-brief.md (wording is not compared).
+   The finished sample brief in examples/synthetic-rollout is compared with its
+   committed draft in the same way, and must have nothing left to write.
 4. Snapshots: a first run says there is nothing to compare; a later run lists
    each planted change and only those; real and example snapshots are not
    compared; a snapshot dated after the report is ignored; a broken snapshot
@@ -100,6 +102,12 @@ def main():
     report("example data is labeled as synthetic", "Example data (synthetic)" in base["brief"])
     report("a secondary class is shown with the primary (S02: training, then habit)",
            "| training, with habit second |" in section(base["brief"], "2. What stalled, and why"))
+
+    top = (base["brief"] or "").split("**Evidence base:**")[0]
+    report("the draft brief opens with the decision sentence, left for a person to write",
+           "**Decision asked for:** *TO WRITE" in top)
+    report("the draft brief asks for at least two options, one of them doing less",
+           "at least two options, one of them doing less" in section(base["brief"], "3. Decisions needed"))
 
     # 1. Gates
     bad = [dict(r) for r in DIAG]
@@ -219,6 +227,17 @@ def main():
             report(f"trial brief matches the hand-written one: {key} ({h[key]})", g[key] == h[key])
     else:
         report("trial brief generated", False)
+    sample = os.path.join(ROOT, "examples", "synthetic-rollout")
+    draft = open(os.path.join(sample, "reports", "brief-2026-11-16-draft.md"), encoding="utf-8").read()
+    done = open(os.path.join(sample, "leadership-brief-2026-11-16.md"), encoding="utf-8").read()
+    g, h = facts(draft), facts(done)
+    # Whole sections 4 (dates) and 5 too: a person edits wording there, not dates.
+    dates = lambda t, s: re.findall(r"\d{4}-\d{2}-\d{2}", section(t, s))
+    for s in ("4. Fixes shipped, and whether they landed", "5. Next review"):
+        g[f"dates in {s}"], h[f"dates in {s}"] = dates(draft, s), dates(done, s)
+    for key in h:
+        report(f"finished sample brief matches its draft: {key} ({h[key]})", g[key] == h[key])
+    report("finished sample brief has nothing left to write", "TO WRITE" in draft and "TO WRITE" not in done)
 
     # 4. Snapshots: two runs in one folder, the second with planted changes.
     LATER = "2026-11-01"

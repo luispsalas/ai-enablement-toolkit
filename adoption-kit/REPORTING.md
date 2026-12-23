@@ -27,7 +27,7 @@ Run the check script on both CSV files before writing it. A report built on rows
 
 ## Level 3: the leadership brief (for a reader with two minutes)
 
-One page (`leadership-brief-template.md`): what is working, what stalled and why, the decisions needed, the fixes shipped and whether they landed, and the next review date. Every figure in it must be traceable to the tracker or the diagnosis sheet. The same script drafts it, leaving the decisions and the limit sentence for a person to write; edit the draft before sending it. If the evidence is thin, the brief says so at the top, with *n*.
+One page (`leadership-brief-template.md`). It opens with the decision asked for, in one sentence: who approves what, by when. Then come what is working, what stalled and why, the decisions needed with their options, the fixes shipped and whether they landed, and the next review date. Every figure in it must be traceable to the tracker or the diagnosis sheet. The same script drafts it, leaving the opening sentence, the decisions and the limit sentence for a person to write; edit the draft before sending it. If the evidence is thin, the brief says so at the top, with *n*.
 
 ## The loop
 

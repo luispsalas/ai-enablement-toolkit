@@ -1,8 +1,10 @@
 # AI adoption brief, period ending 2026-11-16 (draft)
 
-*Draft built by `tools/build_reports.py`. Write section 3 and the limit sentence, edit the evidence lines, then save as `brief-<date>.md`.*
+*Draft built by `tools/build_reports.py`. Write the decision sentence, section 3 and the limit sentence, edit the evidence lines, then save as `brief-<date>.md`.*
 
 *Example data (synthetic), not a real rollout.*
+
+**Decision asked for:** *TO WRITE by hand: who is asked to approve what, by when, in one sentence, or "No decision needed this period."*
 
 **Evidence base:** 11 interview(s), 3 team(s), sources: interview, usage log. **n = 11.** *TO WRITE: one sentence on any limit the reader must know first.*
 
@@ -21,7 +23,7 @@
 
 ## 3. Decisions needed
 
-*TO WRITE by hand: at most three, each a question the reader can answer (decision · options · recommended, because · by date).*
+*TO WRITE by hand: at most three, each a question the reader can answer, with at least two options, one of them doing less (question · decided by, by date · options · recommended by, because).*
 
 ## 4. Fixes shipped, and whether they landed
 

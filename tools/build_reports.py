@@ -18,8 +18,9 @@ The rules it follows are in adoption-kit/REPORTING.md:
 - Real and example (synthetic) data never share a file, so inputs that mix
   them are refused.
 - A snapshot of real data is never compared with one of example data.
-- The brief is a DRAFT: section 3 (decisions) and the evidence-base limit are
-  left for a person to write, and the evidence lines should be edited.
+- The brief is a DRAFT: the opening decision sentence, section 3 (decisions) and
+  the evidence-base limit are left for a person to write, and the evidence lines
+  should be edited.
 
 Exit code 0 = all three files written, 1 = the CSV checks failed, 2 = an input
 could not be read, did not match its template, the tracker has no rows, or an
@@ -239,10 +240,12 @@ def brief(date, diag, track, pages, example):
     n, teams, sources = evidence(diag, track)
     by_stall = {r["stall_id"]: r for r in diag}
     out = [f"# AI adoption brief, period ending {date} (draft)", "",
-           "*Draft built by `tools/build_reports.py`. Write section 3 and the limit sentence, edit the "
-           "evidence lines, then save as `brief-<date>.md`.*", ""]
+           "*Draft built by `tools/build_reports.py`. Write the decision sentence, section 3 and the limit "
+           "sentence, edit the evidence lines, then save as `brief-<date>.md`.*", ""]
     if example:
         out += ["*Example data (synthetic), not a real rollout.*", ""]
+    out += ["**Decision asked for:** *TO WRITE by hand: who is asked to approve what, by when, in one sentence, "
+            "or \"No decision needed this period.\"*", ""]
     out += [f"**Evidence base:** {n} interview(s), {teams} team(s), sources: {', '.join(sources) or 'none'}. "
             f"**n = {n}.** *TO WRITE: one sentence on any limit the reader must know first.*",
             "", "## 1. What is working", ""]
@@ -265,8 +268,8 @@ def brief(date, diag, track, pages, example):
     if not stalled:
         out.append("| nothing this period | | | | |")
     out += ["", "## 3. Decisions needed", "",
-            "*TO WRITE by hand: at most three, each a question the reader can answer "
-            "(decision · options · recommended, because · by date).*",
+            "*TO WRITE by hand: at most three, each a question the reader can answer, with at least two options, "
+            "one of them doing less (question · decided by, by date · options · recommended by, because).*",
             "", "## 4. Fixes shipped, and whether they landed", ""]
     if pages:
         out += ["| Fix | Shipped | Checked | Result |", "|---|---|---|---|"]
