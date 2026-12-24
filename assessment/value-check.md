@@ -54,7 +54,7 @@ For each claimed gain, write down:
 | Stage | What goes into the record |
 |---|---|
 | **Idea accepted** | The goal and a first choice of measures. Copy any starting figures from the needs assessment with their labels |
-| **Before the pilot** | Fix the measures, the baseline, the comparison, the thresholds and the review dates. Replace estimates with measured figures where a short count is possible |
+| **Before the pilot** | Fix the measures, the baseline, the comparison, the thresholds and the review dates. Replace estimates with measured figures where a short count is possible. Write down the [review hours you expect](../governance/oversight-levels.md#do-the-reviewers-have-the-hours), to compare with the work that actually moved |
 | **During the pilot** | Collect results the same way as the baseline. Keep adoption in the usage tracker. Record work moved as it appears, not only at the end |
 | **At each review** | Results against the baseline and the comparison, work moved, who confirmed the gain, and the decision |
 | **After rollout** | Measure again, the same way, on the wider group, a few months on. Pilot groups are often keener than everyone else, so expect some of the gain to shrink |

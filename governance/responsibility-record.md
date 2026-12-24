@@ -42,7 +42,7 @@ A name on its own changes nothing. Ask each person in the record these four ques
 
 - **Can you see what it did?** They have access to its records and know how to read them.
 - **May you act on it?** They can stop it, change it or refuse a result without asking permission first, or they know who can.
-- **Do you have time for it?** The work is part of their job and not on top of it.
+- **Do you have time for it?** The work is part of their job and not on top of it. For anyone who checks results, [work out the hours](oversight-levels.md#do-the-reviewers-have-the-hours).
 - **Did you say yes?** They know they are named and agreed to it.
 
 One "no" means the row is still empty. The European Union's AI Act asks for something close to this. Organizations that use a high-risk system must give its oversight to people *"who have the necessary competence, training and authority, as well as the necessary support"* ([Regulation (EU) 2024/1689, Article 26(2)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)). That duty applies from December 2027 at the earliest. It is a sensible test for any system that acts, whether or not the law applies to you.

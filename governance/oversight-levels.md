@@ -2,7 +2,7 @@
 
 *Part of the [AI Enablement Toolkit](../README.md).*
 
-How much human review an AI task needs, how to choose that level for each task, and how to check that the review is real. The four levels come from the [Human-in-the-Loop](https://luispsalas.github.io/applied-ai-concepts/concepts/human-in-the-loop.html) entry of the Applied AI Concepts wiki. This page adds the part a team needs to use them: which level fits a task, what evidence moves a task between levels, and the signs that a review step has stopped working.
+How much human review an AI task needs, how to choose that level for each task, whether the people named have the hours for it, and how to check that the review is real. The four levels come from the [Human-in-the-Loop](https://luispsalas.github.io/applied-ai-concepts/concepts/human-in-the-loop.html) entry of the Applied AI Concepts wiki. This page adds the part a team needs to use them: which level fits a task, how many hours that level takes, what evidence moves a task between levels, and the signs that a review step has stopped working.
 
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The example below is made up to show the page in use. Until teams have set levels with it, treat it as a starting draft to adapt.
@@ -24,8 +24,6 @@ How much human review an AI task needs, how to choose that level for each task, 
 | **Human on the loop** | Watches the pattern (logs, counts, alerts) and steps in when something looks wrong, without checking individual outputs. | Errors are cheap, quick to notice and easy to undo, and the system has been reliable on this task for some time. | A wrong output takes effect before anyone sees it, so the alerts must work. |
 | **Human-initiated** | Nothing routinely. The system acts until a person stops it. | Rarely the right choice: only where an error costs almost nothing. | Everything depends on someone noticing and on a stop that has been tested. |
 
-*The agent specification template used three provisional levels until this page. They map as follows: person approves → full review; person reviews a sample or the exceptions → selective review; agent acts and a person reads the log → human on the loop.*
-
 ## Choosing a level
 
 Answer these questions for each task, and write the answers down. The first four are the risk questions the intake canvas already asks, so its answers carry over.
@@ -46,6 +44,37 @@ Two rules sit on top of the table.
 
 The level belongs to the task, never to the tool. One assistant can draft emails under selective review and send offers under full review.
 
+### Write a rule of use
+
+A level says how much an output is checked. It does not say what people may do with it, and a score or a forecast can end up deciding things nobody agreed to. Record three answers next to the level, in the decision log:
+
+- **What may this output be used to decide,** and what may it not?
+- **Who may override it?**
+- **Where is an override recorded,** with its reason?
+
+Without a rule, a person using good judgment and a person working around the system look the same afterwards. For an agent, section 4 of its [specification](agent-spec-template.md) already answers the first question, so add only the other two.
+
+## Do the reviewers have the hours?
+
+Naming a reviewer does not create the time to review. Work out the hours before the pilot starts, and again before the volume grows.
+
+> **Outputs to check in a week × minutes for one real check ÷ 60 = review hours a week**
+
+Time a few real checks to get the minutes, with the source open and at least one wrong output among them. A guess is usually the time it takes to read the output, and reading is not checking.
+
+Then list every control that depends on a person, because review is rarely the only one.
+
+| Control | Times a week | Minutes each | Hours a week | Who | Time set aside? |
+|---|---|---|---|---|---|
+| Checking outputs before they take effect | | | | | |
+| Checking the sample and the cases the rules pick out | | | | | |
+| Reading logs and answering alerts | | | | | |
+| Keeping the rules, the sample and the instructions current | | | | | |
+
+**Each row needs a named person with the time set aside, and its hours count as a cost.** Enter them as work moved in the [value check](../assessment/value-check.md#where-the-effort-went). A control with no person or no hours behind it exists only on paper.
+
+**When the hours do not fit,** give people more time, lower the volume, narrow the task, or do not run it at that volume. Being short of reviewers is not evidence that the system is reliable, so it never justifies a lighter level on its own.
+
 ## Is the review real?
 
 A review step can exist on paper and check nothing. As the wiki puts it, *"An oversight step nobody must use is not oversight"* ([Agency](https://luispsalas.github.io/applied-ai-concepts/concepts/agency-ai-systems.html)). Watch for these signs, each with a simple check:
@@ -53,8 +82,8 @@ A review step can exist on paper and check nothing. As the wiki puts it, *"An ov
 | Sign | Check |
 |---|---|
 | **Almost everything is approved.** The wiki calls approval rates approaching 100% the clearest available signal that review has become ratification ([Automation Bias](https://luispsalas.github.io/applied-ai-concepts/concepts/automation-bias.html)). | Slip in a few known errors, as in the drill in [reviewing AI output](../literacy/reviewing-ai-output.md), and count how many are caught. |
-| **Reviewers have no time for it.** | Measure the time spent per review, and give the step a time budget in people's work, not on top of it. |
-| **Corrections are never recorded.** | Record each override. The human override rate is a defined metric in the [AI Observability Toolkit](https://github.com/luispsalas/ai-observability-toolkit/blob/main/data/metrics.csv). |
+| **Reviewers have no time for it.** | Time a few reviews and compare them with the minutes you [planned for](#do-the-reviewers-have-the-hours). Reviews that take far less are probably being skimmed. |
+| **Corrections are never recorded.** | Compare the overrides on record with what the [rule of use](#write-a-rule-of-use) asks for. The human override rate is a defined metric in the [AI Observability Toolkit](https://github.com/luispsalas/ai-observability-toolkit/blob/main/data/metrics.csv). |
 | **Reviewers only check what is there.** | Ask what is missing as well as what is wrong. |
 | **The review can be skipped, and is.** | Make the step required, or record the level the task actually runs at. |
 
@@ -82,6 +111,18 @@ A review step can exist on paper and check nothing. As the wiki puts it, *"An ov
 **Ticket triage.** The canvas sent this idea to a four-week pilot with two agents. A misrouted ticket can be moved back, it affects one ticket, and agents see it at once, so on those answers it could run lighter. The rule above still makes it **start at full review**: the two agents check every routing before it takes effect. The team lead's two-week count of misroutes, from the needs assessment, is the baseline.
 
 At the end of the pilot, the agents had corrected 38 of 1,012 routings, below the threshold of 5% agreed at the start. The process owner moves triage to **selective review** and logs the decision: every ticket marked urgent is checked, plus one in ten of the rest, and every correction is recorded. If corrections rise above the threshold, or the categories change, triage goes back to full review.
+
+**The rule of use for triage.** The category and queue decide where a ticket goes first. They are not used to close a ticket or to compare agents. Any agent can move a ticket, and the CRM records each move with its reason.
+
+**The hours.** In the pilot, a check took about 0.8 minutes, going by the agents' own report of 20 minutes a day each. The team lead timed ten checks to confirm it. With all 12 agents using it, triage handles about 1,500 tickets a week, so full review would take 20 hours. Selective review covers about 350 of them, made up of some 45 urgent tickets a day and one in ten of the rest.
+
+| Control | Times a week | Minutes each | Hours a week | Who | Time set aside? |
+|---|---|---|---|---|---|
+| Checking urgent tickets and one in ten of the rest | 350 | 0.8 | 4.7 | the 12 agents | Yes, in the shift plan |
+| Comparing corrections with the threshold | 1 | 30 | 0.5 | process owner | Yes |
+| Updating the category definitions when products change | 1 | 60 | 1.0 | **nobody** | **No** |
+
+The empty row was the useful one. Everyone had assumed the definitions would stay current, and the checks depend on them. The team lead took it on before the rollout, and all 6.2 hours went into the value check. The move to selective review rested on the 38 corrections in 1,012 routings, and the saved hours were not part of the case for it.
 
 **Retention offers.** The canvas stopped the original design and brought it back as an offer that the AI drafts and an account manager approves. Offers move money and reach customers, so this one **stays at full review**: no offer goes out until a named person approves it.
 
