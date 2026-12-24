@@ -86,7 +86,29 @@ The main new threat is instructions hidden in content the agent reads: an email,
 | Keep secrets out of what the model can read. Inject them at the point of use | Enable |
 | Run the agent in an isolated environment with network access limited to an approved list, so a compromised step cannot reach further | Enable |
 | Check every tool, plugin and connector before adding it, as you would any software supplier ([connector review](connector-review.md)) | Enable |
+| Check each action just before it runs, and hold the ones that do not belong ([below](#check-each-action-before-it-runs)) | Build, Use |
 | Test the agent against attempts to misuse it before launch and after each significant change | Build, Use |
+
+### Check each action before it runs
+
+Permissions say what an agent may do in general. A check on each action asks whether this one belongs in this task. The system around the model runs it, so it counts as a rule and not as guidance. Hold or block an action when:
+
+| The action | Why it is a warning |
+|---|---|
+| **Uses a tool the agent was not given** | Nobody approved that tool for this task, so the request came from a mistake or from hidden instructions |
+| **Sends something to a destination that neither the person nor your own settings named** | An address that appears only in something the agent read, or in its own text, does not count as named. Hidden instructions put the attacker's address in exactly those places |
+| **Reads passwords, keys or other credentials** | Few tasks need them, and the ones that do should receive them at the point of use |
+
+Some honest tasks will trip the second check, such as sending a file to an address found in a contract. Hold those for a person, and show them where the address came from.
+
+**Turn a check on in two stages.**
+
+1. **Observe.** The check records what it would have stopped and lets everything through. Read the findings with the agent's owner and correct the false alarms.
+2. **Enforce.** The check now stops the action. Before relying on it, plant one action it should catch and confirm that it does.
+
+An action that is never acceptable, such as using a tool the agent was not given, can be enforced from the first day. While a check only observes, it protects nothing, so set the [oversight level](oversight-levels.md) as if it were not there. Enforcing it does not justify a lighter level either, because that still takes measured results on the task.
+
+**What these checks miss.** A command can be written so that a pattern does not recognize it, and an approved destination can still be misused, for example a public file-sharing site. They also cost some usefulness. In one research design that keeps untrusted content from steering an agent's actions, the agent completed 77% of a benchmark's tasks, against 84% without the protection ([Debenedetti et al., 2025](https://arxiv.org/abs/2503.18813)).
 
 ## Explainability and traceability
 
@@ -184,7 +206,7 @@ The controls above only work if the people around the agent understand it. Revie
 Each layer covers something the ones before it cannot. The further down the list, the less the safety depends on the model's judgment. Use the lower layers for anything costly to get wrong.
 
 1. **An automated reviewer** checks risky actions before they run. It catches most problems and misses some.
-2. **Blocked actions and permissions** apply before any judgment, every time.
+2. **Blocked actions, permissions and [checks on each action](#check-each-action-before-it-runs)** apply before any judgment, every time.
 3. **A sandbox** limits what a running action can reach, including anything it starts.
 4. **An isolated environment** holds no secrets the agent does not need, and limits where data can go.
 5. **Independent checks and a person's approval** at the point where work leaves the agent's environment, because that is where actions become permanent.
@@ -209,12 +231,14 @@ The practices above are drawn from, and written in this toolkit's own words from
 9. OWASP GenAI Security Project, [*Agentic AI: Threats and Mitigations*](https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/), February 17, 2025.
 10. Shavit, Agarwal, Brundage and others (OpenAI), [*Practices for Governing Agentic AI Systems*](https://cdn.openai.com/papers/practices-for-governing-agentic-ai-systems.pdf), December 2023.
 11. Díaz, Kern and Olive (Google), [*Google's Approach for Secure AI Agents*](https://research.google/pubs/an-introduction-to-googles-approach-for-secure-ai-agents/), 2025.
+12. Debenedetti, Shumailov, Fan and others, [*Defeating Prompt Injections by Design*](https://arxiv.org/abs/2503.18813), arXiv 2503.18813, 2025, read December 24, 2026.
 
 **Vendor guidance**
 
-12. Anthropic, [*Our framework for developing safe and trustworthy agents*](https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents), August 4, 2025.
-13. Anthropic, [*Building effective AI agents*](https://www.anthropic.com/engineering/building-effective-agents), December 19, 2024.
-14. Anthropic, [*Writing effective tools for AI agents*](https://www.anthropic.com/engineering/writing-tools-for-agents), September 11, 2025, and [*Effective context engineering for AI agents*](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), September 29, 2025.
-15. Anthropic, [*How we built Claude Code auto mode*](https://www.anthropic.com/engineering/claude-code-auto-mode), March 25, 2026.
-16. Anthropic, Claude Code documentation: [Best practices](https://code.claude.com/docs/en/best-practices), [Permissions](https://code.claude.com/docs/en/permissions), [Sandboxing](https://code.claude.com/docs/en/sandboxing) and [Hooks](https://code.claude.com/docs/en/hooks), read November 18, 2026.
-17. IBM (Cole Stryker), [*What are Components of AI Agents?*](https://www.ibm.com/think/topics/components-of-ai-agents), March 11, 2025, updated March 2, 2026.
+13. Anthropic, [*Our framework for developing safe and trustworthy agents*](https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents), August 4, 2025.
+14. Anthropic, [*Building effective AI agents*](https://www.anthropic.com/engineering/building-effective-agents), December 19, 2024.
+15. Anthropic, [*Writing effective tools for AI agents*](https://www.anthropic.com/engineering/writing-tools-for-agents), September 11, 2025, and [*Effective context engineering for AI agents*](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), September 29, 2025.
+16. Anthropic, [*How we built Claude Code auto mode*](https://www.anthropic.com/engineering/claude-code-auto-mode), March 25, 2026.
+17. Anthropic, Claude Code documentation: [Best practices](https://code.claude.com/docs/en/best-practices), [Permissions](https://code.claude.com/docs/en/permissions), [Sandboxing](https://code.claude.com/docs/en/sandboxing) and [Hooks](https://code.claude.com/docs/en/hooks), read November 18, 2026.
+18. IBM (Cole Stryker), [*What are Components of AI Agents?*](https://www.ibm.com/think/topics/components-of-ai-agents), March 11, 2025, updated March 2, 2026.
+19. Theseus Guard, [*Tool-Call Guard*](https://github.com/Theseus-Guard/ct-toolkit/blob/1bdabc4/website/docs/concepts/tool-call-guard.md), documentation for ct-toolkit v0.5.4, read December 24, 2026. One example of the checks on each action, with observe and enforce modes. It is a small open-source project with one main author, and its documentation lists known gaps without giving figures on how much it misses. Listing it is not a recommendation.
