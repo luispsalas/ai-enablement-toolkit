@@ -5,7 +5,7 @@
 **Reusable material for bringing AI tools into a team: finding out why people stop using them, building the literacy to use them well, and reporting what changed.**
 
 > [!NOTE]
-> **Work in progress.** 29 of 34 items are available today. The other 5 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
+> **Work in progress.** 30 of 35 items are available today. The other 5 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
 
 ## At a glance
 
@@ -60,6 +60,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 | [**Shared context kit**](governance/shared-context.md) | How a team keeps the facts and rules its AI tools work from: where each one belongs, a page to copy, when to update it, and a ten-question test | **available** |
 | [**Connector review**](governance/connector-review.md) | Eight questions to answer before an AI tool is connected to another system, such as a CRM or a shared drive: what it can do there, whose access it uses, when that access ends and what is recorded, with a worked example | **available** |
 | [**Governing AI agents: safety practices**](governance/agent-safety-practices.md) | Practices for any AI agent or automation that acts on its own, from design to use: defined outcomes, risk, security, traceability, timeliness, human control, privacy, cost, incidents and skills, with a pre-run checklist and sources | **available** |
+| [**Incident playbook**](governance/incident-playbook.md) | What a small team does when an agent or automation causes harm or nearly does: five steps from noticing it to learning from it, the reporting deadlines to check, a one-page record and an example | **available** |
 | [**AI agent specification template**](governance/agent-spec-template.md) | What a delivery team builds from: goal and owner, data it must never see, tools and permissions, what it may do alone, with approval or never, failure paths with an emergency stop and a way to roll back, success metrics with a locked acceptance bar, and how changes are handled after go-live, with an example | **available** |
 
 ### Assessment
@@ -123,7 +124,7 @@ PRINCIPLES.md   the working principles behind the toolkit
 adoption-kit/   interview guide, diagnosis sheet, feedback template, usage tracker, usage-log guide,
                 REPORTING.md, leadership brief template, and the two CSV templates
 literacy/       the skills overview, the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card, the daily practice guide and the keep, practice or hand over map; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
-governance/     the AI operating model one-pager and its role limits, the responsibility record, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use page, the AI and agent inventory (with its CSV template), the shared context kit and the connector review
+governance/     the AI operating model one-pager and its role limits, the responsibility record, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use page, the AI and agent inventory (with its CSV template), the shared context kit, the connector review and the incident playbook
 assessment/     the business AI needs assessment, the use-case intake and prioritization canvas, the systems review and the value baseline and check
 rollout/        the walkthrough script and card, and the office hours and release briefing templates
 tools/          check_lists.py (32 rules), build_reports.py (the report generator) and their tests

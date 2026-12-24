@@ -37,7 +37,7 @@ Fix owners follow the [diagnosis sheet](../adoption-kit/diagnosis-sheet.md): a *
 
 **A short route for low-risk ideas.** An idea needs no further review if it uses an approved tool, touches only public or internal data, and has a person [check every output](oversight-levels.md) before use. The process owner logs it with its date and one stop rule, and it can start the same week. Anything else, or any doubt, takes the full route.
 
-**Emergency stop and escalation.** Any tool or agent that acts on its own has a stop that named people can trigger, tried before it goes live (see its [specification](agent-spec-template.md)). Those people can stop it without asking first. Only the process owner can start it again, once the cause is understood and the fix has been tested. The process owner also decides whether it keeps running when its provider changes the model or the terms. When stopping is not your call, send what you saw and what you recommend to the process owner, or to the sponsor if they cannot be reached, and log the decision with its date. Work waiting on it stays on hold, even when nobody answers.
+**Emergency stop and escalation.** Any tool or agent that acts on its own has a stop that named people can trigger, tried before it goes live (see its [specification](agent-spec-template.md)). Those people can stop it without asking first, and the [incident playbook](incident-playbook.md) says what happens next. Only the process owner can start it again, once the cause is understood and the fix has been tested. The process owner also decides whether it keeps running when its provider changes the model or the terms. When stopping is not your call, send what you saw and what you recommend to the process owner, or to the sponsor if they cannot be reached, and log the decision with its date. Work waiting on it stays on hold, even when nobody answers.
 
 ## 3. What each review checks
 
@@ -46,6 +46,7 @@ Pick a cadence and keep it ([`REPORTING.md`](../adoption-kit/REPORTING.md) sugge
 - Adoption for each team and tool, as *n of N* with its source, and stalls by class;
 - Open feedback pages by priority, any follow-up past its date, and pilots against their stop rules;
 - The [AI and agent inventory](ai-inventory.md): systems found, added or retired, and rows past their review date (enablement keeps the file);
+- Open incidents and near misses, and whether the change each one led to was made;
 - Decisions needed, which go into the [leadership brief](../adoption-kit/leadership-brief-template.md) for the sponsor.
 
 Every decision goes into a short log with its date and owner, so a settled question is not reopened.

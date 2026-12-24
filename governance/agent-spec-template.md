@@ -59,7 +59,7 @@ Grant the least that the job needs. Include every outside service or channel it 
 | Input that tries to steer the agent | | | |
 | A step that fails without an error | | | |
 
-Every path ends somewhere a person will see, so a failure that is only logged, where nobody looks, has no path. Detect a step that fails without an error from its results where they land, such as the records it wrote, because the agent's own report will say it succeeded.
+Every path ends somewhere a person will see, so a failure that is only logged, where nobody looks, has no path. If one causes harm or nearly does, follow the [incident playbook](incident-playbook.md). Detect a step that fails without an error from its results where they land, such as the records it wrote, because the agent's own report will say it succeeded.
 
 **Who can act.** Name a person for each row. A stop that has never been tried is not known to work ([Know how to stop, and who decides](../PRINCIPLES.md#know-how-to-stop-and-who-decides)).
 

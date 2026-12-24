@@ -174,7 +174,7 @@ An agent that runs unattended spends money unattended. Limits make cost a govern
 
 ## Change, monitoring and incidents
 
-Agents change when their models, tools or data change, often without any visible error. Problems are found by measuring and watching, rarely by someone noticing.
+Agents change when their models, tools or data change, often without any visible error. Problems are found by measuring and watching, rarely by someone noticing. The [incident playbook](incident-playbook.md) turns the last three practices into steps.
 
 | Practice | Stage |
 |---|---|

@@ -32,7 +32,7 @@ One record per system. Every answer is a named person, and the third column says
 | **Who answers for its work day to day?** | | Inventory, `owner` | |
 | **Who approves or checks single results?** | | [Oversight level](oversight-levels.md) | |
 | **Who follows the outside parts it depends on,** such as the model's provider? | | Contract or provider notices | |
-| **Who answers to a person it has harmed,** and to whom do they report it? | | Complaint or incident route | |
+| **Who answers to a person it has harmed,** and to whom do they report it? | | Complaint or [incident](incident-playbook.md) route | |
 
 One person can appear in several rows. An empty row is a finding, and so is a row that names a team.
 
