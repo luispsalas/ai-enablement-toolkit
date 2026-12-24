@@ -19,7 +19,7 @@ A team exercise for deciding, skill by skill, what people keep doing themselves,
 
 | Column | What it means | What belongs here | To move a skill here |
 |---|---|---|---|
-| **Keep** | People do it themselves. AI may help, but does not do it. | Any skill needed to check the AI's output. Decisions someone must answer for. Work where the relationship is the point. | Nothing: this is where every skill starts. |
+| **Keep** | People do it themselves. AI may help, but does not do it. | Any skill needed to check the AI's output. Judging what good work looks like. Decisions someone must answer for, including whether something should be done at all. Work where the relationship is the point. | Nothing: this is where every skill starts. |
 | **Practice** | AI does most of it. People still do some of it on purpose, so they can check it and take over when needed. | Skills the team must be able to fall back on, or that keep a reviewer's judgment sharp. | Say how and how often: the [judgment drill](reviewing-ai-output.md#the-judgment-drill), a sample done by hand each month, a rotation. |
 | **Hand over** | AI does it. People check it at the task's oversight level, with no deliberate practice. | Work where errors are cheap, quick to notice and easy to undo, and the skill is not needed to check anything else. | A measured record on real work, and a reviewer who can tell right from wrong (see below). |
 

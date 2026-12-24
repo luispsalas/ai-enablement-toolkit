@@ -6,7 +6,7 @@ One page to keep beside any AI chat tool: how to ask, and what to do before you 
 
 ## Before you type
 
-- **The model knows only what you tell it.** Unless the tool has memory or saved instructions turned on, every conversation starts from nothing.
+- **The model knows only what you tell it.** Unless the tool has memory or saved instructions turned on, every conversation starts from nothing. Before you send, ask whether a capable stranger could do this task from your message alone. If they would have to ask you something first, add the answer.
 - **Put in only the data this tool is allowed.** The [acceptable-use page](../governance/acceptable-use.md) says which data may go into which kind of tool. If the task works without real names or figures, leave them out.
 
 ## How to ask
@@ -14,10 +14,10 @@ One page to keep beside any AI chat tool: how to ask, and what to do before you 
 Copy it and fill in only the fields that prevent a misunderstanding. The more sensitive the task, the more explicit the context should be.
 
 ```
-Context: I work in [area / company / sector]. The goal is [purpose].
+Context: I work in [area / company / sector]. The goal is [purpose]. [Who] will use the result to [decision or next step].
 Task: [one clear, specific instruction]
 Constraints: [length, tone, format, what to leave out]
-Expected result: [table, list, paragraphs, draft]
+Expected result: [table, list, paragraphs, draft]. It is finished when it has [what it must contain].
 Role (optional): Write as [profile], for [audience].
 ```
 
@@ -32,7 +32,7 @@ Role (optional): Write as [profile], for [audience].
 ## Three habits
 
 1. **Give the context up front.** Do not assume the model knows your organization.
-2. **Treat the first answer as a draft.** Ask for changes: shorter, another tone, a different format.
+2. **Treat the first answer as a draft.** Ask for changes, such as a shorter version or another tone. When the answer argues for something, ask for the strongest case against it too. That gives you more to think about, but it does not check the facts.
 3. **Leave out data the task does not need.** Generic or anonymized examples often work just as well.
 
 ## Before you rely on the answer
