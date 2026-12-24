@@ -5,7 +5,7 @@
 **Reusable material for bringing AI tools into a team: finding out why people stop using them, building the literacy to use them well, and reporting what changed.**
 
 > [!NOTE]
-> **Work in progress.** 28 of 33 items are available today. The other 5 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
+> **Work in progress.** 29 of 34 items are available today. The other 5 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
 
 ## At a glance
 
@@ -35,6 +35,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 
 | Item | What it does | Status |
 |---|---|---|
+| [**Skills for working with AI**](literacy/skills-overview.md) | A one-page diagram of the skills a person needs, from understanding a tool to deciding with its help, with the toolkit page for each and what the organization provides around them | **available** |
 | [**AI literacy deck** (Spanish - Costa Rica)](literacy/deck/) | 19 slides for non-technical teams: governance, blind spots, security, tools, prompting, glossary · [open the deck →](https://luispsalas.github.io/ai-enablement-toolkit/literacy/deck/alfabetizacion-ia-deck.html) | **available** |
 | [**AI literacy deck** (English - General)](literacy/deck/) | The same 19 slides for a general, international audience, framed by OECD sources, with EU, NIST and ISO references · [open the deck →](https://luispsalas.github.io/ai-enablement-toolkit/literacy/deck/ai-literacy-deck.html) | **available** |
 | [**Reviewing AI output**](literacy/reviewing-ai-output.md) | Where AI errors hide in fluent output, a short routine for checking what matters, and a drill to build the skill | **available** |
@@ -121,13 +122,13 @@ Python 3, standard library only. The documents are plain Markdown and CSV, so th
 PRINCIPLES.md   the working principles behind the toolkit
 adoption-kit/   interview guide, diagnosis sheet, feedback template, usage tracker, usage-log guide,
                 REPORTING.md, leadership brief template, and the two CSV templates
-literacy/       the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card, the daily practice guide and the keep, practice or hand over map; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
+literacy/       the skills overview, the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card, the daily practice guide and the keep, practice or hand over map; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
 governance/     the AI operating model one-pager and its role limits, the responsibility record, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use page, the AI and agent inventory (with its CSV template), the shared context kit and the connector review
 assessment/     the business AI needs assessment, the use-case intake and prioritization canvas, the systems review and the value baseline and check
 rollout/        the walkthrough script and card, and the office hours and release briefing templates
 tools/          check_lists.py (32 rules), build_reports.py (the report generator) and their tests
 examples/       trial-n1/: the first trial (n = 1, real, anonymized); synthetic-rollout/: made-up data, two reports apart, and an AI inventory; operating-model-example.md: a made-up team of five
-assets/         the banner
+assets/         the banner and the diagrams
 ```
 
 ## How it was built
