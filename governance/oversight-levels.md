@@ -40,7 +40,7 @@ Answer these questions for each task, and write the answers down. The first four
 Two rules sit on top of the table.
 
 - **Start strict, and earn lighter levels with evidence.** A new task starts at full review in its pilot, unless every answer above points the other way.
-- **Some decisions start at full review regardless:** anything involving money, access to systems or data, or a person's record.
+- **Some decisions start at full review regardless:** anything involving money, access to systems or data, or a person's record. **Decisions involving money stay there.** The one exception is an amount under a written limit, which the process owner proposes and the sponsor approves. The limit covers each decision and the total for a day, and it is enforced by the system and not by the AI's instructions. Below it, the rules for [moving between levels](#moving-between-levels) apply.
 
 The level belongs to the task, never to the tool. One assistant can draft emails under selective review and send offers under full review.
 

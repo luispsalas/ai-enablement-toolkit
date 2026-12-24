@@ -55,6 +55,14 @@ If your organization already classifies its data, use its classes and keep the c
 | Decisions about a person: hiring, pay, performance, eligibility | Ask first. A person makes the decision, at [full review](oversight-levels.md#the-four-levels), and some laws set further duties. |
 | Legal, medical or financial advice to anyone | Ask first. |
 
+### When AI joins a meeting or speaks for you
+
+| Use | Rule |
+|---|---|
+| Recording a meeting or taking notes in it | Tell everyone before it starts, and say who will get the notes. If someone objects, take notes by hand. Some laws may require consent as well. |
+| Attending a meeting in your place | Ask the process owner first. It may listen and report back if everyone there knows it is an AI and whom it stands in for. |
+| Agreeing to anything for you or the organization, such as a price, a deadline or a contract | Never. A person makes the commitment. |
+
 ## When to ask first
 
 Ask before going ahead when the data or the use is not in the tables above, when a table says to ask, or when a new tool comes along. **Not listed does not mean allowed, and it does not mean forbidden.** It means ask.

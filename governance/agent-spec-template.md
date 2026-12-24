@@ -47,7 +47,7 @@ Grant the least that the job needs. Include every outside service or channel it 
 | Decision | Who makes it | Allowed | Oversight |
 |---|---|---|---|
 
-**Allowed:** *alone*, *with approval*, or *never*. List what the agent must never do as rows of their own, so the boundary is written down and can be tested. For each *with approval* decision, say how long the approver has and what happens if nobody answers in time. The safe default holds the work until someone decides.
+**Allowed:** *alone*, *with approval*, or *never*. List what the agent must never do as rows of their own, so the boundary is written down and can be tested. Agreeing to a price, a deadline or a contract for the organization is always one of them. For each *with approval* decision, say how long the approver has and what happens if nobody answers in time. The safe default holds the work until someone decides.
 
 **Oversight:** *full review*, *selective review*, *human on the loop* or *human-initiated*, as the [AI oversight levels](oversight-levels.md) page defines them. Any decision involving money, access or a person's record starts at *full review*.
 

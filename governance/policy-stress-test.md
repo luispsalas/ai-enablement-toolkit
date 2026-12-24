@@ -77,16 +77,18 @@ Give each fix an owner and a date, then run the same situations again. Repeat th
 
 On December 24, 2026 the test was run on this toolkit's governance pages, read as if they were a company's policy. The AI coding agent that helps write the toolkit did the reading alone, so this shows how the test works and is not an independent review.
 
-| Situation | Result | Why |
-|---|---|---|
-| AI drafts a reply and a person sends it | **Clear** | [Acceptable use](acceptable-use.md) requires a person to read and approve anything sent outside, says who clears customer data, and tells people whom to ask. The [operating model](operating-model.md) says who can overturn the answer |
-| AI answers routine questions and a person checks a sample | **Clear** | It starts at full review. The [oversight levels](oversight-levels.md#moving-between-levels) page says the process owner may move it to a lighter level, what evidence that takes, and that the decision is logged. The sponsor can overturn it |
-| AI handles the conversation and grants a refund | **Unclear** (3) | Anything involving money *starts* at full review. No page says whether it may ever move to a lighter level, so two careful readers could give different answers |
-| AI takes notes in a meeting | **Unclear** (5) | The data rules cover what is recorded. Nothing says the other people in the meeting must be told |
-| AI attends in an employee's place | **Unclear** (1, 3, 5) | No page describes it. The rule to ask when something is not listed gives a person to ask, and gives that person nothing to decide by |
-| AI agrees to a deadline or a price on someone's behalf | **Unclear** (1, 3, 5) | The [agent specification](agent-spec-template.md) lists what an agent must never do, and no page says whether committing the organization belongs on that list |
+| Situation | First result | Why | After the fix |
+|---|---|---|---|
+| AI drafts a reply and a person sends it | **Clear** | [Acceptable use](acceptable-use.md) requires a person to read and approve anything sent outside, says who clears customer data, and tells people whom to ask. The [operating model](operating-model.md) says who can overturn the answer | No change |
+| AI answers routine questions and a person checks a sample | **Clear** | It starts at full review. The [oversight levels](oversight-levels.md#moving-between-levels) page says the process owner may move it to a lighter level, what evidence that takes, and that the decision is logged. The sponsor can overturn it | No change |
+| AI handles the conversation and grants a refund | **Unclear** (3) | Anything involving money *started* at full review. No page said whether it could ever move to a lighter level | **Clear.** It [stays at full review](oversight-levels.md#choosing-a-level), except under a written limit that the sponsor approves |
+| AI takes notes in a meeting | **Unclear** (5) | The data rules covered what is recorded. Nothing said the other people in the meeting must be told | **Clear.** [Everyone is told](acceptable-use.md#when-ai-joins-a-meeting-or-speaks-for-you) before it starts |
+| AI attends in an employee's place | **Unclear** (1, 3, 5) | No page described it. The rule to ask when something is not listed gave a person to ask, and gave that person nothing to decide by | **Clear.** The process owner may allow it to listen and report back, if [everyone there knows](acceptable-use.md#when-ai-joins-a-meeting-or-speaks-for-you) |
+| AI agrees to a deadline or a price on someone's behalf | **Unclear** (1, 3, 5) | The [agent specification](agent-spec-template.md) lists what an agent must never do, and no page said whether committing the organization belongs on that list | **Clear.** [Never](acceptable-use.md#when-ai-joins-a-meeting-or-speaks-for-you) |
 
-**What the pattern showed.** The rules for writing to customers hold until the AI acts alone. Standing in for someone was unclear from the first step, because the pages were written about messages, data and tools, and nobody had thought about AI taking a person's place.
+**What the pattern showed.** The rules for writing to customers held until the AI acted alone. Standing in for someone was unclear from the first step, because the pages were written about messages, data and tools, and nobody had thought about AI taking a person's place.
+
+**What it took to fix.** The toolkit's author made three decisions, and they became five sentences and three table rows on pages that already existed. The same reader then ran the six situations again the same day. A clear result means the rule can be found and followed. It does not show that it is the right rule for your organization.
 
 **What the test itself taught us.** The first pass marked the second situation unclear, because the reader had not found the line that names who decides. It was in a later section of a page already on the list. That is why the method asks for a search of every document and for two readers.
 
