@@ -56,7 +56,7 @@ For each claimed gain, write down:
 | Stage | What goes into the record |
 |---|---|
 | **Idea accepted** | The goal and a first choice of measures. Copy any starting figures from the needs assessment with their labels |
-| **Before the pilot** | Fix the measures, the baseline, the comparison, the thresholds and the review dates. Replace estimates with measured figures where a short count is possible. Write down the [review hours you expect](../governance/oversight-levels.md#do-the-reviewers-have-the-hours), to compare with the work that actually moved |
+| **Before the pilot** | Fix the measures, the baseline, the comparison, the thresholds and the review dates. Replace estimates with measured figures where a short count is possible. Run the [readiness check](readiness-check.md). Write down the [review hours you expect](../governance/oversight-levels.md#do-the-reviewers-have-the-hours), to compare with the work that actually moved |
 | **During the pilot** | Collect results the same way as the baseline. Keep adoption in the usage tracker. Record work moved as it appears, not only at the end |
 | **At each review** | Results against the baseline and the comparison, work moved, who confirmed the gain, and the decision |
 | **After rollout** | Measure again, the same way, on the wider group, a few months on. Pilot groups are often keener than everyone else, so expect some of the gain to shrink |
@@ -69,7 +69,7 @@ Budget time for the groundwork, such as writing definitions, organizing informat
 - **Say how many.** Report counts out of totals (*38 of 1,012*), and name the group: two volunteers are not the whole team.
 - **Look at who gained.** The same tool can help some people and slow others. Report differences between groups instead of hiding them in an average.
 - **Keep the labels.** A result compared against an *estimated* baseline is an estimate too.
-- **Separate value from use.** A tool everyone uses can still leave the work no better. That is a finding, not a failure of the record.
+- **Separate value from use, and one person's gain from the organization's.** A tool everyone uses can still leave the work no better. In McKinsey's 2026 survey, 80% of respondents said AI had improved their own productivity, and 37% said it had added anything to their organization's operating profit ([McKinsey, August 2026](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai)). Both figures are what people reported, from a consulting firm that sells this work.
 - **Follow the work to the end.** AI can speed up one step while the result still waits on another. In a randomized trial with 960 social scientists, those given an AI coding agent started 14% more projects than the rest. Six months later they had not submitted or posted more papers, and the authors point to other steps, such as finding data and writing ([Anthropic, 2026](https://www.anthropic.com/research/social-science-rct), a study its maker took part in). Measure what comes out at the end, and ask which step holds it up now.
 
 ### Label each claim

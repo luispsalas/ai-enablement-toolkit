@@ -5,7 +5,7 @@
 **Reusable material for bringing AI tools into a team: finding out why people stop using them, building the literacy to use them well, and reporting what changed.**
 
 > [!NOTE]
-> **Work in progress.** 35 of 37 items are available today. The other 2 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
+> **Work in progress.** 41 of 43 items are available today. The other 2 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
 
 ## At a glance
 
@@ -28,7 +28,8 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 | [**Structured reporting**](adoption-kit/REPORTING.md) | Priority block on feedback pages, status report and one-page leadership brief, written by hand or drafted by the report generator | **available** |
 | [**Report generator**](tools/build_reports.py) | Builds the status report and a draft leadership brief from the CSV files and feedback pages, lists what changed since the last report, and writes nothing if the files fail the checks · [synthetic sample →](examples/synthetic-rollout/) | **available** |
 | [**Usage-log guide**](adoption-kit/usage-log-guide.md) | How to read a tool's own usage report, so tracker figures come from logs and not memory: its definitions, the traps, and keeping a history | **available** |
-| Spanish version of the kit | Interview guide and consent script first | planned |
+| [**Interview guide in Spanish**](adoption-kit/es/guia-de-entrevista.md) | The adoption kit's interview guide and consent script in Spanish, not yet tried in an interview | **available** |
+| Rest of the kit in Spanish | The diagnosis sheet, feedback template and usage tracker | planned |
 | Second trial | Interviews with other people, which lifts *n* above 1 | planned |
 
 ### Literacy
@@ -44,9 +45,11 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 | [**Why governance helps**](literacy/why-governance-helps.md) | A plain-language case for AI governance, for people new to it: what it means, why it lets teams move faster and more safely, and what it is not | **available** |
 | [**Keep, practice or hand over**](literacy/keep-practice-hand-over.md) | A team exercise sorting the skills the work depends on into keep, practice or hand to AI, revisited at each model release, with what to establish before AI takes over a role | **available** |
 | [**Prompt quick-reference card**](literacy/prompt-card.md) | One page for any AI chat tool, for non-technical users: how to ask, and what to check before relying on the answer | **available** |
+| [**Prompt card in Spanish**](literacy/es/tarjeta-de-prompts.md) | The same card in Spanish, with the wording of the Spanish deck | **available** |
 | [**Daily practice guide**](literacy/daily-practice.md) | One person's routine with AI: five questions before handing over a task, when in the day to check, and a short record of what worked and what went wrong | **available** |
 | [**Training check**](literacy/training-check.md) | Whether a session changed what people can do and what they do at work: one task before, after and weeks later, compared with how sure people felt, and a separate record of who is prepared for which responsibility | **available** |
 | [**AI skills by level**](literacy/skill-levels.md) | What a person can be seen doing at four levels, from using a tool safely to answering for a system, for planning training and describing roles | **available** |
+| [**When someone uses AI against you**](literacy/ai-enabled-threats.md) | For organizations that hold personal data: five situations where criminals use AI, one habit that answers most of them, what to settle beforehand and a ten-minute practice | **available** |
 
 ### Governance one-pagers
 
@@ -60,6 +63,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 | [**Who answers for AI work**](governance/responsibility-record.md) | A record per AI system of who allowed it, who set its limits and who answers for it, with a check that each person can act and a test that works back from something it did | **available** |
 | [**Shared context kit**](governance/shared-context.md) | How a team keeps the facts and rules its AI tools work from: where each one belongs, a page to copy, when to update it, and a ten-question test | **available** |
 | [**Connector review**](governance/connector-review.md) | Eight questions to answer before an AI tool is connected to another system, such as a CRM or a shared drive: what it can do there, whose access it uses, when that access ends and what is recorded, with a worked example | **available** |
+| [**Who sets each control**](governance/control-map.md) | For ready-made agents: which controls the vendor fixes, which your organization sets and which are left to the person, with one task followed step by step and the questions to ask the vendor | **available** |
 | [**Governing AI agents: safety practices**](governance/agent-safety-practices.md) | Practices for any AI agent or automation that acts on its own, from design to use: defined outcomes, risk, security, traceability, timeliness, human control, privacy, cost, incidents and skills, with a pre-run checklist and sources | **available** |
 | [**Incident playbook**](governance/incident-playbook.md) | What a small team does when an agent or automation causes harm or nearly does: five steps from noticing it to learning from it, the reporting deadlines to check, a one-page record and an example | **available** |
 | [**AI agent specification template**](governance/agent-spec-template.md) | What a delivery team builds from: goal and owner, data it must never see, tools and permissions, what it may do alone, with approval or never, failure paths with an emergency stop and a way to roll back, success metrics with a locked acceptance bar, and how changes are handled after go-live, with an example | **available** |
@@ -72,7 +76,9 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 | [**Use-case intake and prioritization canvas**](assessment/intake-canvas.md) | For each idea: can it be done, and should it be (value, effort, risk), with stop criteria to disqualify early and five possible decisions | **available** |
 | [**AI tool evaluation scorecard**](assessment/tool-scorecard.md) | Whether an AI tool works in *your* workflow, before you buy it: about ten of your own cases, a way to tell broken from confusing or a poor fit, what the tool is good and bad at, and a decision | **available** |
 | [**Systems review**](assessment/systems-review.md) | The systems an AI tool might reach, one row each: owner, data, whether AI can reach it, and whether access, records and AI settings are in place, ending in a verdict from ready to keep AI out, with an example | **available** |
+| [**Readiness check**](assessment/readiness-check.md) | Whether an accepted idea can start now: five decisions someone has to have made, five things that have to be in place, what the frontline managers say, and how you know each one | **available** |
 | [**Value baseline and check**](assessment/value-check.md) | One record per use case from idea to decision: measures and thresholds fixed before the pilot, a labeled baseline, where the effort went, who confirmed the gain, how sure each claim is, and what waiting costs | **available** |
+| [**Running the sessions**](assessment/running-the-sessions.md) | Notes for whoever leads the assessments: agreeing on words, reading a folder of documents, and checking your own write-up before you send it | **available** |
 
 ### Rollout templates
 
@@ -87,7 +93,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 - **The adoption kit is a method, tried once.** One trial, n = 1, and the person interviewed set up the tool being studied. It produced 2 diagnosis rows, 2 tracker rows and 1 feedback page ([the trial](examples/trial-n1/)), which shows the method runs end to end, not how common any finding is.
 - **It does not measure usage automatically.** The tracker records what people report or what a usage log shows, and every row says which.
 - **The Spanish deck is written for a Costa Rican audience, and the English deck for a general one.** The references in both were checked on each publisher's own page in October 2026.
-- **No research grounding yet.** Nothing here cites adoption studies; if it does later, each source will be checked against the primary first.
+- **Little research behind it so far.** A few pages cite a study or a survey, each read at its source and labeled as what it is. The methods themselves have not been tested against alternatives.
 
 ## Why it matters
 
@@ -124,10 +130,10 @@ Python 3, standard library only. The documents are plain Markdown and CSV, so th
 ```
 PRINCIPLES.md   the working principles behind the toolkit
 adoption-kit/   interview guide, diagnosis sheet, feedback template, usage tracker, usage-log guide,
-                REPORTING.md, leadership brief template, and the two CSV templates
-literacy/       the skills overview, the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card, the daily practice guide, the training check, the skill levels and the keep, practice or hand over map; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
-governance/     the AI operating model one-pager and its role limits, the responsibility record, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use page, the AI and agent inventory (with its CSV template), the shared context kit, the connector review, the incident playbook and the policy stress test
-assessment/     the business AI needs assessment, the use-case intake and prioritization canvas, the tool evaluation scorecard, the systems review and the value baseline and check
+                REPORTING.md, leadership brief template, and the two CSV templates; es/ holds the interview guide in Spanish
+literacy/       the skills overview, the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card, the daily practice guide, the training check, the skill levels, the page on AI-enabled threats and the keep, practice or hand over map; es/ holds the prompt card in Spanish; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
+governance/     the AI operating model one-pager and its role limits, the responsibility record, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use page, the AI and agent inventory (with its CSV template), the shared context kit, the connector review, the incident playbook, the policy stress test and the control map
+assessment/     the business AI needs assessment, the use-case intake and prioritization canvas, the tool evaluation scorecard, the systems review, the readiness check, the notes on running the sessions and the value baseline and check
 rollout/        the change-communication pack, the walkthrough script and card, and the office hours and release briefing templates
 tools/          check_lists.py (32 rules), build_reports.py (the report generator) and their tests
 examples/       trial-n1/: the first trial (n = 1, real, anonymized); synthetic-rollout/: made-up data, two reports apart, and an AI inventory; operating-model-example.md: a made-up team of five

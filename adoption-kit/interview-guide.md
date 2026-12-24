@@ -1,5 +1,7 @@
 # Interview guide: one user, one AI tool
 
+*También en español: [guía de entrevista](es/guia-de-entrevista.md).*
+
 A 20–30 minute conversation with **one person** about **one AI tool** their team was given. The aim is to learn what they actually did with it, not what they think of it. Answers feed the diagnosis sheet (`diagnosis-sheet.md`) and the usage tracker (`usage-tracker.md`).
 
 Use it as written the first few times. Skip a section only when it clearly does not apply, and write down that you skipped it.

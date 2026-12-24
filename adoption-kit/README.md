@@ -10,6 +10,7 @@ A team gets a new AI tool, and a month later few people use it. This kit finds o
 | File | What it is |
 |---|---|
 | [`interview-guide.md`](interview-guide.md) | A 20–30 minute conversation with one person about one tool, with consent script, follow-up prompts and a one-person variant |
+| [`es/guia-de-entrevista.md`](es/guia-de-entrevista.md) | The interview guide and consent script in Spanish. The CSV columns stay in English, because the check script expects them |
 | [`diagnosis-sheet.md`](diagnosis-sheet.md) + `.csv` | One classified row per stall: tool, workflow, training, habit, undetermined, or not a stall |
 | [`feedback-template.md`](feedback-template.md) | One page per issue for its fix owner, with a priority block and a follow-up section |
 | [`usage-tracker.md`](usage-tracker.md) + `.csv` | One row per team and tool, from access to regular use, stalled or dropped |

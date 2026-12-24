@@ -31,7 +31,7 @@ An agent can be described in five parts. Some descriptions split them further an
 | **Memory and state** | The context of the current run, and anything kept between runs | Privacy and data |
 | **Control loop** | The cycle that observes the result, plans the next step, acts and repeats until the goal is met or a person is needed | Timeliness; Cost; Change, monitoring and incidents |
 
-The person in charge sits outside the loop. The loop should hand over to them for anything it cannot undo, and they must be able to stop it.
+The person in charge sits outside the loop. The loop should hand over to them for anything it cannot undo, and they must be able to stop it. When you adopt a ready-made agent, the [control map](control-map.md) shows which controls the vendor sets and which are left to you.
 
 ## Two ideas that run through every practice
 

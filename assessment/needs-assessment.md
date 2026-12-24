@@ -22,7 +22,7 @@ Organizations arrive in two states. Some can name what they want AI to change. O
 
 **Ask how many people will take part.** With one or two people, a single conversation is usually enough. From four people up, plan two to three times as long and split it into several shorter sessions, or the later sections get rushed.
 
-**Keep discovery apart from the deliverables.** The sessions are for asking and listening. The written outputs come afterwards, chosen by the organization from the menu at the end. Producing documents in the room, or every document by default, crowds out the ones that matter.
+**Keep discovery apart from the deliverables.** The sessions are for asking and listening. The written outputs come afterwards, chosen by the organization from the menu at the end. Producing documents in the room, or every document by default, crowds out the ones that matter. [Running the sessions](running-the-sessions.md) has notes for whoever leads them.
 
 ## Path A: the questionnaire
 
@@ -100,7 +100,7 @@ The organization picks which of these it wants. Produce only those.
 |---|---|---|
 | **Idea list** | One line per idea: the problem, who and how often, today's cost and its source, and the goal it serves | Each idea becomes a card in the [intake canvas](intake-canvas.md) |
 | **Baseline record** | The figures from section 2 (or from the wireframe's *Today* row), each labeled measured, reported or estimated, with the date | The [value check](value-check.md), after a pilot |
-| **Readiness gaps** | What is missing in data, skills or rules, each with a suggested owner | The [operating model](../governance/operating-model.md)'s decision log, and the literacy work |
+| **Readiness gaps** | What is missing in data, skills or rules, each with a suggested owner. The [readiness check](readiness-check.md) goes deeper once an idea is accepted | The [operating model](../governance/operating-model.md)'s decision log, and the literacy work |
 | **What to learn first** | The open questions from a wireframe, each with an owner and a date | The next conversation |
 
 ## Example: a customer service and sales team
