@@ -25,7 +25,7 @@ The same table helps adoption. AI that is already built into a system people use
 1. **List the systems.** Start from the answers to the [needs assessment's](needs-assessment.md#3-data-and-systems) *Data and systems* questions, then add what IT knows: the list of applications people sign in to, software purchases, and any system named in an idea on the [intake canvas](intake-canvas.md).
 2. **Fill one row per system** with its owner. The owner answers for access and settings, and IT can usually answer for logs and sign-in.
 3. **Give each row a verdict** from the list below, with the reason in a few words.
-4. **Use it.** The canvas's feasibility questions read from it, each connection worth asking for goes to the connector review, and rows marked *not yet* become work for their owners. Review the table when a system is added, replaced or gains an AI feature.
+4. **Use it.** The canvas's effort questions read from it, each connection worth asking for goes to the connector review, and rows marked *not yet* become work for their owners. Review the table when a system is added, replaced or gains an AI feature.
 
 ## The worksheet
 

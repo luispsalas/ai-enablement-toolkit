@@ -7,7 +7,7 @@ What a person needs to be able to do to work well with AI, in the order the work
 ![Diagram of six steps for working with AI. One, understand what the tool is good at, bad at and unreliable at. A data check then asks whether the information may go in. Two, ask, with the context, the limits and what finished means. Three, improve the draft and know when to stop. Four, check the facts you will rely on against their source, and go back to asking if something is wrong. Five, compare and combine other sources with what you know. Six, decide, with AI laying out the options and a person choosing. Around the steps, the organization provides acceptable-use rules, shared context and oversight levels. At every step, people keep judging what good work looks like, whether something should be done at all, relationships and trust, and answering for the result.](../assets/ai-skills.svg)
 
 > [!IMPORTANT]
-> **A way to explain the skills, not a tested model.** The list is a practical choice and has not been tried in training with a real team. It does not measure how skilled anyone is.
+> **A way to explain the skills, not a tested model.** The list is a practical choice and has not been tried in training with a real team. It does not measure how skilled anyone is. For what each level looks like in practice, see [AI skills by level](skill-levels.md).
 
 ## What each step means
 

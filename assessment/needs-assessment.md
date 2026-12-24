@@ -13,7 +13,7 @@ Organizations arrive in two states. Some can name what they want AI to change. O
 
 - **It does not choose or rank ideas.** It finds them. Each idea it produces still goes through the [intake canvas](intake-canvas.md), which decides whether it can and should be done.
 - **It does not measure value.** It records how the work performs today, and says whether each figure was measured, reported or estimated. The comparison happens after a pilot, against that record.
-- **It does not test skills.** The section on people is a quick snapshot of where they stand. Whether training changed what people do is the planned training pre/post check's job.
+- **It does not test skills.** The section on people is a quick snapshot of where they stand. Whether training changed what people do is the [training check](../literacy/training-check.md)'s job.
 - **It does not set the rules.** It asks what the rules are today. Who decides what is set out in the [operating model](../governance/operating-model.md).
 
 ## Before you start
@@ -47,14 +47,14 @@ For organizations that can name their goals. Each section has a few questions an
 - Which systems would an AI tool need to read from or write to, and do they allow it?
 - Is there any data that must never go into an AI tool?
 
-*For:* the canvas's feasibility scores and its stop check on data. When the answers name several systems, the [systems review](systems-review.md) looks at each one in more depth.
+*For:* the canvas's effort scores and its stop check on data. When the answers name several systems, the [systems review](systems-review.md) looks at each one in more depth.
 
 ### 4. People and skills
 - Who already uses AI tools at work, for what, and with which tools (including ones the organization has not approved)?
 - How confident are people at checking AI output before they rely on it?
 - Who would people go to with a question about an AI tool today?
 
-*For:* a snapshot that shows where literacy work should start. The [AI literacy deck](../literacy/deck/) and [reviewing AI output](../literacy/reviewing-ai-output.md) cover the basics; the planned training pre/post check measures whether they changed anything.
+*For:* a snapshot that shows where literacy work should start. The [AI literacy deck](../literacy/deck/) and [reviewing AI output](../literacy/reviewing-ai-output.md) cover the basics; the [training check](../literacy/training-check.md) measures whether they changed anything.
 
 ### 5. Risk and rules
 - Are there written rules on using AI tools, and does anyone follow them?

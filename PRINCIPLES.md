@@ -47,7 +47,7 @@ AI mistakes rarely look like mistakes: the output is fluent and confident whethe
 
 *"AI literacy changes what people do, not just what they know."* ([AI Literacy](https://luispsalas.github.io/applied-ai-concepts/concepts/ai-literacy.html)). Different roles need different depths, and the test of a training program is whether people work differently afterwards, not whether they completed it. For the people who approve or oversee AI work, literacy is also a control. They need to know how the system fails before they start, or their approval checks nothing.
 
-*In the toolkit:* the [literacy deck](literacy/deck/) and the planned training pre/post check, which measures what changed in practice and will record who is prepared for which role.
+*In the toolkit:* the [literacy deck](literacy/deck/) and the [training check](literacy/training-check.md), which measures what changed in practice and records who is prepared for which responsibility.
 
 ## Measure value, do not assume it
 

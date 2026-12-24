@@ -9,7 +9,7 @@ One record per use case that carries its value from the first idea to a decision
 
 ## What it does not do
 
-- **It is not a return-on-investment model.** It records whether the work improved. Turning that into money, with costs and payback, is a separate step this page does not cover.
+- **It is not a return-on-investment model.** It records whether the work improved. Turning that into money over several years is a separate step. This page only helps with two simple questions: what waiting costs, and how much the tool must save to pay for itself.
 - **It is not a statistics method.** It asks for a fair comparison and an honest count. Where the stakes justify it, a proper experiment design is worth getting help with.
 - **It does not track adoption.** The [usage tracker](../adoption-kit/usage-tracker.md) does that, separately, so that heavy use is never read as value.
 - **It does not monitor the AI system.** Technical and operational measures for a running system belong in a scorecard such as the one in the [AI Observability Toolkit](https://github.com/luispsalas/ai-observability-toolkit/tree/main/business-goals). This record holds the business measures that decide whether the use case is worth keeping.
@@ -29,7 +29,9 @@ Fill in one per use case. Every field above *During and after the pilot* is sett
 | **Baseline** | Each measure's starting value, labeled *measured*, *reported* or *estimated*, with its dates |
 | **Comparison** | What the result will be compared with: the baseline, a group still working the old way, or both |
 | **Threshold** | The result that would justify continuing, and the one that would trigger a stop |
-| **Review dates** | When results are read, set now |
+| **Use needed first** | How many people must use it regularly before a result means anything, as *n of N*. Below that, the record says *too early to tell*, not *no value* |
+| **Where it would show** | In the accounts (a bill that shrinks, a contract not renewed), or only in the work (hours, errors, delay). Say which. Hours saved are not money saved until someone decides what to do with them |
+| **Review dates** | When results are read, set now, with what each date can show: use after a few weeks, a comparison at the end of the pilot, the accounts after a quarter or more |
 | *During and after the pilot* | |
 | **Results** | Each measure at each review, collected the same way as the baseline |
 | **Where the effort went** | See the next section |
@@ -68,6 +70,27 @@ Budget time for the groundwork, such as writing definitions, organizing informat
 - **Look at who gained.** The same tool can help some people and slow others. Report differences between groups instead of hiding them in an average.
 - **Keep the labels.** A result compared against an *estimated* baseline is an estimate too.
 - **Separate value from use.** A tool everyone uses can still leave the work no better. That is a finding, not a failure of the record.
+- **Follow the work to the end.** AI can speed up one step while the result still waits on another. In a randomized trial with 960 social scientists, those given an AI coding agent started 14% more projects than the rest. Six months later they had not submitted or posted more papers, and the authors point to other steps, such as finding data and writing ([Anthropic, 2026](https://www.anthropic.com/research/social-science-rct), a study its maker took part in). Measure what comes out at the end, and ask which step holds it up now.
+
+### Label each claim
+
+The labels in the baseline say where a *number* came from. A claim about the *gain* needs its own label, and it goes wherever the claim is repeated:
+
+| Label | Means | Example |
+|---|---|---|
+| **measured** | The result itself was compared with the baseline or another group | First replies were 22% faster than the comparison group's |
+| **directional** | Something close to it moved the right way | Agents reopen fewer tickets, so customers are probably better served |
+| **assumed** | Nobody has checked it yet | Faster replies will keep more customers |
+
+A report may use all three. It should never let an *assumed* claim stand beside a *measured* one without its label.
+
+## Two questions about money
+
+**What does waiting cost?** Work it out in the same units and for the same period as the cost of going ahead, such as hours a month. If the answer is small, waiting is a fair choice. A warning about falling behind is not a figure.
+
+**How much must it save to pay for itself?** Use this when nobody knows how often the task comes up. Divide the monthly cost by what an hour of the work costs, and you have the hours it must give back. Then count for two weeks and see whether that is likely. Subtract the checking time first, and start from the lowest estimate.
+
+> *Made-up figures.* A tool costs $600 a month, and an hour of the work costs $15. It must give back 40 hours a month. Across 12 people and 21 working days, that is about 10 minutes each a day, after checking.
 
 For a formal definition of the change in a business measure and of adoption, see *Business Outcome Lift* and *Adoption Rate* in the AI Observability Toolkit's [metric data](https://github.com/luispsalas/ai-observability-toolkit/blob/main/data/metrics.csv).
 
@@ -84,6 +107,8 @@ For a formal definition of the change in a business measure and of adoption, see
 | **Baseline** | 1. 5.2 hours, *measured*, two weeks before the pilot. 2. 171 of 2,960 tickets (5.8%), *measured*, same two weeks |
 | **Comparison** | The baseline, and the ten agents not in the pilot over the same four weeks |
 | **Threshold** | Continue if the pilot agents' first responses are at least 20% faster than the comparison group's, with misroutes below 5%. Stop if misroutes go above the baseline |
+| **Use needed first** | Both pilot agents using it for most of their tickets |
+| **Where it would show** | In the work: faster first replies. No bill gets smaller, so no money is claimed |
 | **Review dates** | End of week 4; then three months after any rollout |
 | *During and after the pilot* | |
 | **Results (week 4)** | 1. Pilot agents 3.9 hours; comparison group 5.0 hours, about 22% faster. 2. Agents corrected 38 of 1,012 routings (3.8%) |

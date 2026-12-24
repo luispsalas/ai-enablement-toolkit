@@ -56,7 +56,7 @@ Without a rule, a person using good judgment and a person working around the sys
 
 ## Do the reviewers have the hours?
 
-Naming a reviewer does not create the time to review. Work out the hours before the pilot starts, and again before the volume grows.
+Naming a reviewer does not create the time to review. The gap can be large. Anthropic calculated that in May 2026 one of its engineers would have needed more than ten workweeks to read what their AI agents wrote in one ([The Anthropic Institute, 2026](https://www.anthropic.com/institute/scaling-agents), an AI company's figure about its own staff). Work out the hours before the pilot starts, and again before the volume grows.
 
 > **Outputs to check in a week × minutes for one real check ÷ 60 = review hours a week**
 
