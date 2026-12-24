@@ -17,7 +17,7 @@ When people stop using an AI tool, the cause can be the tool itself, a workflow 
 
 A tool people stop using may be badly built, badly implemented or badly explained, and each needs a different fix. Before calling something a defect, reproduce it. If it fails for you too, it is a design or build problem with steps a developer can follow. If it works for you, the person did something different or the tool misled them: the gap is in how it was implemented or communicated, which makes it a training, workflow or design question. Finding where the gap sits keeps effort on the fix that will actually change what people do.
 
-*In the toolkit:* the kit's diagnosis refuses a tool finding that was not reproduced, and the [tool evaluation scorecard](README.md#governance-one-pagers) will apply the same test before buying.
+*In the toolkit:* the kit's diagnosis refuses a tool finding that was not reproduced, and the [tool evaluation scorecard](assessment/tool-scorecard.md) applies the same test before buying.
 
 ## Say what you know, and how you know it
 
