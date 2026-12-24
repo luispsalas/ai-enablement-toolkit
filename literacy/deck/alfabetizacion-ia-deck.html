@@ -7435,7 +7435,7 @@
         <div class="pc-head-row">
           <div>
             <h1 class="slide-title" style="margin-bottom:28px; font-size:54px;">Ocho supuestos que sabotean la adopción.</h1>
-            <p class="slide-lede" style="margin-bottom:0; font-size:18px;">La adopción de IA falla con frecuencia por supuestos que nadie cuestiona, más que por razones técnicas. <strong style="color:var(--white); font-weight:600;">Seleccione un número</strong> para explorar cada uno.</p>
+            <p class="slide-lede" style="margin-bottom:0; font-size:18px;">La adopción de IA falla con frecuencia por supuestos que nadie cuestiona, más que por razones técnicas.<span class="screen-only"> <strong style="color:var(--white); font-weight:600;">Seleccione un número</strong> para explorar cada uno.</span></p>
           </div>
           <div class="pc-counter">
             <span class="big" data-pc-index>01</span><span class="total">/ 8</span><span class="lbl">Punto ciego</span>
@@ -10120,6 +10120,84 @@
   padding-bottom: 96px !important;
 }
 
+</style>
+
+<style>
+/* ── Print and Save as PDF ───────────────────────────────────────
+   On screen each slide is as tall as the window and scrolls. On paper
+   it grows to its full height, and a long one continues on the next
+   page. Text that opens on a click is printed open. The page has the
+   proportions of A4 on its side, wide enough for the two-column layouts. */
+@page { size: 1440px 1018px; margin: 0; }
+@media print {
+  html { background: #FAF9F6 !important; }
+  deck-stage { height: auto !important; width: auto !important; }
+  deck-stage > section {
+    --deck-design-w: 1440px;
+    --deck-design-h: auto;
+    display: block;
+    overflow: visible !important;
+    break-inside: auto;
+  }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .sidebar, .topbar-right { display: none !important; }
+  .topbar { padding: 0 48px !important; }
+  .topbar-left > span:last-child { display: inline !important; }
+  .screen-only { display: none !important; }
+  .main, .content {
+    display: block !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .content { zoom: 0.8 !important; padding: 40px 60px 24px !important;
+    -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .slide-llm .content { zoom: 0.72 !important; }
+
+  /* Circles beside their text, as on a wide screen */
+  .what-layout { display: grid !important; grid-template-columns: 1fr 1fr !important; }
+  .circles { break-inside: avoid; }
+
+  /* Blind spots: all eight, side by side, instead of the selector and one panel */
+  .pc-counter, .pc-layout > div:first-child { display: none !important; }
+  .pc-layout { display: block !important; margin-top: 32px; }
+  .pc-detail { display: grid !important; grid-template-columns: repeat(4, 1fr); gap: 20px;
+    padding: 0 !important; border: none !important; background: none !important; overflow: visible !important; }
+  .pc-detail::before { display: none !important; }
+  .pc-panel { display: flex !important; gap: 14px !important; padding: 20px 24px; break-inside: avoid;
+    border: 1px solid rgba(27,67,50,0.2); border-radius: 14px; }
+
+  /* Life cycle: the five stages as cards, since the ring shows one at a time */
+  .cycle-layout { display: block !important; }
+  .cycle-stage { display: block !important; margin-top: 32px; }
+  .cycle-diagram { width: auto !important; height: auto !important; zoom: 1 !important; }
+  .cycle-diagram > svg, .cycle-diagram > .ring-pulse, .cycle-diagram > .node { display: none !important; }
+  .node-center { position: static !important; transform: none !important; width: auto !important; height: auto !important;
+    display: grid !important; grid-template-columns: repeat(5, 1fr); gap: 16px; overflow: visible !important;
+    background: none !important; border: none !important; border-radius: 0 !important; box-shadow: none !important; }
+  .node-center .c-panel { position: static !important; display: flex !important; justify-content: flex-start !important;
+    padding: 20px 16px !important; border: 1px solid rgba(27,67,50,0.2); border-radius: 14px; }
+
+  /* Prompt examples: each weak prompt beside its own better version */
+  .ch-hint { display: none !important; }
+  .compare-left, .compare-right, .compare-right .compare-cell.strong { display: contents !important; }
+  .compare-cell.strong::before { display: none !important; }
+  .compare-cell.weak { grid-column: 1; background: rgba(214,69,69,0.06) !important; }
+  .compare-arrow-col { grid-column: 2; grid-row: 1 / span 3; }
+  .ctx-panel { display: block !important; grid-column: 3; padding: 16px 20px; border: 1px solid rgba(15,118,110,0.35);
+    border-radius: 14px; background: rgba(42,157,143,0.10); }
+  .compare-cell.weak:nth-child(1), .ctx-panel:nth-child(1) { grid-row: 1; }
+  .compare-cell.weak:nth-child(2), .ctx-panel:nth-child(2) { grid-row: 2; }
+  .compare-cell.weak:nth-child(3), .ctx-panel:nth-child(3) { grid-row: 3; }
+
+  /* Glossary: every group with its heading, without tabs or filter */
+  .glossary .gx-tabs, .glossary .gx-filter, .glossary .gx-none { display: none !important; }
+  .glossary .gx-pane[hidden] { display: grid !important; }
+  .glossary .gx-term[hidden] { display: block !important; }
+  .glossary .gx-group { display: block !important; break-after: avoid; }
+  .glossary .gx-pane + .gx-pane { margin-top: 24px; }
+  .glossary .gx-term { break-inside: avoid; }
+}
 </style>
 
 </body>
