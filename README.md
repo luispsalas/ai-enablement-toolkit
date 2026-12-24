@@ -5,7 +5,7 @@
 **Reusable material for bringing AI tools into a team: finding out why people stop using them, building the literacy to use them well, and reporting what changed.**
 
 > [!NOTE]
-> **Work in progress.** 30 of 35 items are available today. The other 5 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
+> **Work in progress.** 31 of 36 items are available today. The other 5 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
 
 ## At a glance
 
@@ -52,6 +52,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 | Item | What it does | Status |
 |---|---|---|
 | [**Acceptable use of AI tools**](governance/acceptable-use.md) | What data may go into which kind of AI tool, what the output may be relied on for, and when to ask first, with a permitted route for every "no" | **available** |
+| [**Policy stress test**](governance/policy-stress-test.md) | Where your own AI rules stop giving an answer: situations in which AI does more and more on its own, six questions to ask of each, and the result of trying it on this toolkit's pages | **available** |
 | AI tool evaluation scorecard | Does the tool work in *this* workflow? Broken versus confusing, before buying | planned |
 | [**AI and agent inventory**](governance/ai-inventory.md) | One row per AI system or agent: owner, data it touches, oversight level and status, in a CSV the check script validates. Holds the approved-tool list, and records tools found in use without approval | **available** |
 | [**AI oversight levels**](governance/oversight-levels.md) | How much human review an AI task needs, from full review to human-initiated, how to choose a level for each task, whether the reviewers have the hours for it, and how to tell whether the review is real | **available** |
@@ -124,7 +125,7 @@ PRINCIPLES.md   the working principles behind the toolkit
 adoption-kit/   interview guide, diagnosis sheet, feedback template, usage tracker, usage-log guide,
                 REPORTING.md, leadership brief template, and the two CSV templates
 literacy/       the skills overview, the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card, the daily practice guide and the keep, practice or hand over map; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
-governance/     the AI operating model one-pager and its role limits, the responsibility record, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use page, the AI and agent inventory (with its CSV template), the shared context kit, the connector review and the incident playbook
+governance/     the AI operating model one-pager and its role limits, the responsibility record, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use page, the AI and agent inventory (with its CSV template), the shared context kit, the connector review, the incident playbook and the policy stress test
 assessment/     the business AI needs assessment, the use-case intake and prioritization canvas, the systems review and the value baseline and check
 rollout/        the walkthrough script and card, and the office hours and release briefing templates
 tools/          check_lists.py (32 rules), build_reports.py (the report generator) and their tests

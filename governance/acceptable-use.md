@@ -65,7 +65,7 @@ Ask before going ahead when the data or the use is not in the tables above, when
 
 ## Keeping it current
 
-Review this page when something it describes changes: a tool is approved or dropped, a provider changes its terms, a contract renews, or the decision log shows the same question coming up again. Tell people what changed, in plain words, before it applies to them ([Communicate early and clearly](../PRINCIPLES.md#communicate-early-and-clearly)).
+Review this page when something it describes changes: a tool is approved or dropped, a provider changes its terms, a contract renews, or the decision log shows the same question coming up again. Tell people what changed, in plain words, before it applies to them ([Communicate early and clearly](../PRINCIPLES.md#communicate-early-and-clearly)). To find what your rules do not answer yet, run the [policy stress test](policy-stress-test.md).
 
 ## Example: a customer service and sales team
 
