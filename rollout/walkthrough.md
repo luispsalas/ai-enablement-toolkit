@@ -10,7 +10,7 @@ A short guided session, about 20 minutes, in which people do one real task with 
 ## What it does not do
 
 - **It does not teach AI in general.** The [AI literacy deck](../literacy/deck/) does that, and the [prompt quick-reference card](../literacy/prompt-card.md) covers asking any chat tool. A walkthrough covers one task in one tool.
-- **It does not announce a tool.** Telling people a tool is coming and what changes for them is the job of the planned change-communication pack.
+- **It does not announce a tool.** Telling people a tool is coming and what changes for them is the job of the [change-communication pack](change-pack.md).
 - **It does not answer whatever people bring.** That is [office hours](office-hours-and-release-briefings.md), which start after the walkthrough.
 - **It does not show that anything changed.** Whether people now use the tool is read from the [usage tracker](../adoption-kit/usage-tracker.md) at the next review.
 

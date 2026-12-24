@@ -9,7 +9,7 @@ Two templates for the time after an AI tool is in use. **Office hours** are a st
 
 ## What it does not do
 
-- **It does not cover the first rollout.** Announcing a new tool and explaining what changes for people is the job of the planned change-communication pack. These templates start once people are using the tool.
+- **It does not cover the first rollout.** Announcing a new tool and explaining what changes for people is the job of the [change-communication pack](change-pack.md). These templates start once people are using the tool.
 - **It does not teach a task.** Showing someone how to do one task with one tool is the [walkthrough](walkthrough.md). Office hours answer whatever people bring.
 - **It does not diagnose why usage stalled.** A question asked in office hours is a signal. Finding the cause takes the [adoption review kit](../adoption-kit/), with its interview guide and diagnosis sheet.
 - **It is not an outage channel.** When the tool is down, people need the dev team's or the vendor's support route, not a session next week.
@@ -81,7 +81,7 @@ Owner: <name> · Logged on <date>
 ### Rules
 
 - **Send it before the change takes effect**, so nobody meets it in the middle of a task.
-- **Keep it under 150 words.** If it needs more, it is a walkthrough or a change-communication pack.
+- **Keep it under 150 words.** If it needs more, it is a [walkthrough](walkthrough.md) or a [change-communication pack](change-pack.md).
 - **Write corrections out in full.** Say what was said before, what is true now and what it means for the reader, so the correction is not lost in a longer note.
 - **When the change fixes something people reported, tell the people who hit it.** The [feedback page](../adoption-kit/feedback-template.md)'s follow-up section then checks that the fix reached them.
 - **Log each briefing** in the operating model's decision log, with its date and owner, so the status report can say what changed.
