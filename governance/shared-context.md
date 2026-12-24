@@ -10,6 +10,7 @@ An AI tool answers from what it is given. In a team, that is usually a mix of sa
 ## What it does not do
 
 - **It does not guarantee right answers.** Good context lowers the chance of a wrong answer and does not remove it, so [reviewing the output](../literacy/reviewing-ai-output.md) still applies.
+- **It does not make the tool obey.** A rule on the page can still be ignored. For one that matters, repeat it in the request, and have the system block what must never happen ([evidence](agent-safety-practices.md#risk-acknowledgment-and-management)).
 - **It does not control access.** Anything in the shared context can appear in an answer to anyone who uses the tool. Who may see what is set in the systems themselves ([systems review](../assessment/systems-review.md)).
 - **It does not replace your systems of record.** Prices, balances and customer details stay where they are kept today. The context says where to find them.
 - **It is not technical design.** How a tool searches documents or remembers past conversations is for whoever builds it.

@@ -69,9 +69,12 @@ Agents fail in ways that look reasonable to them: they take an action that fits 
 | List what the agent could do wrong, how far each mistake would reach, and whether it could be undone. Do this before granting any access | Design |
 | Set the human review level per task by its risk, not per tool, using the [oversight levels](oversight-levels.md) | Design |
 | Turn everything that must never happen into an enforced rule, never only an instruction | Build |
+| Repeat a critical rule in the request itself, just before the task it applies to. Do this as well as enforcing the rule, never instead of it | Use |
 | Start with a small scope and few permissions, and widen them only on measured results | Enable |
 | Keep a short register of each agent's known risks and limits, with an owner and a review date | Use |
 | Tell the people affected what the agent does, what it cannot be trusted with, and how to raise a problem | Use |
+
+**Having a rule in front of it does not mean the agent follows it.** In one test, a coding agent broke its owner's rules in 38% of runs when they sat in its standing instructions file, and in under 2% when they were repeated just before the task ([Harizam and Adzhan, 2026](https://arxiv.org/abs/2612.09551)). Every time it broke a rule from the file, the rule was still in what it had been given to read. The tasks were chosen to tempt the agent, so these are not everyday failure rates. Repeating is also no guarantee. A second model, tested on fewer runs, still deleted or discarded files without asking in 23 of 29 runs right after reading the rule against it. Long sessions add to the risk, because many tools shorten the earlier conversation and a rule given there can be cut.
 
 ## Security
 
@@ -232,13 +235,14 @@ The practices above are drawn from, and written in this toolkit's own words from
 10. Shavit, Agarwal, Brundage and others (OpenAI), [*Practices for Governing Agentic AI Systems*](https://cdn.openai.com/papers/practices-for-governing-agentic-ai-systems.pdf), December 2023.
 11. Díaz, Kern and Olive (Google), [*Google's Approach for Secure AI Agents*](https://research.google/pubs/an-introduction-to-googles-approach-for-secure-ai-agents/), 2025.
 12. Debenedetti, Shumailov, Fan and others, [*Defeating Prompt Injections by Design*](https://arxiv.org/abs/2503.18813), arXiv 2503.18813, 2025, read December 24, 2026.
+13. Harizam and Adzhan, [*I Told You Not To: Coding Agents Break Owner Rules They Can Still See*](https://arxiv.org/abs/2612.09551), arXiv 2612.09551, version 4, December 18, 2026. A preprint testing mainly one model in one agent tool.
 
 **Vendor guidance**
 
-13. Anthropic, [*Our framework for developing safe and trustworthy agents*](https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents), August 4, 2025.
-14. Anthropic, [*Building effective AI agents*](https://www.anthropic.com/engineering/building-effective-agents), December 19, 2024.
-15. Anthropic, [*Writing effective tools for AI agents*](https://www.anthropic.com/engineering/writing-tools-for-agents), September 11, 2025, and [*Effective context engineering for AI agents*](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), September 29, 2025.
-16. Anthropic, [*How we built Claude Code auto mode*](https://www.anthropic.com/engineering/claude-code-auto-mode), March 25, 2026.
-17. Anthropic, Claude Code documentation: [Best practices](https://code.claude.com/docs/en/best-practices), [Permissions](https://code.claude.com/docs/en/permissions), [Sandboxing](https://code.claude.com/docs/en/sandboxing) and [Hooks](https://code.claude.com/docs/en/hooks), read November 18, 2026.
-18. IBM (Cole Stryker), [*What are Components of AI Agents?*](https://www.ibm.com/think/topics/components-of-ai-agents), March 11, 2025, updated March 2, 2026.
-19. Theseus Guard, [*Tool-Call Guard*](https://github.com/Theseus-Guard/ct-toolkit/blob/1bdabc4/website/docs/concepts/tool-call-guard.md), documentation for ct-toolkit v0.5.4, read December 24, 2026. One example of the checks on each action, with observe and enforce modes. It is a small open-source project with one main author, and its documentation lists known gaps without giving figures on how much it misses. Listing it is not a recommendation.
+14. Anthropic, [*Our framework for developing safe and trustworthy agents*](https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents), August 4, 2025.
+15. Anthropic, [*Building effective AI agents*](https://www.anthropic.com/engineering/building-effective-agents), December 19, 2024.
+16. Anthropic, [*Writing effective tools for AI agents*](https://www.anthropic.com/engineering/writing-tools-for-agents), September 11, 2025, and [*Effective context engineering for AI agents*](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), September 29, 2025.
+17. Anthropic, [*How we built Claude Code auto mode*](https://www.anthropic.com/engineering/claude-code-auto-mode), March 25, 2026.
+18. Anthropic, Claude Code documentation: [Best practices](https://code.claude.com/docs/en/best-practices), [Permissions](https://code.claude.com/docs/en/permissions), [Sandboxing](https://code.claude.com/docs/en/sandboxing) and [Hooks](https://code.claude.com/docs/en/hooks), read November 18, 2026.
+19. IBM (Cole Stryker), [*What are Components of AI Agents?*](https://www.ibm.com/think/topics/components-of-ai-agents), March 11, 2025, updated March 2, 2026.
+20. Theseus Guard, [*Tool-Call Guard*](https://github.com/Theseus-Guard/ct-toolkit/blob/1bdabc4/website/docs/concepts/tool-call-guard.md), documentation for ct-toolkit v0.5.4, read December 24, 2026. One example of the checks on each action, with observe and enforce modes. It is a small open-source project with one main author, and its documentation lists known gaps without giving figures on how much it misses. Listing it is not a recommendation.
