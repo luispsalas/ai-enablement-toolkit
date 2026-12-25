@@ -4,7 +4,7 @@
 
 The README lists the pages by type. This one puts them in the order you would use them: the stages a single use of AI goes through, which page helps at each one, and what that page hands to the next. It ends by following one case the whole way.
 
-![Diagram of six stages in a loop. One, idea: needs assessment, intake canvas, systems review and running the sessions. Two, limits: oversight levels, tool scorecard, provider assurance, connector review, agent specification, who sets each control and who answers for it. Three, pilot: value check, readiness check and usage tracker. Four, rollout: readiness check again, change pack, walkthrough, training check and office hours. Five, review: value check again, adoption review kit, usage-log guide, status report and brief, and incident playbook. Six, change or retire: release briefings, policy stress test, keep, practice or hand over, and retiring the inventory row. A changed use goes back to stage one as a new idea. At every stage: the operating model and role limits, acceptable use, the inventory, the safety practices, the shared context kit and the literacy pages. Yellow numbers mark a first route: needs assessment, intake canvas, operating model, oversight levels and value check.](assets/toolkit-map.svg)
+![Diagram of six stages in a loop. One, idea: needs assessment, intake canvas, systems review and running the sessions. Two, limits: oversight levels, tool scorecard, provider assurance, connector review, agent specification, who sets each control and who answers for it. Three, pilot: value check, rules review, readiness check and usage tracker. Four, rollout: readiness check again, change pack, walkthrough, training check and office hours. Five, review: value check again, adoption review kit, usage-log guide, status report and brief, and incident playbook. Six, change or retire: release briefings, policy stress test, keep, practice or hand over, and retiring the inventory row. A changed use goes back to stage one as a new idea. At every stage: the operating model and role limits, acceptable use, the inventory, the safety practices, the shared context kit and the literacy pages. Yellow numbers mark a first route: needs assessment, intake canvas, operating model, oversight levels and value check.](assets/toolkit-map.svg)
 
 > [!IMPORTANT]
 > **Nobody has used the whole toolkit from start to finish.** The order comes from how the pages refer to each other, and from one made-up case. The adoption review kit has been tried with one person ([the trial](examples/trial-n1/)), and most other pages have not been tried with a team.
@@ -61,6 +61,7 @@ Use the lines that fit. A tool people use directly needs fewer than an agent.
 | Page | What it hands on |
 |---|---|
 | [Value check](assessment/value-check.md) | The measures and thresholds, fixed before the start, and the result at the end |
+| [Rules review](assessment/rules-review.md) | Which ordinary rules need new words before AI does a step, sent to their owners |
 | [Readiness check](assessment/readiness-check.md) | A start date, a smaller start, or what to fix first |
 | [Usage tracker](adoption-kit/usage-tracker.md) | Who really used it, so a poor result can be read correctly |
 

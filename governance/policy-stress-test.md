@@ -94,7 +94,7 @@ On December 24, 2026 the test was run on this toolkit's governance pages, read a
 
 ## Where it fits
 
-Use the [acceptable-use page](acceptable-use.md) and the [operating model](operating-model.md) to write the rules, and this page to test them. The [use-case intake canvas](../assessment/intake-canvas.md) judges one idea at a time, while this looks at whether the rules would hold for ideas nobody has proposed yet.
+Use the [acceptable-use page](acceptable-use.md) and the [operating model](operating-model.md) to write the rules, and this page to test them. For the rules that have nothing to do with AI, use the [rules review](../assessment/rules-review.md). The [use-case intake canvas](../assessment/intake-canvas.md) judges one idea at a time, while this looks at whether the rules would hold for ideas nobody has proposed yet.
 
 ## Source
 

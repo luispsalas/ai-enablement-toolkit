@@ -5,7 +5,7 @@
 **Reusable material for bringing AI tools into a team: finding out why people stop using them, building the literacy to use them well, and reporting what changed.**
 
 > [!NOTE]
-> **Work in progress.** 42 of 44 items are available today. The other 2 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
+> **Work in progress.** 43 of 45 items are available today. The other 2 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
 
 ## At a glance
 
@@ -79,6 +79,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 | [**Use-case intake and prioritization canvas**](assessment/intake-canvas.md) | For each idea: can it be done, and should it be (value, effort, risk), with stop criteria to disqualify early and five possible decisions | **available** |
 | [**AI tool evaluation scorecard**](assessment/tool-scorecard.md) | Whether an AI tool works in *your* workflow, before you buy it: about ten of your own cases, a way to tell broken from confusing or a poor fit, what the tool is good and bad at, and a decision | **available** |
 | [**Systems review**](assessment/systems-review.md) | The systems an AI tool might reach, one row each: owner, data, whether AI can reach it, and whether access, records and AI settings are in place, ending in a verdict from ready to keep AI out, with an example | **available** |
+| [**Rules review**](assessment/rules-review.md) | Whether a team's ordinary rules, such as approval limits and sign-offs, still work once AI does a step: what each rule takes for granted, four possible results, and a proposal to its owner | **available** |
 | [**Readiness check**](assessment/readiness-check.md) | Whether an accepted idea can start now: five decisions someone has to have made, five things that have to be in place, what the frontline managers say, and how you know each one | **available** |
 | [**Value baseline and check**](assessment/value-check.md) | One record per use case from idea to decision: measures and thresholds fixed before the pilot, a labeled baseline, where the effort went, who confirmed the gain, how sure each claim is, and what waiting costs | **available** |
 | [**Running the sessions**](assessment/running-the-sessions.md) | Notes for whoever leads the assessments: agreeing on words, reading a folder of documents, and checking your own write-up before you send it | **available** |
@@ -137,7 +138,7 @@ adoption-kit/   interview guide, diagnosis sheet, feedback template, usage track
                 REPORTING.md, leadership brief template, and the two CSV templates; es/ holds the interview guide in Spanish
 literacy/       the skills overview, the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card, the daily practice guide, the training check, the skill levels, the page on AI-enabled threats and the keep, practice or hand over map; es/ holds the prompt card in Spanish; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
 governance/     the AI operating model one-pager and its role limits, the responsibility record, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use page, the AI and agent inventory (with its CSV template), the shared context kit, the connector review, the provider assurance review, the incident playbook, the policy stress test and the control map
-assessment/     the business AI needs assessment, the use-case intake and prioritization canvas, the tool evaluation scorecard, the systems review, the readiness check, the notes on running the sessions and the value baseline and check
+assessment/     the business AI needs assessment, the use-case intake and prioritization canvas, the tool evaluation scorecard, the systems review, the rules review, the readiness check, the notes on running the sessions and the value baseline and check
 rollout/        the change-communication pack, the walkthrough script and card, and the office hours and release briefing templates
 tools/          check_lists.py (33 rules), build_reports.py (the report generator) and their tests
 examples/       trial-n1/: the first trial (n = 1, real, anonymized); synthetic-rollout/: made-up data, two reports apart, and an AI inventory; operating-model-example.md: a made-up team of five

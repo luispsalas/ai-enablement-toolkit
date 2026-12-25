@@ -59,6 +59,7 @@ For organizations that can name their goals. Each section has a few questions an
 ### 5. Risk and rules
 - Are there written rules on using AI tools, and does anyone follow them?
 - Which decisions or customer-facing outputs must always have a person check them?
+- Which other rules does the work follow, such as approval limits, sign-offs or records? The [rules review](rules-review.md) returns to them once an idea is accepted.
 - If an AI tool got something wrong, who would notice, and how fast?
 
 *For:* the canvas's stop check, and the gaps the [operating model](../governance/operating-model.md) and the [acceptable-use page](../governance/acceptable-use.md) should close. Record the answers; do not settle them here.

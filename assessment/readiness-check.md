@@ -33,7 +33,7 @@ The last one is skipped most often. If nobody decides, the time fills up with ot
 | Thing | In place means |
 |---|---|
 | **Systems** | The systems review says *ready* or *ready with limits*, and access has been granted |
-| **Know-how in writing** | The procedure, the rules for deciding and the odd cases people handle by instinct are written down, and someone who does the work has read them |
+| **Know-how in writing** | The procedure, the rules for deciding and the odd cases people handle by instinct are written down, and someone who does the work has read them. The [rules review](rules-review.md) has gone through the rules the idea touches |
 | **Data** | The people running the pilot have opened the real data, not a description of it |
 | **People's time** | Named people, with hours a week that their manager has agreed to, including one who settles disputed cases |
 | **Security and legal review** | Under way. Start it on the first day, because it depends on other teams and often takes longer than the setup |
