@@ -18,6 +18,8 @@
 
 ## What's in the toolkit
 
+**New here? [How the toolkit fits together](MAP.md)** shows the stages one use of AI goes through and the pages for each, with five to start from and one case followed the whole way.
+
 Status: **available** · **next** (the next batch being built) · **planned**. Nothing marked next or planned exists yet.
 
 ### Adoption
@@ -129,6 +131,7 @@ Python 3, standard library only. The documents are plain Markdown and CSV, so th
 ## Repository map
 
 ```
+MAP.md          the stages of one AI use, the pages for each, and where to start
 PRINCIPLES.md   the working principles behind the toolkit
 adoption-kit/   interview guide, diagnosis sheet, feedback template, usage tracker, usage-log guide,
                 REPORTING.md, leadership brief template, and the two CSV templates; es/ holds the interview guide in Spanish

@@ -104,8 +104,9 @@ Owner: <name> · Logged on <date>
 Subject: Ticket triage: new returns queue, from Monday
 
 What changes: Triage can now send tickets to the returns queue.
-What you need to do: Nothing. If a return lands somewhere else, move it as usual.
-What stays the same: Urgent tickets are still checked, and so is one in ten of the rest.
+What you need to do: From Monday, check every ticket it sorts, as in the pilot. Once
+corrections are below 5% again, we go back to urgent tickets and one in ten of the rest.
+What stays the same: The other queues, and how you move a ticket.
 Questions: office hours on Thursday, or the support channel
 Owner: team lead · Logged on Friday
 ```
