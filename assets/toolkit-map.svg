@@ -35,20 +35,22 @@
   <rect class="box" x="324" y="104" width="272" height="196" rx="12"/>
   <text class="b" x="342" y="131">2. Limits</text>
   <text class="m" x="342" y="150">what may it touch and do?</text>
-  <circle cx="348" cy="170.0" r="9" fill="#e3b341"/><text class="n" x="348" y="174.0" text-anchor="middle">4</text>
-  <text class="g" x="364" y="174.0">Oversight levels</text>
-  <circle cx="348" cy="188.5" r="2.5" fill="#3fb9b0"/>
-  <text class="g" x="364" y="192.5">Tool scorecard</text>
-  <circle cx="348" cy="207.0" r="2.5" fill="#3fb9b0"/>
-  <text class="g" x="364" y="211.0">Provider assurance</text>
-  <circle cx="348" cy="225.5" r="2.5" fill="#3fb9b0"/>
-  <text class="g" x="364" y="229.5">Connector review</text>
-  <circle cx="348" cy="244.0" r="2.5" fill="#3fb9b0"/>
-  <text class="g" x="364" y="248.0">Agent specification</text>
-  <circle cx="348" cy="262.5" r="2.5" fill="#3fb9b0"/>
-  <text class="g" x="364" y="266.5">Who sets each control</text>
-  <circle cx="348" cy="281.0" r="2.5" fill="#3fb9b0"/>
-  <text class="g" x="364" y="285.0">Who answers for it</text>
+  <circle cx="348" cy="170" r="9" fill="#e3b341"/><text class="n" x="348" y="174" text-anchor="middle">4</text>
+  <text class="g" x="364" y="174">Oversight levels</text>
+  <circle cx="348" cy="187" r="2.5" fill="#3fb9b0"/>
+  <text class="g" x="364" y="191">Tool scorecard</text>
+  <circle cx="348" cy="204" r="2.5" fill="#3fb9b0"/>
+  <text class="g" x="364" y="208">Provider assurance</text>
+  <circle cx="348" cy="221" r="2.5" fill="#3fb9b0"/>
+  <text class="g" x="364" y="225">Connector review</text>
+  <circle cx="348" cy="238" r="2.5" fill="#3fb9b0"/>
+  <text class="g" x="364" y="242">Agent specification</text>
+  <circle cx="348" cy="255" r="2.5" fill="#3fb9b0"/>
+  <text class="g" x="364" y="259">Who sets each control</text>
+  <circle cx="348" cy="272" r="2.5" fill="#3fb9b0"/>
+  <text class="g" x="364" y="276">Risk record</text>
+  <circle cx="348" cy="289" r="2.5" fill="#3fb9b0"/>
+  <text class="g" x="364" y="293">Who answers for it</text>
   <rect class="box" x="624" y="104" width="272" height="196" rx="12"/>
   <text class="b" x="642" y="131">3. Pilot</text>
   <text class="m" x="642" y="150">does it work on real work?</text>

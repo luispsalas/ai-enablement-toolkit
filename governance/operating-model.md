@@ -47,7 +47,7 @@ Pick a cadence and keep it ([`REPORTING.md`](../adoption-kit/REPORTING.md) sugge
 - Adoption for each team and tool, as *n of N* with its source, and stalls by class;
 - Open feedback pages by priority, any follow-up past its date, and pilots against their stop rules;
 - The [AI and agent inventory](ai-inventory.md): systems found, added or retired, and rows past their review date (enablement keeps the file);
-- Open incidents and near misses, and whether the change each one led to was made;
+- Warning signs that reached their trigger in a [risk record](risk-record.md), open incidents and near misses, and whether the change each one led to was made;
 - Decisions needed, which go into the [leadership brief](../adoption-kit/leadership-brief-template.md) for the sponsor.
 
 Every decision goes into a short log with its date and owner, so a settled question is not reopened. When AI starts to act in a new kind of work, the [policy stress test](policy-stress-test.md) shows whether these rules still give an answer.

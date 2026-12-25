@@ -71,7 +71,7 @@ Agents fail in ways that look reasonable to them: they take an action that fits 
 | Turn everything that must never happen into an enforced rule, never only an instruction | Build |
 | Repeat a critical rule in the request itself, just before the task it applies to. Do this as well as enforcing the rule, never instead of it | Use |
 | Start with a small scope and few permissions, and widen them only on measured results | Enable |
-| Keep a short register of each agent's known risks and limits, with an owner and a review date | Use |
+| Keep a short [register of each agent's known risks and limits](risk-record.md), with an owner and a review date | Use |
 | Tell the people affected what the agent does, what it cannot be trusted with, and how to raise a problem | Use |
 
 **Having a rule in front of it does not mean the agent follows it.** In one test, a coding agent broke its owner's rules in 38% of runs when they sat in its standing instructions file, and in under 2% when they were repeated just before the task ([Harizam and Adzhan, 2026](https://arxiv.org/abs/2612.09551)). Every time it broke a rule from the file, the rule was still in what it had been given to read. The tasks were chosen to tempt the agent, so these are not everyday failure rates. Repeating is also no guarantee. A second model, tested on fewer runs, still deleted or discarded files without asking in 23 of 29 runs right after reading the rule against it. Long sessions add to the risk, because many tools shorten the earlier conversation and a rule given there can be cut.

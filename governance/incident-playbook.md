@@ -83,7 +83,7 @@ Not restarting is also a decision. Record it in the same place.
 - **Finish telling people.** Those affected should know what happened, what it means for them and what you did. Tell the provider too if its product played a part.
 - **Meet the deadlines** in the next section.
 - **Change something.** Every incident and near miss ends with at least one change that has an owner, a date and a way to check that it worked. Add the case to the system's tests.
-- **Update** the inventory, the specification and the responsibility record if any of them turned out to be wrong.
+- **Update** the inventory, the specification, the [risk record](risk-record.md) and the responsibility record if any of them turned out to be wrong.
 
 ## Deadlines to check
 
