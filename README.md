@@ -91,7 +91,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 |---|---|---|
 | [**Change-communication pack**](rollout/change-pack.md) | What to tell people before a new tool arrives: what to settle first, an announcement, a "what changes for you" note for each group, answers to hard questions, and notes for managers | **available** |
 | [**Walkthrough script and quick reference**](rollout/walkthrough.md) | A short guided session on one tool and task, and the card for that tool that people keep afterwards | **available** |
-| [**Office hours and release briefings**](rollout/office-hours-and-release-briefings.md) | A standing session for questions, with a log that routes each one to whoever can act on it, and a short note for each later change to a tool already in use | **available** |
+| [**Office hours and release briefings**](rollout/office-hours-and-release-briefings.md) | A standing session for questions and for passing on what works, with a log that routes each question to whoever can act on it, and a short note for each later change to a tool already in use | **available** |
 
 ## What this does not do (read first)
 

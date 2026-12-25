@@ -8,6 +8,7 @@ Una página para tener a mano junto a cualquier chat de IA: cómo pedir y qué h
 
 - **El modelo solo sabe lo que usted le dice.** Salvo que la herramienta tenga memoria o instrucciones guardadas, cada conversación empieza de cero. Antes de enviar, pregúntese si una persona capaz, que no conoce su trabajo, podría hacer la tarea solo con ese mensaje. Si tendría que preguntarle algo, agregue la respuesta.
 - **Ponga solo los datos que esa herramienta puede recibir.** La página de [uso aceptable](../../governance/acceptable-use.md) (en inglés) dice qué datos van en cada tipo de herramienta. Si la tarea funciona sin nombres ni cifras reales, déjelos fuera.
+- **Elija el modo según la tarea,** si la herramienta lo permite. Para reescribir, resumir o dar formato suele bastar un modo rápido. Pruebe un modo de razonamiento, más lento, cuando la tarea tenga varios pasos, información poco clara u opciones que comparar. Es lo que recomiendan dos proveedores para sus propios modelos ([OpenAI](https://developers.openai.com/api/docs/guides/reasoning-best-practices) y [Anthropic](https://platform.claude.com/docs/en/build-with-claude/effort), en inglés). Que tarde más no significa que haya comprobado la respuesta.
 
 ## Cómo pedir
 

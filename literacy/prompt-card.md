@@ -8,6 +8,7 @@ One page to keep beside any AI chat tool: how to ask, and what to do before you 
 
 - **The model knows only what you tell it.** Unless the tool has memory or saved instructions turned on, every conversation starts from nothing. Before you send, ask whether a capable stranger could do this task from your message alone. If they would have to ask you something first, add the answer.
 - **Put in only the data this tool is allowed.** The [acceptable-use page](../governance/acceptable-use.md) says which data may go into which kind of tool. If the task works without real names or figures, leave them out.
+- **Match the mode to the task,** if the tool lets you choose. A quick mode is usually enough to rewrite, summarize or format. Try a slower reasoning mode when the task has several steps, unclear information or options to weigh. This follows what two providers advise about their own models ([OpenAI](https://developers.openai.com/api/docs/guides/reasoning-best-practices), [Anthropic](https://platform.claude.com/docs/en/build-with-claude/effort)). A longer wait does not mean a checked answer.
 
 ## How to ask
 

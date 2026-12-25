@@ -54,7 +54,7 @@ Keep one file or note, wherever you already write things down. Three kinds of en
 
 **When an error comes back,** change something. Add a line to your saved instructions, move that task back to yourself, or take it to [office hours](../rollout/office-hours-and-release-briefings.md) if other people are likely to meet it too.
 
-**Keep the record short and safe.** Delete lines that no longer apply, and combine those that say the same thing. Leave out client names, personal data and anything the tool itself was not allowed to have. The record is yours. If a team wants to learn from it, people should choose what to share, because a record that is used to judge them will stop being honest.
+**Keep the record short and safe.** Delete lines that no longer apply, and combine those that say the same thing. Leave out client names, personal data and anything the tool itself was not allowed to have. The record is yours. If a team wants to learn from it, people should choose what to share, for example in [office hours](../rollout/office-hours-and-release-briefings.md#passing-on-what-works), because a record that is used to judge them will stop being honest.
 
 ## Example: a support team lead
 

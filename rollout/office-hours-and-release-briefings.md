@@ -31,7 +31,23 @@ Two templates for the time after an AI tool is in use. **Office hours** are a st
 1. **Start with what changed** since the last session: the latest release briefing, and answers to anything left on the side list.
 2. **Take questions, and try each one live.** If it works when you do it, show the person the steps. If it fails for you too, the tool has a fault: write down the steps and the result. This is the kit's [broken or confusing](../adoption-kit/README.md#broken-or-confusing) test, applied in the room.
 3. **Move to the side list** any question that needs the data owner (what data may go in, under the [acceptable-use page](../governance/acceptable-use.md)), the process owner (how the tool fits the work), or more time than the session has.
-4. **Close with one question:** what will you try first? It ends the session on a next step instead of a summary.
+4. **Ask what worked.** Take five minutes for anyone who wants to show a request that saved them time, on a real task. Nobody has to, and nobody is asked by name.
+5. **Close with one question:** what will you try first? It ends the session on a next step instead of a summary.
+
+### Passing on what works
+
+A good request usually stays with the person who found it. When someone shows one that others could use, keep it on the team's [shared page](../governance/shared-context.md), in four lines:
+
+```
+Use it for: [the task, and when not to use it]
+The request: [the text, with no names or customer data]
+Check: [what it tends to get wrong]
+Owner: [name] · Last tried: [date, and the tool or model]
+```
+
+- **Someone else tries it first,** on their own case. If it only works for the person who wrote it, something they know is missing from the text.
+- **Try it again when the model changes,** and remove it if it stops working or nobody uses it. A short list that works is more useful than a full one.
+- **If everyone needs it,** it belongs in the tool's saved instructions or on the [walkthrough card](walkthrough.md#the-quick-reference-card).
 
 ### The log
 
