@@ -9,7 +9,7 @@ A short trial that shows whether an AI tool works in *your* workflow, run before
 
 ## What it does not do
 
-- **It does not clear the tool to hold your data.** The data owner does that first, following the [acceptable-use page](../governance/acceptable-use.md). Until then, use invented or public cases.
+- **It does not clear the tool to hold your data.** The data owner does that first, following the [acceptable-use page](../governance/acceptable-use.md) and the [provider assurance review](../governance/provider-assurance.md). Until then, use invented or public cases.
 - **It does not show that the tool is worth its price.** A tool can work well and change nothing. The [value check](value-check.md) follows that during a pilot.
 - **It does not prove the tool is reliable.** Ten cases are enough to find a serious problem and too few to rule one out. A tool that fails one time in five would still get ten out of ten about one time in nine.
 - **It does not test an agent's safety.** A tool that acts on its own also needs a [specification](../governance/agent-spec-template.md) and the checks in it.

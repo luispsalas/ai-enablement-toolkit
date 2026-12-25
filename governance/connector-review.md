@@ -11,7 +11,7 @@ A connector lets an AI tool read from or act in another system: a CRM, a shared 
 
 - **It is not a technical security test.** Code review and testing a connector against attack are work for a security team. This page collects what a business owner, a data owner and the owner of the target system need to decide.
 - **It does not build or configure connectors.** It decides whether one should be switched on, and on what terms.
-- **It does not approve the AI tool itself.** The [operating model](operating-model.md) gives that decision to the sponsor. This page starts once the tool is approved.
+- **It does not approve the AI tool itself.** The [operating model](operating-model.md) gives that decision to the sponsor. This page starts once the tool is approved, with its [provider reviewed](provider-assurance.md).
 - **It does not find connections already in use.** The inventory's [finding what is already in use](ai-inventory.md#who-keeps-it) covers that. Run this review on each connection it turns up.
 
 ## Why connectors need their own review

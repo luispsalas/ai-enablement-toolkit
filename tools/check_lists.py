@@ -26,6 +26,7 @@ YESNO = {"yes", "no"}
 KINDS = {"chat tool", "built-in assistant", "agent", "automation"}
 INV_STATUSES = {"found", "pilot", "approved", "retired"}
 DATA_CLASSES = {"public", "internal", "confidential", "personal", "restricted"}
+ASSURANCE = {"checked", "checked with gaps", "not checked"}
 LEVELS = {"full review", "selective review", "human on the loop", "human-initiated"}
 
 DIAG_COLS = ["stall_id", "date", "tool", "team", "observation", "evidence", "ruled_out",
@@ -37,7 +38,7 @@ TRACK_COLS = ["team", "tool", "access_given", "users_with_access", "first_real_u
 
 INV_COLS = ["system_id", "system", "purpose", "kind", "provider", "owner", "team", "status",
             "data_classes", "oversight_level", "connections", "spec_ref", "obligations_ref",
-            "approved_on", "review_date", "retirement_criteria", "synthetic"]
+            "assurance", "approved_on", "review_date", "retirement_criteria", "synthetic"]
 
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SYSTEM_ID = re.compile(r"^A\d{2,}$")
@@ -124,6 +125,8 @@ INV_RULES = [
     ("I10", "a system in pilot or approved has retirement_criteria",
      lambda r: not (r["status"] in ACTIVE and r["retirement_criteria"] == "")),
     ("I11", "synthetic is yes or no", lambda r: r["synthetic"] in YESNO),
+    ("I13", "assurance is empty or one of the three values, and set when the status is approved (not checked is allowed)",
+     lambda r: r["assurance"] in ASSURANCE | {""} and not (r["status"] == "approved" and r["assurance"] == "")),
 ]
 UNIQUE_RULE = ("I12", "each system_id appears once in the file")
 

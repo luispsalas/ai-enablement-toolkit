@@ -51,21 +51,21 @@ INV = [
     dict(system_id="A01", system="Example assistant", purpose="Drafts replies", kind="chat tool",
          provider="Example provider", owner="owner a", team="team a", status="approved",
          data_classes="internal personal", oversight_level="", connections="", spec_ref="",
-         obligations_ref="", approved_on="2026-09-01", review_date="2026-12-01",
+         obligations_ref="", assurance="checked", approved_on="2026-09-01", review_date="2026-12-01",
          retirement_criteria="Unused for three months, or replaced", synthetic="yes"),
     dict(system_id="A02", system="Example agent", purpose="Updates records", kind="agent",
          provider="Example provider", owner="owner b", team="team b", status="pilot",
          data_classes="internal", oversight_level="full review", connections="CRM (write)",
-         spec_ref="agent-spec-a02.md", obligations_ref="", approved_on="", review_date="2026-11-15",
+         spec_ref="agent-spec-a02.md", obligations_ref="", assurance="", approved_on="", review_date="2026-11-15",
          retirement_criteria="Pilot stop rules fire", synthetic="yes"),
     dict(system_id="A03", system="Found tool", purpose="Rewording replies", kind="chat tool",
          provider="Unknown", owner="", team="team a", status="found", data_classes="personal",
-         oversight_level="", connections="", spec_ref="", obligations_ref="", approved_on="",
+         oversight_level="", connections="", spec_ref="", obligations_ref="", assurance="not checked", approved_on="",
          review_date="2026-11-10", retirement_criteria="", synthetic="yes"),
     dict(system_id="A04", system="Old automation", purpose="Tagged emails", kind="automation",
          provider="Example provider", owner="owner c", team="team a", status="retired",
          data_classes="internal", oversight_level="selective review", connections="", spec_ref="",
-         obligations_ref="", approved_on="2025-01-10", review_date="", retirement_criteria="Replaced by triage",
+         obligations_ref="", assurance="", approved_on="2025-01-10", review_date="", retirement_criteria="Replaced by triage",
          synthetic="yes"),
 ]
 
@@ -103,6 +103,7 @@ SEEDS = {
     "I10": ("inv", 1, "retirement_criteria", ""),
     "I11": ("inv", 0, "synthetic", "maybe"),
     "I12": ("inv", 1, "system_id", "A01"),
+    "I13": ("inv", 0, "assurance", ""),
 }
 # Rules that check two things get a second seed, one per part.
 EXTRA_SEEDS = [
@@ -110,6 +111,7 @@ EXTRA_SEEDS = [
     ("I5", ("inv", 0, "oversight_level", "spot checks")),
     ("I7", ("inv", 3, "approved_on", "10/01/2025")),
     ("I8", ("inv", 1, "review_date", "mid-November")),
+    ("I13", ("inv", 1, "assurance", "certified")),
 ]
 FILES = {"diag": (DIAG_COLS, DIAG), "track": (TRACK_COLS, TRACK), "inv": (INV_COLS, INV)}
 
