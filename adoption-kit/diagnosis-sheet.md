@@ -1,5 +1,7 @@
 # Diagnosis sheet: why did usage stall?
 
+*También en español: [hoja de diagnóstico](es/hoja-de-diagnostico.md).*
+
 Low usage of a new AI tool has four common causes. They need different fixes from different people, so naming the right one matters more than describing the symptom. This sheet turns interview notes into one classified row per stall, in `diagnosis-sheet.csv`.
 
 **One row = one stall** (one place where one or more people stopped, never started, or went back to the old way), or one apparent stall that turned out not to be one (see *Not a stall* below). A conversation can produce several rows, and a stall seen in several conversations is still one row, with `users_affected` counting them.

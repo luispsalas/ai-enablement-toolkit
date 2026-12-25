@@ -5,7 +5,7 @@
 **Reusable material for bringing AI tools into a team: finding out why people stop using them, building the literacy to use them well, and reporting what changed.**
 
 > [!NOTE]
-> **Work in progress.** 45 of 47 items are available today. The other 2 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
+> **Work in progress.** 47 of 48 items are available today. The other one is listed below with its status, so you can see where the toolkit is going. Each available item stands on its own.
 
 ## At a glance
 
@@ -31,7 +31,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 | [**Report generator**](tools/build_reports.py) | Builds the status report and a draft leadership brief from the CSV files and feedback pages, lists what changed since the last report, and writes nothing if the files fail the checks · [synthetic sample →](examples/synthetic-rollout/) | **available** |
 | [**Usage-log guide**](adoption-kit/usage-log-guide.md) | How to read a tool's own usage report, so tracker figures come from logs and not memory: its definitions, the traps, and keeping a history | **available** |
 | [**Interview guide in Spanish**](adoption-kit/es/guia-de-entrevista.md) | The adoption kit's interview guide and consent script in Spanish, not yet tried in an interview | **available** |
-| Rest of the kit in Spanish | The diagnosis sheet, feedback template and usage tracker | planned |
+| **Rest of the kit in Spanish** | The [diagnosis sheet](adoption-kit/es/hoja-de-diagnostico.md), [feedback page](adoption-kit/es/reporte-de-problema.md) and [usage tracker](adoption-kit/es/registro-de-uso.md), with the English column names and values explained in Spanish, not yet tried with a team | **available** |
 | Second trial | Interviews with other people, which lifts *n* above 1 | planned |
 
 ### Literacy
@@ -39,6 +39,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 | Item | What it does | Status |
 |---|---|---|
 | [**Skills for working with AI**](literacy/skills-overview.md) | A one-page diagram of the skills a person needs, from understanding a tool to deciding with its help, with the toolkit page for each and what the organization provides around them | **available** |
+| [**Skills for working with AI in Spanish**](literacy/es/habilidades-para-trabajar-con-ia.md) | The same page and diagram in Spanish | **available** |
 | [**AI literacy deck** (Spanish - Costa Rica)](literacy/deck/) | 19 slides for non-technical teams: governance, blind spots, security, tools, prompting, glossary · [open the deck →](https://luispsalas.github.io/ai-enablement-toolkit/literacy/deck/alfabetizacion-ia-deck.html) | **available** |
 | [**AI literacy deck** (English - General)](literacy/deck/) | The same 19 slides for a general, international audience, framed by OECD sources, with EU, NIST and ISO references · [open the deck →](https://luispsalas.github.io/ai-enablement-toolkit/literacy/deck/ai-literacy-deck.html) | **available** |
 | [**Reviewing AI output**](literacy/reviewing-ai-output.md) | Where AI errors hide in fluent output, a short routine for checking what matters, and a drill to build the skill | **available** |
@@ -137,8 +138,8 @@ Python 3, standard library only. The documents are plain Markdown and CSV, so th
 MAP.md          the stages of one AI use, the pages for each, and where to start
 PRINCIPLES.md   the working principles behind the toolkit
 adoption-kit/   interview guide, diagnosis sheet, feedback template, usage tracker, usage-log guide,
-                REPORTING.md, leadership brief template, and the two CSV templates; es/ holds the interview guide in Spanish
-literacy/       the skills overview, the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card, the daily practice guide, the training check, the skill levels, the page on AI-enabled threats and the keep, practice or hand over map; es/ holds the prompt card in Spanish; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
+                REPORTING.md, leadership brief template, and the two CSV templates; es/ holds the interview guide, diagnosis sheet, feedback page and usage tracker in Spanish
+literacy/       the skills overview, the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card, the daily practice guide, the training check, the skill levels, the page on AI-enabled threats and the keep, practice or hand over map; es/ holds the prompt card and the skills overview in Spanish; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
 governance/     the AI operating model one-pager and its role limits, the responsibility record, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use page, the AI and agent inventory (with its CSV template), the shared context kit, the connector review, the provider assurance review, the risk record, the incident playbook, the policy stress test, the control map and the page on how tightly to control agents
 assessment/     the business AI needs assessment, the use-case intake and prioritization canvas, the tool evaluation scorecard, the systems review, the rules review, the readiness check, the notes on running the sessions and the value baseline and check
 rollout/        the change-communication pack, the walkthrough script and card, and the office hours and release briefing templates

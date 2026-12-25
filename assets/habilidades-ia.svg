@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 590" width="920" height="590" role="img" aria-labelledby="t d">
+  <title id="t">Habilidades para trabajar con IA</title>
+  <desc id="d">Seis pasos numerados que sigue una persona: conocer la herramienta, pedir, mejorar el borrador, comprobar, comparar y combinar, y decidir. Antes de pedir hay una revisión de datos. Si al comprobar aparece un problema, se vuelve a pedir. Alrededor de los pasos, la organización aporta las reglas de uso aceptable, el contexto compartido y los niveles de supervisión. Debajo, un recuadro enumera lo que les toca a las personas en todos los pasos.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker>
+    <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e3b341"/></marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .h { font-size: 21px; font-weight: 700; }
+    .s { font-size: 13px; fill: #8b949e; }
+    .b { font-size: 15px; font-weight: 700; }
+    .m { font-size: 12px; fill: #8b949e; }
+    .g { font-size: 11.5px; fill: #3fb9b0; font-weight: 600; }
+    .box { fill: #161b22; stroke: #30363d; stroke-width: 1.5; }
+    .person { fill: #2a2110; stroke: #e3b341; stroke-width: 2; }
+    .ln { stroke: #8b949e; stroke-width: 1.6; fill: none; }
+  </style>
+  <rect x="0" y="0" width="920" height="590" rx="16" fill="#0d1117"/>
+  <text class="h" x="36" y="44">Habilidades para trabajar con IA</text>
+  <text class="s" x="36" y="68">Lo que hace una persona, lo que aporta la organización y la página del toolkit para cada paso</text>
+
+  <!-- the organization -->
+  <rect x="24" y="92" width="872" height="368" rx="26" fill="none" stroke="#3fb9b0" stroke-width="2" stroke-dasharray="8 6"/>
+  <text class="b" x="460" y="122" text-anchor="middle">La organización aporta</text>
+  <text class="m" x="460" y="142" text-anchor="middle">qué puede entrar en cada herramienta, la información con la que trabaja la IA y cuánta revisión lleva cada tarea</text>
+  <text class="g" x="460" y="162" text-anchor="middle">Uso aceptable · Contexto compartido · Niveles de supervisión</text>
+
+  <!-- steps -->
+  <rect class="box" x="48" y="188" width="220" height="92" rx="10"/>
+  <text class="b" x="158" y="213" text-anchor="middle">1. Conocer</text>
+  <text class="m" x="158" y="233" text-anchor="middle">en qué es buena la herramienta,</text>
+  <text class="m" x="158" y="248" text-anchor="middle">en qué es mala y dónde falla</text>
+  <text class="g" x="158" y="268" text-anchor="middle">Presentación de alfabetización</text>
+  <rect class="box" x="372" y="188" width="220" height="92" rx="10"/>
+  <text class="b" x="482" y="213" text-anchor="middle">2. Pedir</text>
+  <text class="m" x="482" y="233" text-anchor="middle">dar el contexto, los límites</text>
+  <text class="m" x="482" y="248" text-anchor="middle">y lo que significa terminado</text>
+  <text class="g" x="482" y="268" text-anchor="middle">Tarjeta de prompts</text>
+  <rect class="box" x="652" y="188" width="220" height="92" rx="10"/>
+  <text class="b" x="762" y="213" text-anchor="middle">3. Mejorar</text>
+  <text class="m" x="762" y="233" text-anchor="middle">reaccionar al borrador</text>
+  <text class="m" x="762" y="248" text-anchor="middle">y saber cuándo parar</text>
+  <text class="g" x="762" y="268" text-anchor="middle">Práctica diaria</text>
+  <rect class="box" x="652" y="340" width="220" height="92" rx="10"/>
+  <text class="b" x="762" y="365" text-anchor="middle">4. Comprobar</text>
+  <text class="m" x="762" y="385" text-anchor="middle">los datos que va a usar,</text>
+  <text class="m" x="762" y="400" text-anchor="middle">en su fuente</text>
+  <text class="g" x="762" y="420" text-anchor="middle">Revisar lo que entrega la IA</text>
+  <rect class="box" x="372" y="340" width="220" height="92" rx="10"/>
+  <text class="b" x="482" y="365" text-anchor="middle">5. Comparar y combinar</text>
+  <text class="m" x="482" y="385" text-anchor="middle">fuentes independientes</text>
+  <text class="m" x="482" y="400" text-anchor="middle">y lo que usted ya sabe</text>
+  <text class="g" x="482" y="420" text-anchor="middle">Revisar lo que entrega la IA</text>
+  <rect class="person" x="48" y="340" width="220" height="92" rx="10"/>
+  <text class="b" x="158" y="365" text-anchor="middle">6. Decidir</text>
+  <text class="m" x="158" y="385" text-anchor="middle">la IA puede dar opciones,</text>
+  <text class="m" x="158" y="400" text-anchor="middle">una persona elige</text>
+  <text class="g" x="158" y="420" text-anchor="middle">Resumen para dirección</text>
+
+  <!-- data check -->
+  <rect class="person" x="284" y="207" width="72" height="54" rx="8"/>
+  <text class="b" x="320" y="230" text-anchor="middle" style="font-size:13px">Revisar</text>
+  <text class="b" x="320" y="247" text-anchor="middle" style="font-size:13px">datos</text>
+  <text class="m" x="320" y="278" text-anchor="middle">¿pueden entrar?</text>
+
+  <!-- arrows -->
+  <line class="ln" x1="269" y1="234" x2="282" y2="234"/>
+  <line class="ln" x1="357" y1="234" x2="371" y2="234" marker-end="url(#a)"/>
+  <line class="ln" x1="593" y1="234" x2="650" y2="234" marker-end="url(#a)"/>
+  <line class="ln" x1="762" y1="281" x2="762" y2="338" marker-end="url(#a)"/>
+  <line class="ln" x1="651" y1="386" x2="594" y2="386" marker-end="url(#a)"/>
+  <line class="ln" x1="371" y1="386" x2="270" y2="386" marker-end="url(#a)"/>
+  <path d="M690,339 C690,308 560,318 560,283" fill="none" stroke="#e3b341" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#p)"/>
+  <text class="m" x="548" y="318" text-anchor="end">algo está mal: vuelva a pedir</text>
+
+  <!-- people -->
+  <rect class="person" x="24" y="482" width="872" height="86" rx="10"/>
+  <text class="b" x="460" y="508" text-anchor="middle">Lo que les toca a las personas, en todos los pasos</text>
+  <text class="m" x="460" y="528" text-anchor="middle">juzgar qué es un buen trabajo · decidir si algo debe hacerse · las relaciones y la confianza · responder por el resultado</text>
+  <text class="g" x="460" y="550" text-anchor="middle">Conservar, practicar o delegar</text>
+</svg>

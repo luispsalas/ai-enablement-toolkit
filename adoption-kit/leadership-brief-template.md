@@ -4,15 +4,15 @@ One page, for a reader with two minutes. Copy the part between the two lines to 
 
 ---
 
-**AI adoption brief — <period, e.g. 2026-10-01 to 2026-10-14>**
+**AI adoption brief — [period, e.g. 2026-10-01 to 2026-10-14]**
 
-**Decision asked for:** By <date>, <role> is asked to approve <what>. <Or: "No decision needed this period.">
+**Decision asked for:** By [date], [role] is asked to approve [what]. [Or: "No decision needed this period."]
 
-**Evidence base:** <n> interviews, <N> teams, sources: <interview / self-report / usage log / estimate>. <One sentence on any limit the reader must know first, e.g. "n = 3, all volunteers".>
+**Evidence base:** [n] interviews, [N] teams, sources: [interview / self-report / usage log / estimate]. [One sentence on any limit the reader must know first, e.g. "n = 3, all volunteers".]
 
 ## 1. What is working
 
-- <Tool> on <team>: <users_regular> of <users_with_access> use it regularly (<source>).
+- [Tool] on [team]: [users_regular] of [users_with_access] use it regularly ([source]).
 
 ## 2. What stalled, and why
 
@@ -26,10 +26,10 @@ State an unwelcome finding once, here, in plain words and with its figure. Elsew
 
 At most three, the one named at the top first. Each is a question the reader can answer, with at least two options the reader could really choose. One of them is doing less: a smaller step, a pause, or leaving things as they are.
 
-1. **<Question>** Decided by <role>, by <date>.
-   - a. <Option>: <what it takes, and what follows>
-   - b. <Doing less>: <what follows>
-   - Recommended by <role>: <a or b>, because <one line>
+1. **[Question]** Decided by [role], by [date].
+   - a. [Option]: [what it takes, and what follows]
+   - b. [Doing less]: [what follows]
+   - Recommended by [role]: [a or b], because [one line]
 
 ## 4. Fixes shipped, and whether they landed
 
@@ -39,7 +39,7 @@ At most three, the one named at the top first. Each is a question the reader can
 
 ## 5. Next review
 
-<Date>, or the event it waits on. Overdue items: <list, or "none">.
+[Date], or the event it waits on. Overdue items: [list, or "none"].
 
 ---
 

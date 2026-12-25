@@ -112,7 +112,9 @@ Use the lines that fit. A tool people use directly needs fewer than an agent.
   - *To teach:* the [literacy decks](literacy/deck/), the [prompt card](literacy/prompt-card.md) ([Spanish](literacy/es/tarjeta-de-prompts.md)), the [daily practice guide](literacy/daily-practice.md) and [AI skills by level](literacy/skill-levels.md).
   - *To explain:* [why governance helps](literacy/why-governance-helps.md), the [glossary](literacy/glossary.md), the [architecture terms](literacy/architecture-terms.md) and [when someone uses AI against you](literacy/ai-enabled-threats.md).
 
-**Still planned:** the rest of the adoption kit in Spanish, beyond the [interview guide](adoption-kit/es/guia-de-entrevista.md), and a second trial.
+**In Spanish:** the adoption kit's [interview guide](adoption-kit/es/guia-de-entrevista.md), [diagnosis sheet](adoption-kit/es/hoja-de-diagnostico.md), [feedback page](adoption-kit/es/reporte-de-problema.md) and [usage tracker](adoption-kit/es/registro-de-uso.md), and the [skills overview](literacy/es/habilidades-para-trabajar-con-ia.md).
+
+**Still planned:** a second trial.
 
 ## One case, the whole way
 

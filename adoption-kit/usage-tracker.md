@@ -1,5 +1,7 @@
 # Usage tracker: which teams use what
 
+*También en español: [registro de uso](es/registro-de-uso.md).*
+
 One row per **team and tool**, in `usage-tracker.csv`. It answers three questions at a glance: where usage never started, where it stalled, and what is being done about each. Update a row after every interview, after every fix, and at each `review_date`.
 
 Keep it at team level. It tracks adoption, not individual people, and it never holds names.

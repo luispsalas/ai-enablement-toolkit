@@ -1,6 +1,6 @@
 # Skills for working with AI
 
-*Part of the [AI Enablement Toolkit](../README.md).*
+*Part of the [AI Enablement Toolkit](../README.md). También en español: [habilidades para trabajar con IA](es/habilidades-para-trabajar-con-ia.md).*
 
 What a person needs to be able to do to work well with AI, in the order the work usually happens, and which page of this toolkit helps with each step. Use it to explain AI literacy in a few minutes, or to find the right page.
 

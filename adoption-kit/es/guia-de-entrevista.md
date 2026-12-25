@@ -1,8 +1,8 @@
 # Guía de entrevista: una persona, una herramienta de IA
 
-*Parte del [AI Enablement Toolkit](../../README.md). Versión en español de la [guía de entrevista](../interview-guide.md). El resto del kit está en inglés por ahora.*
+*Parte del [AI Enablement Toolkit](../../README.md). Versión en español de la [guía de entrevista](../interview-guide.md). También en español: la [hoja de diagnóstico](hoja-de-diagnostico.md), el [reporte de un problema](reporte-de-problema.md) y el [registro de uso](registro-de-uso.md).*
 
-Una conversación de 20 a 30 minutos con **una persona** sobre **una herramienta de IA** que recibió su equipo. Sirve para averiguar qué hizo de verdad con ella, no qué opina. Con las respuestas se llenan la hoja de diagnóstico ([`diagnosis-sheet.md`](../diagnosis-sheet.md)) y el registro de uso ([`usage-tracker.md`](../usage-tracker.md)).
+Una conversación de 20 a 30 minutos con **una persona** sobre **una herramienta de IA** que recibió su equipo. Sirve para averiguar qué hizo de verdad con ella, no qué opina. Con las respuestas se llenan la hoja de diagnóstico ([`hoja-de-diagnostico.md`](hoja-de-diagnostico.md)) y el registro de uso ([`registro-de-uso.md`](registro-de-uso.md)).
 
 Las primeras veces, úsela tal como está. Omita una sección solo si es evidente que no corresponde, y anote que la omitió.
 
