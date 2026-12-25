@@ -103,7 +103,7 @@ Use the lines that fit. A tool people use directly needs fewer than an agent.
 
 ### At every stage
 
-- **Who decides:** the [operating model](governance/operating-model.md), its [role limits](governance/role-limits.md) and a filled-in [example team](examples/operating-model-example.md).
+- **Who decides:** the [operating model](governance/operating-model.md), a diagram of [how the roles fit together](governance/role-limits.md) with the limits on each, and a filled-in [example team](examples/operating-model-example.md).
 - **The rules and the list:** [acceptable use](governance/acceptable-use.md), the [AI and agent inventory](governance/ai-inventory.md) and the [agent safety practices](governance/agent-safety-practices.md).
 - **What AI works from:** the [shared context kit](governance/shared-context.md).
 - **What people know:** start with the [skills overview](literacy/skills-overview.md), which has its own diagram, and [reviewing AI output](literacy/reviewing-ai-output.md).

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 628" width="920" height="628" role="img" aria-labelledby="t d">
+  <title id="t">How the roles fit together</title>
+  <desc id="d">Three layers of roles. The first sets direction: the sponsor, with an optional council that hears conflicts between teams and advises the sponsor. The second decides, each for its own part: process owner, data owner, system owner and manager. The third keeps it working: data steward, dev team and enablement. Below them, people do the work with AI tools and agents, and a person always answers for it. Direction flows down on the left and problems go up on the right. A side column lists partners who advise every layer: security, privacy, legal, HR and records.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker>
+    <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e3b341"/></marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .h { font-size: 21px; font-weight: 700; }
+    .s { font-size: 13px; fill: #8b949e; }
+    .l { font-size: 15px; font-weight: 700; fill: #3fb9b0; }
+    .b { font-size: 14px; font-weight: 700; }
+    .m { font-size: 12px; fill: #8b949e; }
+    .layer { fill: #161b22; stroke: #30363d; stroke-width: 1.5; }
+    .role { fill: #0d1117; stroke: #3fb9b0; stroke-width: 1.5; }
+    .opt { fill: none; stroke: #8b949e; stroke-width: 1.5; stroke-dasharray: 6 5; }
+    .person { fill: #2a2110; stroke: #e3b341; stroke-width: 2; }
+  </style>
+  <rect x="0" y="0" width="920" height="628" rx="16" fill="#0d1117"/>
+  <text class="h" x="36" y="44">How the roles fit together</text>
+  <text class="s" x="36" y="68">Each role is a job to cover. In a small team, one person can hold several.</text>
+  <rect class="layer" x="84" y="92" width="644" height="118" rx="14"/>
+  <text class="l" x="98" y="116">Sets direction</text>
+  <rect class="role" x="98" y="128" width="300" height="72" rx="10"/>
+  <text class="b" x="248" y="151" text-anchor="middle">Sponsor</text>
+  <text class="m" x="248" y="170" text-anchor="middle">funds the work, approves tools</text>
+  <text class="m" x="248" y="186" text-anchor="middle">for wider use</text>
+  <rect class="opt" x="414" y="128" width="300" height="72" rx="10"/>
+  <text class="b" x="564" y="151" text-anchor="middle">Council (optional)</text>
+  <text class="m" x="564" y="170" text-anchor="middle">hears conflicts between teams</text>
+  <text class="m" x="564" y="186" text-anchor="middle">and advises the sponsor</text>
+  <rect class="layer" x="84" y="224" width="644" height="118" rx="14"/>
+  <text class="l" x="98" y="248">Decide, each for one part</text>
+  <rect class="role" x="98" y="260" width="146" height="72" rx="10"/>
+  <text class="b" x="171" y="283" text-anchor="middle">Process owner</text>
+  <text class="m" x="171" y="302" text-anchor="middle">the work, pilots</text>
+  <text class="m" x="171" y="318" text-anchor="middle">and live agents</text>
+  <rect class="role" x="254" y="260" width="146" height="72" rx="10"/>
+  <text class="b" x="327" y="283" text-anchor="middle">Data owner</text>
+  <text class="m" x="327" y="302" text-anchor="middle">what data may go</text>
+  <text class="m" x="327" y="318" text-anchor="middle">into which tool</text>
+  <rect class="role" x="410" y="260" width="146" height="72" rx="10"/>
+  <text class="b" x="483" y="283" text-anchor="middle">System owner</text>
+  <text class="m" x="483" y="302" text-anchor="middle">what may connect</text>
+  <text class="m" x="483" y="318" text-anchor="middle">to the system</text>
+  <rect class="role" x="566" y="260" width="148" height="72" rx="10"/>
+  <text class="b" x="640" y="283" text-anchor="middle">Manager</text>
+  <text class="m" x="640" y="302" text-anchor="middle">the team’s habits</text>
+  <text class="m" x="640" y="318" text-anchor="middle">and time</text>
+  <rect class="layer" x="84" y="356" width="644" height="118" rx="14"/>
+  <text class="l" x="98" y="380">Keep it working</text>
+  <rect class="role" x="98" y="392" width="198" height="72" rx="10"/>
+  <text class="b" x="197" y="415" text-anchor="middle">Data steward</text>
+  <text class="m" x="197" y="434" text-anchor="middle">definitions and quality,</text>
+  <text class="m" x="197" y="450" text-anchor="middle">kept current</text>
+  <rect class="role" x="307" y="392" width="198" height="72" rx="10"/>
+  <text class="b" x="406" y="415" text-anchor="middle">Dev team</text>
+  <text class="m" x="406" y="434" text-anchor="middle">builds, connects</text>
+  <text class="m" x="406" y="450" text-anchor="middle">and fixes</text>
+  <rect class="role" x="516" y="392" width="198" height="72" rx="10"/>
+  <text class="b" x="615" y="415" text-anchor="middle">Enablement</text>
+  <text class="m" x="615" y="434" text-anchor="middle">training, support</text>
+  <text class="m" x="615" y="450" text-anchor="middle">and the inventory</text>
+  <rect class="person" x="84" y="496" width="644" height="68" rx="12"/>
+  <text class="b" x="406" y="524" text-anchor="middle">People doing the work, with AI tools and agents</text>
+  <text class="m" x="406" y="546" text-anchor="middle">An agent can do a task. It cannot hold a role, and a named person answers for what it does.</text>
+  <path d="M44,100 V560" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <text class="s" transform="translate(30,330) rotate(-90)" text-anchor="middle">direction</text>
+  <path d="M754,560 V100" stroke="#e3b341" stroke-width="2" fill="none" marker-end="url(#p)"/>
+  <text class="s" transform="translate(774,330) rotate(-90)" text-anchor="middle">problems</text>
+  <rect class="opt" x="790" y="92" width="106" height="472" rx="12"/>
+  <text class="b" x="843" y="120" text-anchor="middle">Partners</text>
+  <text class="m" x="843" y="138" text-anchor="middle">advise at</text>
+  <text class="m" x="843" y="153" text-anchor="middle">every layer</text>
+  <text class="b" x="843" y="216" text-anchor="middle">Security</text>
+  <text class="b" x="843" y="288" text-anchor="middle">Privacy</text>
+  <text class="b" x="843" y="360" text-anchor="middle">Legal</text>
+  <text class="b" x="843" y="432" text-anchor="middle">HR</text>
+  <text class="b" x="843" y="504" text-anchor="middle">Records</text>
+  <text class="s" x="84" y="598">Stopping an agent does not wait for this order. Whoever is named to stop it can do so at once.</text>
+</svg>

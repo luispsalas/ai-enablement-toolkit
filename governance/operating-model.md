@@ -9,7 +9,7 @@ Who decides what about AI tools in a team, how an idea becomes a tool people use
 
 ## 1. Roles and decision rights
 
-Each decision has one owner, who decides after consulting others and writes the decision down. Each owner answers to someone who can ask for the evidence and overturn it. The sponsor is a leader who can say yes and no, and the process owner runs the work an AI tool changes.
+Each decision has one owner, who decides after consulting others and writes the decision down. Each owner answers to someone who can ask for the evidence and overturn it. The sponsor is a leader who can say yes and no, and the process owner runs the work an AI tool changes. The [role limits](role-limits.md) page has a diagram of all the roles.
 
 | Decision | Owner | Consulted | Answers to |
 |---|---|---|---|
@@ -17,12 +17,13 @@ Each decision has one owner, who decides after consulting others and writes the 
 | Accept an idea for a pilot | **process owner** | enablement, data owner | sponsor |
 | What [data](acceptable-use.md) may go into which tool | **data owner** | dev team, sponsor | sponsor |
 | Approve a new tool for wider use | **sponsor** | data owner, dev team, process owner | leadership |
+| Connect an approved tool to [another system](connector-review.md) | **system owner** | data owner, dev team | sponsor |
 | Stop, extend or roll out a pilot | **process owner** | pilot group, enablement | sponsor |
 | Pause, limit, restart or retire a live agent | **process owner** | dev team, data owner | sponsor |
 | Change or remove a role AI takes over | **sponsor** | HR, process owner | leadership |
 | Fix what the diagnosis finds | the **fix owner** (below) | whoever raised it | process owner |
 
-Fix owners follow the [diagnosis sheet](../adoption-kit/diagnosis-sheet.md): a **tool** problem goes to the dev team, a **workflow** problem to the process owner, a **training** problem to enablement, and a **habit** problem to the manager. In a small team one person may hold several roles. Name the role anyway, and make sure nobody approves a tool they built, clears data they asked for, or confirms their own fix ([role limits](role-limits.md)).
+Fix owners follow the [diagnosis sheet](../adoption-kit/diagnosis-sheet.md): a **tool** problem goes to the dev team, a **workflow** problem to the process owner, a **training** problem to enablement, and a **habit** problem to the manager. In a small team one person may hold several roles. Name the role anyway, and make sure nobody approves a tool they built, clears data they asked for, or confirms their own fix.
 
 ## 2. The cycle
 

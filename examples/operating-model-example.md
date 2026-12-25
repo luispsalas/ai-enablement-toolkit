@@ -13,6 +13,8 @@ How a small operations team fills in the [AI operating model one-pager](../gover
 | Sponsor | head of operations |
 | Process owner | team lead |
 | Data owner | head of operations (customer data) |
+| Data steward | team lead |
+| System owner | head of operations |
 | Enablement | one team member, two hours a week |
 | Dev team | the tool vendor's support, through the team lead |
 | Manager | team lead |
