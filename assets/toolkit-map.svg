@@ -113,6 +113,8 @@
   <text class="g" x="66" y="645">Operating model</text>
   <circle cx="50" cy="662" r="2.5" fill="#3fb9b0"/>
   <text class="g" x="66" y="666">Role limits</text>
+  <circle cx="50" cy="683" r="2.5" fill="#3fb9b0"/>
+  <text class="g" x="66" y="687">How tightly to control</text>
   <text class="m" x="262" y="620">The rules and the list</text>
   <circle cx="270" cy="641" r="2.5" fill="#3fb9b0"/>
   <text class="g" x="286" y="645">Acceptable use</text>

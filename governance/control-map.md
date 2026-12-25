@@ -10,7 +10,7 @@ When a team builds its own agent, it chooses every control. When it adopts a rea
 ## What it does not do
 
 - **It does not recommend a product** or compare several. To map another one, copy the table and fill it in from that vendor's documentation.
-- **It does not say which controls you need.** That is in the [agent safety practices](agent-safety-practices.md). This page shows who can put each one in place.
+- **It does not say which controls you need.** That is in the [agent safety practices](agent-safety-practices.md). This page shows who can put each one in place, and [how tightly to control AI agents](control-approaches.md) helps an organization choose a general approach.
 - **It does not prove a control works.** A setting that exists can be off, or can be bypassed. Test it.
 
 ## Three people can set a control

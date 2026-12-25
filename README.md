@@ -5,7 +5,7 @@
 **Reusable material for bringing AI tools into a team: finding out why people stop using them, building the literacy to use them well, and reporting what changed.**
 
 > [!NOTE]
-> **Work in progress.** 44 of 46 items are available today. The other 2 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
+> **Work in progress.** 45 of 47 items are available today. The other 2 are listed below with their status, so you can see where the toolkit is going. Each available item stands on its own.
 
 ## At a glance
 
@@ -66,6 +66,7 @@ Status: **available** · **next** (the next batch being built) · **planned**. N
 | [**Shared context kit**](governance/shared-context.md) | How a team keeps the facts and rules its AI tools work from: where each one belongs, a page to copy, when to update it, and a ten-question test | **available** |
 | [**Connector review**](governance/connector-review.md) | Eight questions to answer before an AI tool is connected to another system, such as a CRM or a shared drive: what it can do there, whose access it uses, when that access ends and what is recorded, with a worked example | **available** |
 | [**Provider assurance review**](governance/provider-assurance.md) | How an AI tool's provider looks after your data: how deep to look, what to ask for, how to read a SOC 2 report or an ISO certificate, and what to do when there is none | **available** |
+| [**How tightly to control AI agents**](governance/control-approaches.md) | For whoever sets the direction: a diagram of three approaches, from a checkpoint on everything to limits set beforehand, what each one costs, and a worksheet for moving from today's setup to the one you want | **available** |
 | [**Who sets each control**](governance/control-map.md) | For ready-made agents: which controls the vendor fixes, which your organization sets and which are left to the person, with one task followed step by step and the questions to ask the vendor | **available** |
 | [**Governing AI agents: safety practices**](governance/agent-safety-practices.md) | Practices for any AI agent or automation that acts on its own, from design to use: defined outcomes, risk, security, traceability, timeliness, human control, privacy, cost, incidents and skills, with a pre-run checklist and sources | **available** |
 | [**Risk record**](governance/risk-record.md) | For one use of AI: what could go wrong, which risks come first, the early warning signs of each (key risk indicators), and who does what when a sign appears | **available** |
@@ -138,7 +139,7 @@ PRINCIPLES.md   the working principles behind the toolkit
 adoption-kit/   interview guide, diagnosis sheet, feedback template, usage tracker, usage-log guide,
                 REPORTING.md, leadership brief template, and the two CSV templates; es/ holds the interview guide in Spanish
 literacy/       the skills overview, the guide to reviewing AI output, the English–Spanish glossary, why governance helps, the AI and data architecture terms, the prompt quick-reference card, the daily practice guide, the training check, the skill levels, the page on AI-enabled threats and the keep, practice or hand over map; es/ holds the prompt card in Spanish; deck/ holds the AI literacy decks (Spanish - Costa Rica and English - General, one HTML file each)
-governance/     the AI operating model one-pager and its role limits, the responsibility record, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use page, the AI and agent inventory (with its CSV template), the shared context kit, the connector review, the provider assurance review, the risk record, the incident playbook, the policy stress test and the control map
+governance/     the AI operating model one-pager and its role limits, the responsibility record, the AI agent specification template, the AI oversight levels page, the agent safety practices, the acceptable-use page, the AI and agent inventory (with its CSV template), the shared context kit, the connector review, the provider assurance review, the risk record, the incident playbook, the policy stress test, the control map and the page on how tightly to control agents
 assessment/     the business AI needs assessment, the use-case intake and prioritization canvas, the tool evaluation scorecard, the systems review, the rules review, the readiness check, the notes on running the sessions and the value baseline and check
 rollout/        the change-communication pack, the walkthrough script and card, and the office hours and release briefing templates
 tools/          check_lists.py (33 rules), build_reports.py (the report generator) and their tests

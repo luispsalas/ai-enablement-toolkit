@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 640" width="920" height="640" role="img" aria-labelledby="t d">
+  <title id="t">Three ways to control AI agents</title>
+  <desc id="d">Three columns show how a request from an agent reaches your systems. Tightly controlled: one gateway sees every request, then a person approves every change, then it reaches the systems, and people read most of the record. Low-friction: limits are set beforehand, the agent acts freely inside them, and people read alerts and a sample. A mix by risk: the kind of action decides the route. Reading and easily undone changes go through limits, anything hard to undo waits for a person, and forbidden actions are blocked. A band below lists what is the same in all three: the agent has its own account, limits sit outside the model, the record cannot be changed by the agent, and a named person can stop it.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .h { font-size: 21px; font-weight: 700; }
+    .s { font-size: 13px; fill: #8b949e; }
+    .l { font-size: 16px; font-weight: 700; fill: #3fb9b0; }
+    .b { font-size: 13.5px; font-weight: 700; }
+    .m { font-size: 12px; fill: #8b949e; }
+    .col { fill: #161b22; stroke: #30363d; stroke-width: 1.5; }
+    .box { fill: #0d1117; stroke: #8b949e; stroke-width: 1.5; }
+    .rule { fill: #0d1117; stroke: #3fb9b0; stroke-width: 1.8; }
+    .person { fill: #2a2110; stroke: #e3b341; stroke-width: 2; }
+    .no { fill: none; stroke: #f0776c; stroke-width: 1.8; stroke-dasharray: 5 4; }
+    .ln { stroke: #8b949e; stroke-width: 1.8; fill: none; }
+  </style>
+  <rect x="0" y="0" width="920" height="640" rx="16" fill="#0d1117"/>
+  <text class="h" x="24" y="42">Three ways to control AI agents</text>
+  <text class="s" x="24" y="66">What stands between an agent and your systems.</text>
+  <rect class="rule" x="560" y="54" width="16" height="12" rx="3"/><text class="s" x="584" y="66">a rule decides</text>
+  <rect class="person" x="700" y="54" width="16" height="12" rx="3"/><text class="s" x="724" y="66">a person decides</text>
+  <rect class="col" x="24" y="86" width="272" height="438" rx="14"/>
+  <text class="l" x="160" y="112" text-anchor="middle">Tightly controlled</text>
+  <rect class="box" x="90" y="126" width="140" height="38" rx="9"/>
+  <text class="b" x="160" y="149.5" text-anchor="middle">Agent</text>
+  <rect class="box" x="40" y="396" width="240" height="44" rx="9"/>
+  <text class="b" x="160" y="422.5" text-anchor="middle">Your systems and data</text>
+  <path class="ln" d="M160,441 V460" marker-end="url(#a)"/>
+  <rect class="col" x="324" y="86" width="272" height="438" rx="14"/>
+  <text class="l" x="460" y="112" text-anchor="middle">Low-friction</text>
+  <rect class="box" x="390" y="126" width="140" height="38" rx="9"/>
+  <text class="b" x="460" y="149.5" text-anchor="middle">Agent</text>
+  <rect class="box" x="340" y="396" width="240" height="44" rx="9"/>
+  <text class="b" x="460" y="422.5" text-anchor="middle">Your systems and data</text>
+  <path class="ln" d="M460,441 V460" marker-end="url(#a)"/>
+  <rect class="col" x="624" y="86" width="272" height="438" rx="14"/>
+  <text class="l" x="760" y="112" text-anchor="middle">A mix by risk</text>
+  <rect class="box" x="690" y="126" width="140" height="38" rx="9"/>
+  <text class="b" x="760" y="149.5" text-anchor="middle">Agent</text>
+  <rect class="box" x="640" y="396" width="240" height="44" rx="9"/>
+  <text class="b" x="760" y="422.5" text-anchor="middle">Your systems and data</text>
+  <path class="ln" d="M760,441 V460" marker-end="url(#a)"/>
+  <path class="ln" d="M160,165 V188" marker-end="url(#a)"/>
+  <rect class="rule" x="60" y="190" width="200" height="62" rx="9"/>
+  <text class="b" x="160" y="209.5" text-anchor="middle">One gateway</text>
+  <text class="m" x="160" y="225.5" text-anchor="middle">every request goes</text>
+  <text class="m" x="160" y="241.5" text-anchor="middle">through it</text>
+  <path class="ln" d="M160,253 V286" marker-end="url(#a)"/>
+  <rect class="person" x="60" y="288" width="200" height="62" rx="9"/>
+  <text class="b" x="160" y="307.5" text-anchor="middle">A person approves</text>
+  <text class="m" x="160" y="323.5" text-anchor="middle">every change, before</text>
+  <text class="m" x="160" y="339.5" text-anchor="middle">it happens</text>
+  <path class="ln" d="M160,351 V394" marker-end="url(#a)"/>
+  <rect class="box" x="40" y="462" width="240" height="50" rx="9"/>
+  <text class="b" x="160" y="483.5" text-anchor="middle">Record of everything</text>
+  <text class="m" x="160" y="499.5" text-anchor="middle">people read most of it</text>
+  <path class="ln" d="M460,165 V238" marker-end="url(#a)"/>
+  <rect class="rule" x="360" y="240" width="200" height="62" rx="9"/>
+  <text class="b" x="460" y="259.5" text-anchor="middle">Limits set beforehand</text>
+  <text class="m" x="460" y="275.5" text-anchor="middle">inside them, the agent</text>
+  <text class="m" x="460" y="291.5" text-anchor="middle">acts at once</text>
+  <path class="ln" d="M460,303 V394" marker-end="url(#a)"/>
+  <rect class="box" x="340" y="462" width="240" height="50" rx="9"/>
+  <text class="b" x="460" y="483.5" text-anchor="middle">Record of everything</text>
+  <text class="m" x="460" y="499.5" text-anchor="middle">people read alerts and a sample</text>
+  <path class="ln" d="M760,165 V188" marker-end="url(#a)"/>
+  <rect class="rule" x="660" y="190" width="200" height="46" rx="9"/>
+  <text class="b" x="760" y="209.5" text-anchor="middle">What kind of action?</text>
+  <text class="m" x="760" y="225.5" text-anchor="middle">the system checks</text>
+  <path class="ln" d="M673,237 V280" marker-end="url(#a)"/>
+  <path class="ln" d="M761,237 V280" marker-end="url(#a)"/>
+  <path class="ln" d="M848,237 V280" marker-end="url(#a)"/>
+  <rect class="rule" x="632" y="282" width="82" height="76" rx="9"/>
+  <text class="b" x="673" y="308.5" text-anchor="middle">Limits</text>
+  <text class="m" x="673" y="324.5" text-anchor="middle">read, or easy</text>
+  <text class="m" x="673" y="340.5" text-anchor="middle">to undo</text>
+  <rect class="person" x="719" y="282" width="84" height="76" rx="9"/>
+  <text class="b" x="761" y="300.5" text-anchor="middle">A person</text>
+  <text class="m" x="761" y="316.5" text-anchor="middle">hard to undo,</text>
+  <text class="m" x="761" y="332.5" text-anchor="middle">or people</text>
+  <text class="m" x="761" y="348.5" text-anchor="middle">affected</text>
+  <rect class="no" x="808" y="282" width="80" height="76" rx="9"/>
+  <text class="b" x="848" y="308.5" text-anchor="middle">Blocked</text>
+  <text class="m" x="848" y="324.5" text-anchor="middle">never</text>
+  <text class="m" x="848" y="340.5" text-anchor="middle">allowed</text>
+  <path class="ln" d="M673,359 V394" marker-end="url(#a)"/>
+  <path class="ln" d="M761,359 V394" marker-end="url(#a)"/>
+  <rect class="box" x="640" y="462" width="240" height="50" rx="9"/>
+  <text class="b" x="760" y="483.5" text-anchor="middle">Record of everything</text>
+  <text class="m" x="760" y="499.5" text-anchor="middle">read according to risk</text>
+  <rect x="24" y="542" width="872" height="78" rx="12" fill="none" stroke="#3fb9b0" stroke-width="2" stroke-dasharray="8 6"/>
+  <text class="b" x="42" y="566">The same in all three</text>
+  <text class="m" x="132" y="588" text-anchor="middle">The agent has</text>
+  <text class="m" x="132" y="604" text-anchor="middle">its own account</text>
+  <text class="m" x="350" y="588" text-anchor="middle">Limits sit outside</text>
+  <text class="m" x="350" y="604" text-anchor="middle">the model</text>
+  <text class="m" x="570" y="588" text-anchor="middle">The agent cannot</text>
+  <text class="m" x="570" y="604" text-anchor="middle">change its record</text>
+  <text class="m" x="790" y="588" text-anchor="middle">A named person</text>
+  <text class="m" x="790" y="604" text-anchor="middle">can stop it</text>
+</svg>
