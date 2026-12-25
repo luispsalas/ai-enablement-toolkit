@@ -152,6 +152,14 @@ assets/         the banner and the diagrams
 
 Written in plain Markdown and CSV, with short Python scripts that check the lists and build the reports. The toolkit is **AI-assisted**: an AI coding agent drafted most of its pages, templates and scripts from my briefs and decisions, and I reviewed them and approved each release. The adoption kit's trial interview was also run by an AI agent, in a chat, following the guide as written; I answered as the interviewee.
 
+## Companion projects
+
+This toolkit covers how people and teams adopt AI and decide what it may do. Three other projects cover what it leaves out:
+
+- [Applied AI Concepts](https://luispsalas.github.io/applied-ai-concepts/) explains the terms in full. The [glossary](literacy/glossary.md) here gives each one a line.
+- [AI Observability Toolkit](https://github.com/luispsalas/ai-observability-toolkit) says how to measure an AI system: metrics with their formulas and traps, the records to keep, and links to NIST and EU texts.
+- [Autonomous AI Casebook](https://github.com/luispsalas/autonomous-ai-casebook) reconstructs real security incidents where an AI system acted on its own.
+
 ## Related concepts
 
 From the [Applied AI Concepts](https://luispsalas.github.io/applied-ai-concepts/) wiki: [AI Literacy](https://luispsalas.github.io/applied-ai-concepts/concepts/ai-literacy.html) · [Shadow AI](https://luispsalas.github.io/applied-ai-concepts/concepts/shadow-ai.html) · [Automation Bias](https://luispsalas.github.io/applied-ai-concepts/concepts/automation-bias.html) · [Human-in-the-Loop](https://luispsalas.github.io/applied-ai-concepts/concepts/human-in-the-loop.html) · [Continuous Feedback & Improvement](https://luispsalas.github.io/applied-ai-concepts/concepts/continuous-feedback-improvement.html)
