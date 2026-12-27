@@ -7,6 +7,8 @@ What to tell people the first time an AI tool arrives in their work. The pack ha
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The templates and the example are a starting draft. Adapt the wording to how your organization talks.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Settle these before you write](#1-settle-these-before-you-write) · [The order](#2-the-order) · [The announcement](#3-the-announcement) · [What changes for you](#4-what-changes-for-you) · [Questions people will ask](#5-questions-people-will-ask) · [Notes for managers](#6-notes-for-managers) · [Did it reach people?](#7-did-it-reach-people) · [Example](#example-the-reply-assistant) · [Where it fits](#where-it-fits)
+
 ## What it does not do
 
 - **It does not decide anything.** If nobody has settled what the tool is for or what happens to people's roles, no message will hide it. Settle it first, or say that it is still open.

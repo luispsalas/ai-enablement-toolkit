@@ -7,6 +7,8 @@ What changes when criminals have AI too, written for organizations that hold oth
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The advice is drawn from published warnings and one AI company's reports ([Sources](#sources)). Adapt it with whoever looks after your security.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [What AI changes](#what-ai-changes) · [Five situations to recognize](#five-situations-to-recognize) · [The habit: check through another door](#the-habit-check-through-another-door) · [What the organization settles beforehand](#what-the-organization-settles-beforehand) · [A ten-minute practice](#a-ten-minute-practice) · [Sources](#sources)
+
 ## What it does not do
 
 - **It is not a security program.** It covers what AI changes for ordinary staff. Backups, updates and network protection still matter, and they are not here.

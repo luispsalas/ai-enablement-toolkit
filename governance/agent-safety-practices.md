@@ -9,6 +9,8 @@ The practices are grouped by the challenge they answer. Each is tagged with the 
 > [!IMPORTANT]
 > **Current as of November 2026, and not yet tried with a real team.** Agent tools and the guidance on them change quickly. Treat this page as a starting checklist to adapt, and review it whenever your models, tools or rules change.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [What an AI agent is made of](#what-an-ai-agent-is-made-of) · [Two ideas that run through every practice](#two-ideas-that-run-through-every-practice) · [Defined outcomes](#defined-outcomes) · [Risk acknowledgment and management](#risk-acknowledgment-and-management) · [Security](#security) · [Explainability and traceability](#explainability-and-traceability) · [Timeliness](#timeliness) · [Human control and accountability](#human-control-and-accountability) · [Privacy and data](#privacy-and-data) · [Cost and resources](#cost-and-resources) · [Change, monitoring and incidents](#change-monitoring-and-incidents) · [People and skills](#people-and-skills) · [Before any agent runs unattended](#before-any-agent-runs-unattended) · [Controls in layers](#controls-in-layers) · [Sources](#sources)
+
 ## What it does not do
 
 - **It is not legal or compliance advice.** It does not map any regulation or standard. Where one applies to your system, its requirements come first.

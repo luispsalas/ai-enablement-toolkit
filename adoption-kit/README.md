@@ -18,6 +18,8 @@ A team gets a new AI tool, and a month later few people use it. This kit finds o
 | [`REPORTING.md`](REPORTING.md) | How findings travel: feedback page, status report, leadership brief, and the loop |
 | [`leadership-brief-template.md`](leadership-brief-template.md) | A one-page brief for a reader with two minutes |
 
+**Contents:** [Why it matters](#why-it-matters) · [How it works](#how-it-works) · [Broken or confusing?](#broken-or-confusing) · [How findings are reported](#how-findings-are-reported) · [Governance](#governance) · [The first trial](#the-first-trial) · [Quick start](#quick-start)
+
 ## Why it matters
 
 Teams are given AI tools faster than they are shown how to use them. When usage stays low, the usual reactions are to blame the tool or to run another training session. Both can be wrong. Low usage has at least four different causes, and each needs a different person to fix it:

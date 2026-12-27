@@ -7,6 +7,8 @@ A short check to run before a training session, right after it, and again a few 
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The example is made up. Adapt the tasks and the timings before relying on them.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Why feeling confident is not enough](#why-feeling-confident-is-not-enough) · [The three moments](#the-three-moments) · [Reading the result](#reading-the-result) · [Who is prepared for what](#who-is-prepared-for-what) · [Example](#example-checking-ai-drafts) · [Sources](#sources)
+
 ## What it does not do
 
 - **It does not grade people.** Results are read for the group and never by name. A manager does not see one person's answers.

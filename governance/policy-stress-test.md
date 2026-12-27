@@ -7,6 +7,8 @@ A way to find out where your own AI rules stop giving an answer. You take a few 
 > [!IMPORTANT]
 > **Tried once, on this toolkit's own pages** ([the result](#what-we-found-in-our-own-pages)). It has not been tried on a real organization's policies. The method is adapted from one study of five universities ([Source](#source)).
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Why test for more autonomy](#why-test-for-more-autonomy) · [Gather what is written](#1-gather-what-is-written) · [Choose the situations](#2-choose-the-situations) · [Look for six answers](#3-look-for-six-answers) · [Read the pattern](#4-read-the-pattern) · [What we found in our own pages](#what-we-found-in-our-own-pages) · [Where it fits](#where-it-fits) · [Source](#source)
+
 ## What it does not do
 
 - **It tests documents, not behavior.** A policy can pass and be ignored, and a team can handle a case well with nothing written down.

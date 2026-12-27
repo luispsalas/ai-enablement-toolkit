@@ -7,6 +7,8 @@ One record per use case that carries its value from the first idea to a decision
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The example below is made up to show the record in use. Until teams have carried real use cases through it, treat it as a starting draft to adapt.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [The value record](#the-value-record) · [Where the effort went](#where-the-effort-went) · [Through the stages](#through-the-stages) · [Reading the result honestly](#reading-the-result-honestly) · [Two questions about money](#two-questions-about-money) · [Example](#example-ticket-triage)
+
 ## What it does not do
 
 - **It is not a return-on-investment model.** It records whether the work improved. Turning that into money over several years is a separate step. This page only helps with two simple questions: what waiting costs, and how much the tool must save to pay for itself.

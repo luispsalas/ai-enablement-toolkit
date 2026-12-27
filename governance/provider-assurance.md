@@ -7,6 +7,8 @@ Before an AI tool holds your data, someone should find out how its provider look
 > [!IMPORTANT]
 > **Not yet tried with a real provider.** The questions and the example are a starting draft. The descriptions of each report and certificate come from the organizations that publish them, read on December 25, 2026.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [How deep to look](#1-how-deep-to-look) · [Who does what](#2-who-does-what) · [What to ask for](#3-what-to-ask-for) · [Reading what comes back](#4-reading-what-comes-back) · [The data terms](#5-the-data-terms) · [When there is no report](#6-when-there-is-no-report) · [Record the result](#7-record-the-result) · [Example](#example-the-call-summary-assistant) · [Sources](#sources)
+
 ## What it does not do
 
 - **It does not prove a provider is safe.** A report describes some controls over some period. A provider with a good report can still have a breach.

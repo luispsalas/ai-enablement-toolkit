@@ -7,6 +7,8 @@ Every team works under rules that have nothing to do with AI, such as approval l
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The questions and the example are a starting draft to adapt.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Find the rules the idea meets](#1-find-the-rules-the-idea-meets) · [Ask what each rule takes for granted](#2-ask-what-each-rule-takes-for-granted) · [Give each rule one result](#3-give-each-rule-one-result) · [Send it to the rule's owner](#4-send-it-to-the-rules-owner) · [Example](#example-retention-offers) · [Where it fits](#where-it-fits)
+
 ## What it does not do
 
 - **It does not review your rules about AI.** The [policy stress test](../governance/policy-stress-test.md) does that.

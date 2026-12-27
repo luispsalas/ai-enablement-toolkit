@@ -9,6 +9,8 @@ Las primeras veces, úsela tal como está. Omita una sección solo si es evident
 > [!IMPORTANT]
 > **Esta versión en español todavía no se ha probado en una entrevista.** La versión en inglés se probó una sola vez. Adapte el trato (usted, tú o vos) a la forma en que habla su equipo.
 
+**Contenido:** [Antes de la conversación](#antes-de-la-conversación) · [Apertura y consentimiento](#apertura-y-consentimiento-léalo-en-voz-alta-cerca-de-un-minuto) · [Preguntas de seguimiento](#preguntas-de-seguimiento-úselas-durante-toda-la-conversación) · [El trabajo, antes que la herramienta](#1-el-trabajo-antes-que-la-herramienta-unos-5-min) · [El último uso real](#2-el-último-uso-real-unos-8-min) · [Lo que nunca abrió](#3-lo-que-nunca-abrió-unos-4-min) · [Lo que hace en su lugar](#4-lo-que-hace-en-su-lugar-unos-5-min) · [Ayuda, recordatorios y confianza](#5-ayuda-recordatorios-y-confianza-unos-4-min) · [Cierre](#cierre-1-min) · [Variante: una sola persona o un equipo muy pequeño](#variante-una-sola-persona-o-un-equipo-muy-pequeño) · [Formato de las notas](#formato-de-las-notas) · [Después de la conversación](#después-de-la-conversación)
+
 ---
 
 ## Antes de la conversación

@@ -7,6 +7,8 @@ How to fill the [usage tracker](usage-tracker.md) from a tool's own usage report
 > [!IMPORTANT]
 > **Not yet tried on a real rollout.** The kit's first trial used self-reported figures. Treat this guide as a starting draft until a team has filled a tracker from a real usage report with it.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Before you read: find the report and its definitions](#before-you-read-find-the-report-and-its-definitions) · [From the report to the tracker](#from-the-report-to-the-tracker) · [Traps](#traps) · [Keep a history](#keep-a-history) · [Example](#example-a-customer-service-and-sales-team)
+
 ## What it does not do
 
 - **It does not explain why.** A usage report shows who used a tool and when. Why people stopped, or never started, comes from the [interview guide](interview-guide.md). Whether the use did any good comes from the [value check](../assessment/value-check.md).

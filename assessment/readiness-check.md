@@ -7,6 +7,8 @@ An idea can be worth doing and still have to wait. This page is a short check fo
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The check and the example are a starting draft to adapt.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Five decisions someone has to have made](#1-five-decisions-someone-has-to-have-made) · [Five things that have to be in place](#2-five-things-that-have-to-be-in-place) · [Ask the frontline managers](#3-ask-the-frontline-managers) · [Write down how you know](#4-write-down-how-you-know) · [Decide](#5-decide) · [Example](#example-ticket-triage-before-going-from-two-agents-to-twelve)
+
 ## What it does not do
 
 - **It gives no score or maturity level.** A level is easy to argue about and hard to act on. Every line here is a decision that was made or a thing that exists, and each gap has an owner.

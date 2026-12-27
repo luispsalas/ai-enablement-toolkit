@@ -7,6 +7,8 @@ What data may go into which kind of AI tool, what the output may be relied on fo
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The data classes, the tables and the example are a starting draft. Adapt them to your organization's own data classes and rules before anyone relies on them.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Two policies always apply](#two-policies-always-apply) · [Two kinds of tool](#two-kinds-of-tool) · [What data may go in](#what-data-may-go-in) · [What the output may be relied on for](#what-the-output-may-be-relied-on-for) · [When to ask first](#when-to-ask-first) · [Keeping it current](#keeping-it-current) · [Example](#example-a-customer-service-and-sales-team)
+
 ## What it does not do
 
 - **It is not legal advice.** Privacy law, sector rules and client contracts come first. Where one of them is stricter than this page, it wins.

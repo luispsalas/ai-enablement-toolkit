@@ -7,6 +7,8 @@ How much human review an AI task needs, how to choose that level for each task, 
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The example below is made up to show the page in use. Until teams have set levels with it, treat it as a starting draft to adapt.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [The four levels](#the-four-levels) · [Choosing a level](#choosing-a-level) · [Do the reviewers have the hours?](#do-the-reviewers-have-the-hours) · [Is the review real?](#is-the-review-real) · [Moving between levels](#moving-between-levels) · [Example](#example-a-customer-service-and-sales-team)
+
 ## What it does not do
 
 - **It is not legal advice.** If a regulation sets oversight requirements for your system, those come first, and this page does not map them.

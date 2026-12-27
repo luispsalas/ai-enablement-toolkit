@@ -7,6 +7,8 @@ When an AI system does part of the work, the people around it can each assume th
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The author found no standard that says how to record this for work that AI carries out, so the form is a practical choice. Adapt it before relying on it.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [One rule](#one-rule) · [Fill in the record](#1-fill-in-the-record) · [Check that each person can act](#2-check-that-each-person-can-act) · [Work back from something it did](#3-work-back-from-something-it-did) · [Confirm it again](#4-confirm-it-again) · [When this stops being enough](#when-this-stops-being-enough) · [Example](#example-retention-offers) · [Sources](#sources)
+
 ## What it does not do
 
 - **It does not decide who should hold which role.** The [operating model](operating-model.md) gives each decision an owner, and the [role limits](role-limits.md) say which roles to keep apart.

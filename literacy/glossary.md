@@ -9,6 +9,8 @@ Architecture, data and organization terms that the toolkit's pages do not use, s
 > [!NOTE]
 > **Acronyms keep their English form.** RAG, HITL and XAI are used as they are in both languages, followed by the full English term and a Spanish reference translation.
 
+**Contents:** [How AI works](#how-ai-works) · [Where it goes wrong](#where-it-goes-wrong) · [Governance](#governance) · [Oversight and control](#oversight-and-control) · [Adoption and value](#adoption-and-value) · [Changes from the deck's first glossary](#changes-from-the-decks-first-glossary)
+
 ## How AI works
 
 | English | Español | Definition | Usage | More |

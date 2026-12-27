@@ -9,6 +9,8 @@ The README lists the pages by type. This one puts them in the order you would us
 > [!IMPORTANT]
 > **Nobody has used the whole toolkit from start to finish.** The order comes from how the pages refer to each other, and from one made-up case. The adoption review kit has been tried with one person ([the trial](examples/trial-n1/)), and most other pages have not been tried with a team.
 
+**Contents:** [New here? Start with five pages](#new-here-start-with-five-pages) · [Stage by stage](#stage-by-stage) · [One case, the whole way](#one-case-the-whole-way) · [Keeping the map true](#keeping-the-map-true)
+
 ## New here? Start with five pages
 
 Each one leaves you with something useful, so you can stop after any of them.

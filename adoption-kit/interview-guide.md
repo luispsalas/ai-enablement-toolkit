@@ -6,6 +6,8 @@ A 20–30 minute conversation with **one person** about **one AI tool** their te
 
 Use it as written the first few times. Skip a section only when it clearly does not apply, and write down that you skipped it.
 
+**Contents:** [Before the conversation](#before-the-conversation) · [Opening and consent](#opening-and-consent-read-it-out-about-one-minute) · [Follow-up prompts](#follow-up-prompts-use-them-throughout) · [The job, not the tool](#1-the-job-not-the-tool-about-5-min) · [The last real use](#2-the-last-real-use-about-8-min) · [What they never opened](#3-what-they-never-opened-about-4-min) · [What they do instead](#4-what-they-do-instead-about-5-min) · [Help, prompts and trust](#5-help-prompts-and-trust-about-4-min) · [Close](#close-1-min) · [Variant: one person, or a very small team](#variant-one-person-or-a-very-small-team) · [Note format](#note-format) · [After the conversation](#after-the-conversation)
+
 ---
 
 ## Before the conversation

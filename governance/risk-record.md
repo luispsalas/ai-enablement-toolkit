@@ -7,6 +7,8 @@ A short record for one use of AI. It lists the few things that could really go w
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The method for the signs comes from a paper written for large companies ([Sources](#sources)), cut down here for one team and one system.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Three words](#three-words) · [List what could go wrong](#1-list-what-could-go-wrong) · [Decide which come first](#2-decide-which-come-first) · [Find the sign, and agree on the trigger](#3-find-the-sign-and-agree-on-the-trigger) · [The record](#4-the-record) · [Keep it useful](#5-keep-it-useful) · [Example](#example-ticket-triage) · [Sources](#sources)
+
 ## What it does not do
 
 - **It gives no risk score.** A new use of AI rarely has figures for how likely something is, and a guess turned into a number looks more certain than it is.

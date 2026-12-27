@@ -7,6 +7,8 @@ The working principles behind this toolkit: how it approaches helping an organiz
 > [!NOTE]
 > **These are working principles, written while building the toolkit.** They will change as the toolkit is used with real teams, and the changes will be recorded here.
 
+**Contents:** [Find the cause before choosing the fix](#find-the-cause-before-choosing-the-fix) · [Tell broken from confusing](#tell-broken-from-confusing) · [Say what you know, and how you know it](#say-what-you-know-and-how-you-know-it) · [Authorize actions, not only outputs](#authorize-actions-not-only-outputs) · [Keep responsibility with named people](#keep-responsibility-with-named-people) · [Protect judgment](#protect-judgment) · [Literacy is about behavior](#literacy-is-about-behavior) · [Measure value, do not assume it](#measure-value-do-not-assume-it) · [A policy needs a place to act](#a-policy-needs-a-place-to-act) · [Know how to stop, and who decides](#know-how-to-stop-and-who-decides) · [Keep one current record](#keep-one-current-record) · [Communicate early and clearly](#communicate-early-and-clearly)
+
 ## Find the cause before choosing the fix
 
 When people stop using an AI tool, the cause can be the tool itself, a workflow it does not fit, missing training, or old habits. Each needs a different person to fix it, so naming the cause matters more than describing the symptom. More training will not fix a broken tool, and a better tool will not change a habit.

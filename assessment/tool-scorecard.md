@@ -7,6 +7,8 @@ A short trial that shows whether an AI tool works in *your* workflow, run before
 > [!IMPORTANT]
 > **Not yet tried with a real purchase.** The example below is made up. Treat this page as a starting draft to adapt.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Why test it yourself](#why-test-it-yourself) · [Prepare before anyone opens the tool](#1-prepare-before-anyone-opens-the-tool) · [Run the cases](#2-run-the-cases) · [Broken, confusing or a poor fit?](#3-broken-confusing-or-a-poor-fit) · [Write what the tool can do](#4-write-what-the-tool-can-do) · [The scorecard](#5-the-scorecard) · [Example](#example-summaries-of-sales-calls) · [Sources](#sources)
+
 ## What it does not do
 
 - **It does not clear the tool to hold your data.** The data owner does that first, following the [acceptable-use page](../governance/acceptable-use.md) and the [provider assurance review](../governance/provider-assurance.md). Until then, use invented or public cases.

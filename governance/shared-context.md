@@ -7,6 +7,8 @@ An AI tool answers from what it is given. In a team, that is usually a mix of sa
 > [!IMPORTANT]
 > **Not yet tried with a team.** The sorting and the upkeep rules come from how the author maintains context for their own AI tools. Start with one page on one subject and adapt from there.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Why it needs an owner](#why-it-needs-an-owner) · [Sort what you have](#1-sort-what-you-have) · [Write the page](#2-write-the-page) · [Keep it true](#3-keep-it-true) · [Test whether it works](#4-test-whether-it-works) · [Example](#example-a-support-team) · [Where it fits](#where-it-fits)
+
 ## What it does not do
 
 - **It does not guarantee right answers.** Good context lowers the chance of a wrong answer and does not remove it, so [reviewing the output](../literacy/reviewing-ai-output.md) still applies.

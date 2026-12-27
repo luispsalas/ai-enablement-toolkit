@@ -9,6 +9,8 @@ A person's mistakes usually look like mistakes: a typo, a gap, a sentence that t
 
 Background on why this happens is in the wiki: [Hallucination](https://luispsalas.github.io/applied-ai-concepts/concepts/hallucination.html) (plausible content that is wrong), [Sycophancy](https://luispsalas.github.io/applied-ai-concepts/concepts/sycophancy-llms.html) (agreeing with the user over being accurate), [Automation Bias](https://luispsalas.github.io/applied-ai-concepts/concepts/automation-bias.html) (people stop checking) and [Verification](https://luispsalas.github.io/applied-ai-concepts/concepts/verification.html) (checking against ground truth).
 
+**Contents:** [Where AI errors hide](#where-ai-errors-hide) · [A short routine](#a-short-routine) · [When you cannot check it yourself](#when-you-cannot-check-it-yourself) · [The judgment drill](#the-judgment-drill) · [Where it fits](#where-it-fits)
+
 ## Where AI errors hide
 
 | Pattern | What it looks like | How to check |

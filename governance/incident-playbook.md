@@ -7,6 +7,8 @@ What a small team does when an AI agent or automation causes harm, or nearly doe
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The steps are adapted from two published sources written for much larger organizations ([Sources](#sources)). Treat this page as a starting draft, and run the [practice](#practice-it) before relying on it.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [What counts](#what-counts) · [Before anything happens](#before-anything-happens) · [The five steps](#the-five-steps) · [Deadlines to check](#deadlines-to-check) · [The record](#the-record) · [Example](#example-urgent-tickets-nobody-saw) · [Practice it](#practice-it) · [Where it fits](#where-it-fits) · [Sources](#sources)
+
 ## What it does not do
 
 - **It is not legal advice.** The deadlines were read in the official texts on December 24, 2026. Whether one applies to you is a question for whoever advises you on the law.

@@ -7,6 +7,8 @@ A connector lets an AI tool read from or act in another system: a CRM, a shared 
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The questions and the example are a starting draft. Adapt them to your organization's own systems and approval route before anyone relies on them.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Why connectors need their own review](#why-connectors-need-their-own-review) · [The review](#the-review) · [Record it in the inventory](#record-it-in-the-inventory) · [Review it again when](#review-it-again-when) · [Example](#example-call-summaries-into-the-crm)
+
 ## What it does not do
 
 - **It is not a technical security test.** Code review and testing a connector against attack are work for a security team. This page collects what a business owner, a data owner and the owner of the target system need to decide.

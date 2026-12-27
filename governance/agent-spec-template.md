@@ -11,6 +11,8 @@ The specification that a business owner and a delivery team fill in together bef
 
 **Where it sits:** this page starts once the [use-case intake canvas](../assessment/intake-canvas.md) has shown the agent is worth building. Fill it in against the [agent safety practices](agent-safety-practices.md), which explain the reasons behind most of these fields. The [operating model](operating-model.md) says who approves the agent and who reviews it.
 
+**Contents:** [Goal](#1-goal) · [Inputs and data](#2-inputs-and-data) · [Tools and permissions](#3-tools-and-permissions) · [Decisions and handoffs](#4-decisions-and-handoffs) · [When something goes wrong](#5-when-something-goes-wrong) · [Success metrics](#6-success-metrics) · [Before go-live](#7-before-go-live) · [After go-live](#8-after-go-live) · [Example](#example-a-vendor-request-triage-agent)
+
 ## The template
 
 **Agent:** name · **Business owner:** role · **Built by:** team · **Version and date** · **Status:** draft, pilot or live

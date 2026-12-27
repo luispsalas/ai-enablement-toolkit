@@ -9,6 +9,8 @@ An organization with several AI agents has to choose a general approach. It can 
 > [!IMPORTANT]
 > **A model to think with, not yet tried with a real team.** The three approaches are simplified, and they do not describe any real organization. The example company is made up.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [What each approach gives and costs](#what-each-approach-gives-and-costs) · [The mix: let the kind of action decide](#the-mix-let-the-kind-of-action-decide) · [The same in all three](#the-same-in-all-three) · [An add-on: software that watches the agents](#an-add-on-software-that-watches-the-agents) · [From today to where you want to be](#from-today-to-where-you-want-to-be) · [Example](#example-a-customer-service-and-sales-team) · [Sources](#sources)
+
 ## What it does not do
 
 - **It does not set the review for one task.** The [oversight levels](oversight-levels.md) do, with the hours it takes. This page sets the general approach those levels sit in.

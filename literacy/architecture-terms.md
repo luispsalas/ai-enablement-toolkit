@@ -4,6 +4,8 @@
 
 Short explanations of the architecture, data, development and organization terms that come up when a business works with technical teams or vendors on AI. Each entry says what the thing is, what it is for, and, where it helps, what it is often confused with. The aim is to help readers follow the conversation and ask better questions.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [How terms are chosen](#how-terms-are-chosen) · [Data foundations](#data-foundations) · [Knowledge and meaning](#knowledge-and-meaning) · [AI models and patterns](#ai-models-and-patterns) · [Development and operations](#development-and-operations) · [Organization](#organization)
+
 ## What it does not do
 
 - **It is not a technical reference.** Each entry is one paragraph. Where the [Applied AI Concepts](https://luispsalas.github.io/applied-ai-concepts/) wiki has a full entry, the term links to it.

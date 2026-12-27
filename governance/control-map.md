@@ -7,6 +7,8 @@ When a team builds its own agent, it chooses every control. When it adopts a rea
 > [!IMPORTANT]
 > **One product, read on December 24, 2026.** The middle of the map uses Claude Code, Anthropic's coding agent, because its documentation describes these controls publicly. Products change quickly, so check the current documentation before relying on a row. The map has not been tried with a real team.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Three people can set a control](#three-people-can-set-a-control) · [The map](#the-map) · [If you build it instead](#if-you-build-it-instead) · [One task, step by step](#one-task-step-by-step) · [How to use it](#how-to-use-it)
+
 ## What it does not do
 
 - **It does not recommend a product** or compare several. To map another one, copy the table and fill it in from that vendor's documentation.

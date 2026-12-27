@@ -9,6 +9,8 @@ The rows go in [`ai-inventory.csv`](ai-inventory.csv). Copy it, fill it in, and 
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The columns, the fixed lists and the example are a starting draft. Adapt them before relying on them, and change the check script with the lists.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Who keeps it](#who-keeps-it) · [Columns](#columns) · [Status values](#status-values-a-fixed-list) · [The rules](#the-rules) · [Retiring a system](#retiring-a-system) · [Example](#example-a-customer-service-and-sales-team)
+
 ## What it does not do
 
 - **It does not find systems by itself.** Rows come from people: approvals, pilots, procurement, admin consoles, and the interviews in the [adoption review kit](../adoption-kit/), which ask what people actually use.

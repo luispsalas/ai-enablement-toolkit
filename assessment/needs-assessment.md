@@ -9,6 +9,8 @@ Organizations arrive in two states. Some can name what they want AI to change. O
 > [!IMPORTANT]
 > **Not yet tried with a real organization.** The example below is made up to show the assessment in use. Until it has been run with real teams, treat it as a starting draft to adapt.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [Before you start](#before-you-start) · [Path A: the questionnaire](#path-a-the-questionnaire) · [Path B: the wireframe](#path-b-the-wireframe) · [Outputs: a menu](#outputs-a-menu) · [Example](#example-a-customer-service-and-sales-team)
+
 ## What it does not do
 
 - **It does not choose or rank ideas.** It finds them. Each idea it produces still goes through the [intake canvas](intake-canvas.md), which decides whether it can and should be done.

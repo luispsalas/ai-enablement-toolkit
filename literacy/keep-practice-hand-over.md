@@ -7,6 +7,8 @@ A team exercise for deciding, skill by skill, what people keep doing themselves,
 > [!IMPORTANT]
 > **Not yet tried with a real team.** The columns, the questions and the example are a starting draft. Adapt them before relying on them.
 
+**Contents:** [What it does not do](#what-it-does-not-do) · [The three columns](#the-three-columns) · [Running the exercise](#running-the-exercise) · [Moving between columns](#moving-between-columns) · [Before you cut](#before-you-cut) · [Example](#example-a-customer-service-and-sales-team)
+
 ## What it does not do
 
 - **It does not rest on long-term evidence.** That relying on AI can erode the skill needed to check it is well argued, but the wiki notes there is no long-term study of AI-specific deskilling yet. Treat the map as a precaution you can revise, not as a measured result.
