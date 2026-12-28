@@ -56,6 +56,7 @@ Everything here is available except the one item marked *planned*, and each item
 | [**AI and agent inventory**](governance/ai-inventory.md) | One row per AI system: its owner, the data it touches and its status |
 | [**Who answers for AI work**](governance/responsibility-record.md) | A record of who allowed a system, who set its limits and who answers for it |
 | [**Shared context kit**](governance/shared-context.md) | How a team keeps the facts and rules its AI tools work from up to date |
+| [**Rules from first principles**](governance/rules-from-first-principles.md) | Seven questions about any rule a team follows, and how to notice when one has stopped fitting |
 | [**Policy stress test**](governance/policy-stress-test.md) | Finds where your own AI rules stop giving an answer |
 
 ### Governance: tools and agents

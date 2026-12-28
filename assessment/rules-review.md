@@ -86,6 +86,6 @@ The company skipped this review and started its pilot. Then an offer went out wi
 
 ## Where it fits
 
-The [intake canvas](intake-canvas.md) accepts the idea, this page checks the rules around it, and the [readiness check](readiness-check.md) decides whether it can start. For the skills behind the work, see [keep, practice or hand over](../literacy/keep-practice-hand-over.md).
+The [intake canvas](intake-canvas.md) accepts the idea, this page checks the rules around it, and the [readiness check](readiness-check.md) decides whether it can start. To look at a team's rules without an AI idea in hand, start from [first principles](../governance/rules-from-first-principles.md). For the skills behind the work, see [keep, practice or hand over](../literacy/keep-practice-hand-over.md).
 
 *Related wiki concepts:* [AI Governance](https://luispsalas.github.io/applied-ai-concepts/concepts/ai-governance.html) · [Tacit Knowledge](https://luispsalas.github.io/applied-ai-concepts/concepts/tacit-knowledge.html) · [Automation Bias](https://luispsalas.github.io/applied-ai-concepts/concepts/automation-bias.html) · [Accountability](https://luispsalas.github.io/applied-ai-concepts/concepts/accountability-ai-systems.html)
