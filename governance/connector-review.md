@@ -34,6 +34,9 @@ Answer every question before the connector is switched on. A blank answer means 
 | **6. Does a person confirm before it acts?** | Every action that changes, sends or deletes asks first, and shows the person what it is about to send. Reading may run without asking | owner of the target system |
 | **7. Does it read outside content?** | Emails, web pages, shared documents and other tools' replies are untrusted, because they can carry instructions meant to steer the AI. If the tool can also read private data and send data out, a person approves each outbound step and sees where the data is going and where that address came from ([why](agent-safety-practices.md#check-each-action-before-it-runs)) | whoever requests it |
 | **8. What is recorded?** | Each call logged with who, what and when, where the log is kept, and who reads it | owner of the target system |
+| **9. What else relies on this, and who hears before it changes?** | The fields it reads and writes, what else uses them (reports, other tools, agents), and a named person who is told before a field, a definition or the system changes | owner of the target system |
+
+**Why question 9.** A connection can stop being right without stopping. If the CRM starts using *closed* for something new, the connector keeps reading it and nobody sees an error. It goes the other way too: engineers at Google described systems *"silently using the output"* of a machine learning model without its owners knowing, so that improving the model could break them ([Sculley et al., 2015](https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf)). When two systems use the same word, the [systems review](../assessment/systems-review.md#do-the-systems-mean-the-same-thing) checks that they mean the same thing.
 
 The owner of the target system decides, once the data owner has cleared the data. Record the decision, with its date, in the operating model's [decision log](operating-model.md#3-what-each-review-checks). The outcome is one of three: switch it on as asked, switch it on with fewer actions or less data, or decline it with a permitted way to do the work. A "no" with no alternative sends people looking for one nobody can see.
 
@@ -44,6 +47,7 @@ Add each approved connection to the `connections` column of the AI tool's row in
 ## Review it again when
 
 - the connector is updated and offers new actions or asks for wider access;
+- the connected system changes a field or a definition that the connector uses;
 - the supplier changes its terms, or the AI tool's provider changes the model behind it;
 - its expiry or review date arrives;
 - the decision log shows the same question about it coming up again.
@@ -64,6 +68,7 @@ The sales lead asks to connect the call summary assistant to the CRM, so each su
 | 6. Confirmation | Each summary is shown to the salesperson, who saves it to the account |
 | 7. Outside content | Call transcripts include what customers say, so they count as outside content. The connector can only write notes, so it cannot send anything out |
 | 8. Records | The CRM logs every note with its author and time. The sales lead reviews a sample each month |
+| 9. What relies on it | It writes to the notes field, which account managers read before a renewal call. The head of operations tells the sales lead before that field changes |
 
 **Decision:** the head of operations, who owns the CRM, switched it on with fewer actions than asked and logged the decision. Row A02 of the inventory would then list `CRM (reads account and contact names, writes call notes)` under `connections`.
 

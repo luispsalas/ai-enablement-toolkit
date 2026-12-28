@@ -23,7 +23,7 @@ Everything here is available except the one item marked *planned*, and each item
 | [**Needs assessment**](assessment/needs-assessment.md) | Finds where AI could help an organization, with a questionnaire or, when goals are unclear, a sketch of one possible use |
 | [**Intake canvas**](assessment/intake-canvas.md) | Scores each idea on value, effort and risk, and ends in one of five decisions |
 | [**Tool scorecard**](assessment/tool-scorecard.md) | Tests an AI tool on about ten of your own cases before you buy it |
-| [**Systems review**](assessment/systems-review.md) | Lists the systems an AI tool might reach, and whether each one is ready for it |
+| [**Systems review**](assessment/systems-review.md) | Lists the systems an AI tool might reach, whether each one is ready, and whether they mean the same thing by the same words |
 | [**Rules review**](assessment/rules-review.md) | Checks whether ordinary rules, such as approval limits, still work once AI does a step |
 | [**Readiness check**](assessment/readiness-check.md) | Asks what has to be decided and in place before an accepted idea starts |
 | [**Value check**](assessment/value-check.md) | Fixes what counts as success before the pilot, then compares the result with it |
@@ -63,7 +63,7 @@ Everything here is available except the one item marked *planned*, and each item
 | Item | What it does |
 |---|---|
 | [**Provider assurance review**](governance/provider-assurance.md) | How a tool's provider looks after your data, and how to read its reports |
-| [**Connector review**](governance/connector-review.md) | Eight questions before an AI tool is connected to another system |
+| [**Connector review**](governance/connector-review.md) | Nine questions before an AI tool is connected to another system |
 | [**How tightly to control AI agents**](governance/control-approaches.md) | Three general approaches, what each one costs, and how to move between them |
 | [**Who sets each control**](governance/control-map.md) | For a ready-made agent: what the vendor fixes, and what is left to you |
 | [**Agent specification template**](governance/agent-spec-template.md) | What a team builds an agent from, including what it may never do |

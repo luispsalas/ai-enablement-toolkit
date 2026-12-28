@@ -7,7 +7,7 @@ A short trial that shows whether an AI tool works in *your* workflow, run before
 > [!IMPORTANT]
 > **Not yet tried with a real purchase.** The example below is made up. Treat this page as a starting draft to adapt.
 
-**Contents:** [What it does not do](#what-it-does-not-do) · [Why test it yourself](#why-test-it-yourself) · [Prepare before anyone opens the tool](#1-prepare-before-anyone-opens-the-tool) · [Run the cases](#2-run-the-cases) · [Broken, confusing or a poor fit?](#3-broken-confusing-or-a-poor-fit) · [Write what the tool can do](#4-write-what-the-tool-can-do) · [The scorecard](#5-the-scorecard) · [Example](#example-summaries-of-sales-calls) · [Sources](#sources)
+**Contents:** [What it does not do](#what-it-does-not-do) · [Why test it yourself](#why-test-it-yourself) · [Prepare before anyone opens the tool](#1-prepare-before-anyone-opens-the-tool) · [Run the cases](#2-run-the-cases) · [Broken, confusing or a poor fit?](#3-broken-confusing-or-a-poor-fit) · [Write what the tool can do](#4-write-what-the-tool-can-do) · [Try to take your work out](#5-try-to-take-your-work-out) · [The scorecard](#6-the-scorecard) · [Example](#example-summaries-of-sales-calls) · [Sources](#sources)
 
 ## What it does not do
 
@@ -74,7 +74,23 @@ Three lists, one line each. Take the first draft from the vendor's own documenta
 
 Give this to everyone who will use the tool. It tells them where to look twice.
 
-## 5. The scorecard
+## 5. Try to take your work out
+
+You may want to change tools one day, and the easiest time to find out whether you can is before you depend on this one. During the trial, export what you made and **open it somewhere else**. A file that only this tool can read has not left.
+
+| What you would need | What to look for |
+|---|---|
+| **The work itself** | It comes out in a format other programs open, such as text, CSV or Word, with its dates and what it belongs to |
+| **Your instructions** | Saved prompts, templates and agent setups can be copied out as text. If they cannot, keep the master copy outside the tool |
+| **Your test cases** | You keep these. The ten cases and what a good result contains belong in your own files |
+| **The records** | You can get the logs of who did what, for as long as you have to keep them |
+| **The connections** | An open standard, such as [MCP](../literacy/architecture-terms.md), can be reused with another tool that supports it. One made only for this tool has to be built again |
+
+**Instructions move, and results may not.** Another tool can read the same prompt and answer differently, so run your ten cases there before you switch.
+
+Buyers with more weight ask for this too. The US government told its agencies in 2025 to look for *"clear data and model portability practices"* when they buy AI ([OMB, M-25-22](https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-22-Driving-Efficient-Acquisition-of-Artificial-Intelligence-in-Government.pdf)). In the European Union, cloud services have to put a customer's right to switch in the contract, with a list of what can be taken and at least 30 days to retrieve it. From January 12, 2027 they may not charge for the switch ([Data Act, Articles 25 and 29](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)). There are exceptions, and changes to that law were [still being discussed](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360%28COD%29) in December 2026. Ask whoever advises you whether it covers your tool.
+
+## 6. The scorecard
 
 Fill in one per tool. Each line needs its evidence, and one failed line can be enough to say no, so there is no total.
 
@@ -87,7 +103,7 @@ Fill in one per tool. Each line needs its evidence, and one failed line can be e
 | **Does it fit the steps before and after?** | | |
 | **Can a new person use it** after a short [walkthrough](../rollout/walkthrough.md)? | | |
 | **Same answer the next day?** | | |
-| **Can you leave?** How to get your work and data out, and what happens to them when the contract ends | | |
+| **Can you leave?** What came out when you tried, what would stay behind, and what the [contract](../governance/provider-assurance.md#5-the-data-terms) says happens to your data at the end | | |
 
 **Tool and version:** · **Task:** · **Tested by:** · **Dates:** · **Cases:** *how many, and how many were invented*
 
@@ -115,9 +131,11 @@ Two sales reps tested it on ten recorded calls, which the data owner had cleared
 | Does it fit the steps before and after? | The summary had to be copied into the CRM by hand | **Partly** |
 | Can a new person use it? | The new rep could not find how to share a summary. It took one minute to show | Yes |
 | Same answer the next day? | Three of three, with different wording | Yes |
-| Can you leave? | Summaries can be exported as text | Yes |
+| Can you leave? | Summaries exported as text and opened elsewhere, but without the customer's name or the date of the call. The template for a summary can only be copied by hand. The provider deletes the calls 30 days after the contract ends | **Partly** |
 
 **Broken, confusing or a poor fit?** Both reps got the same gap on the mixed-language call, so that is broken. The sharing step was confusing. The copying is a poor fit.
+
+**What leaving would take.** Ten summaries with no names were easy to match to their calls. Hundreds would not be. The sales lead now keeps the template in the team's own files, and once summaries are saved to the CRM the company has its own copy, with the account and the date.
 
 **What it can do.** *Good at:* listing next steps in calls in English. *Unreliable at:* who promised what, when several people speak. *Bad at:* calls in two languages, although the documentation lists both as supported.
 
@@ -129,5 +147,7 @@ Two sales reps tested it on ten recorded calls, which the data owner had cleared
 
 1. A. Wong and others, [*External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients*](https://doi.org/10.1001/jamainternmed.2021.2626), JAMA Internal Medicine, 2021. One health system.
 2. J. Cull and others, [*Epic Sepsis Model Inpatient Predictive Analytic Tool: A Validation Study*](https://doi.org/10.1097/cce.0000000000000941), Critical Care Explorations, 2023. One hospital.
+3. US Office of Management and Budget, [*Driving Efficient Acquisition of Artificial Intelligence in Government*](https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-22-Driving-Efficient-Acquisition-of-Artificial-Intelligence-in-Government.pdf), M-25-22, April 3, 2025. Written for federal agencies.
+4. European Union, [*Data Act*, Regulation (EU) 2023/2854](https://eur-lex.europa.eu/eli/reg/2023/2854/oj), December 13, 2023, Chapter VI. The [proposal to amend it](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360%28COD%29) is 2025/0360(COD), awaiting a committee decision on December 28, 2026.
 
 *Related wiki concepts:* [Automation Bias](https://luispsalas.github.io/applied-ai-concepts/concepts/automation-bias.html) · [AI Literacy](https://luispsalas.github.io/applied-ai-concepts/concepts/ai-literacy.html) · [Shadow AI](https://luispsalas.github.io/applied-ai-concepts/concepts/shadow-ai.html)
